@@ -2,7 +2,7 @@
 
 Flare-On challenges turned back into C.
 
-**No LLM. The pseudo-code comes out of a pure algorithm:** the same program and the same recording always give the same text. Nothing in it is written or renamed by hand.
+**No LLM. The pseudo-code comes out of a pure algorithm:** the program and a recording go in, C comes out. Nothing in it is written or renamed by hand.
 
 ## How it works
 
