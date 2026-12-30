@@ -4,7 +4,7 @@
 - SHA-256 of the program: `785f13da5d5aca22dc4dc2c3c93c798e05d4eded08c291a3b9cabaf18c682bbe`
 - Official solution: <https://services.google.com/fh/files/misc/flare-on-2017-challenge2.pdf>
 
-`IgniteMe.c` was produced with ProtoPseudo from the program and a recording of one run of it (with a wrong password). The text below its short header is the tool's output, not edited.
+`IgniteMe.exe` is the challenge, `IgniteMe.c` the pseudo-code, `solver.py` finds the flag. `IgniteMe.c` was produced by ProtoPseudo, an algorithm without any LLM, from the program and a recording of one run of it (with a wrong password). The text below its short header is the output of the tool, not edited.
 
 ## What the program does
 
