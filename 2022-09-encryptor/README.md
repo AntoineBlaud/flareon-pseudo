@@ -1,6 +1,6 @@
 # 2022, challenge 9: encryptor (flareon.exe)
 
-**Read against the machine code, not compared by execution.** The modular multiplication (0x4015be), the Miller-Rabin test (0x401df2), the key set-up (0x4021d0) and the function at 0x403bf0 were compared with the machine code. The other functions were not. **Incomplete:** the encryption loop of main is not rebuilt (`UNRECOVERED`, at `repne scasb`), and 6 functions are not written.
+**Read against the machine code, not compared by execution.** The modular multiplication (0x4015be), the Miller-Rabin test (0x401df2) and the key set-up (0x4021d0) were compared with the machine code. main and the file encryption (0x4022a3, ChaCha20) are rebuilt and were read once, not compared instruction by instruction. The other functions were not read. Some ways are marked `UNRECOVERED`, some calls through a pointer show more arguments than they take, and 5 functions are not written.
 
 - [pseudo.c](pseudo.c): written by ProtoPseudo from the program and one recorded run. Nothing is written or renamed by hand.
-- 48 of 54 functions written. The text compiles.
+- 52 of 57 functions written. The text compiles.

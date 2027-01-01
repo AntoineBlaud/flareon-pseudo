@@ -33,4 +33,4 @@ This is a weaker check: a mistake can be missed. These folders hold the pseudo-c
 |---|---|---|---|
 | 2017 | [11, covfefe](2017-11-covfefe) | 3 of 3 of its own | all three |
 | 2019 | [2, Overlong](2019-02-Overlong) | 3 of 3 | all three |
-| 2022 | [9, encryptor](2022-09-encryptor) | 48 of 54 | four of them; the encryption loop of main is not rebuilt |
+| 2022 | [9, encryptor](2022-09-encryptor) | 52 of 57 | three of them closely; main and the file encryption once |
