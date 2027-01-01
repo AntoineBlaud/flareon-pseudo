@@ -66,19 +66,19 @@ int __cdecl sub_401000(int a1, int a2)
 
 int __cdecl sub_401160(int a1, int a2, unsigned int a3)
 {
-  unsigned int v1;
+  unsigned int index;
   int v2;
   int v3;
 
-  for (v1 = 0; a3 > v1; v1++) {
-    v2 = a1 + (int)v1;
+  for (index = 0; a3 > index; index++) {
+    v2 = a1 + (int)index;
     v3 = sub_401000(v2, a2);
     if (*(_BYTE *)v2 == 0) {
-      return v1;
+      return index;
     }
     a2 += v3;
   }
-  return v1;
+  return index;
 }
 
 

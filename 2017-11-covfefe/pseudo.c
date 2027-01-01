@@ -519,12 +519,12 @@ int __cdecl sub_401070(int a1, int a2, int a3)
 int __cdecl sub_401190(void)
 {
   int v1;
-  int v2;
+  int random;
 
   v1 = time(0);
   srand(v1);
-  v2 = rand();
-  dword_40344c = v2 % dword_403448;
+  random = rand();
+  dword_40344c = random % dword_403448;
   sub_401070(&byte_403008, 0x1100, 1123);
   return 0;
 }
