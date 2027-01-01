@@ -521,20 +521,20 @@ __int64 sub_401180(void)
   __int64 v21;
   __int64 v22;
   __int64 v23;
-  __int64 v24;
+  __int64 length;
   void *v25;
   int v26;
   struct_2 *v27;
-  __int64 v28;
-  __int64 v29;
+  __int64 module;
+  __int64 procedure_address;
   unsigned int v30;
   void **v31;
   char *v32;
-  __int64 v33;
-  int v34;
-  void *v35;
+  __int64 length2;
+  int comparison;
+  void *file;
   char *v36;
-  void *v37;
+  void *file2;
   __int64 v38;
   __int64 v39;
   __int64 v40;
@@ -680,8 +680,8 @@ LABEL_4012f7:
   else {
     v23 = 0;
     while (true) {
-      v24 = sub_4039b8((char *)*(void **)(v18 + v23));
-      v21 = v24 + 1;
+      length = sub_4039b8((char *)*(void **)(v18 + v23));
+      v21 = length + 1;
       v25 = sub_4039f0(v21);
       *(void **)((__int64)v17 + v23) = (void *)v25;
       v22 = v23 + 8;
@@ -708,11 +708,11 @@ LABEL_4012f7:
   frame.f_10 = v22;
   sub_402560((unsigned __int64)(unsigned int)v26, v27, qword_409018[0], 0);
   memcpy((char *)((__int64)&frame + 6),".EncryptMe", 10);
-  v28 = LoadLibraryA("advapi32");
-  if (v28 != 0) {
-    v29 = GetProcAddress(v28,"SystemFunction036");
-    qword_409040 = v29;
-    if (v29 != 0) {
+  module = LoadLibraryA("advapi32");
+  if (module != 0) {
+    procedure_address = GetProcAddress(module,"SystemFunction036");
+    qword_409040 = procedure_address;
+    if (procedure_address != 0) {
       if (v26 >= 2) {
         sub_4021d0();
         v30 = 0;
@@ -722,38 +722,38 @@ LABEL_4012f7:
           if (v32 == (char *)0x0) {
             break;
           }
-          v33 = (__int64)strlen(v32);
-          if ((int)v33 - 10 < 1) {
+          length2 = (__int64)strlen(v32);
+          if ((int)length2 - 10 < 1) {
             // never ran
             v27 = (struct_2 *)v31;
           }
           else {
-            v34 = memcmp(v32 + (__int64)((int)v33 - 10), v2, 10);
-            if (v34 == 0) {
-              v35 = fopen(v32,(char *)"rb");
-              if (v35 == (void *)0x0) {
+            comparison = memcmp(v32 + (__int64)((int)length2 - 10), v2, 10);
+            if (comparison == 0) {
+              file = fopen(v32,(char *)"rb");
+              if (file == (void *)0x0) {
                 // never ran
                 v27 = (struct_2 *)v31;
               }
               else {
                 v36 = _strdup((char *)v27->f_8);
-                strcpy(v36 + ((int)v33 - 10),(char *)".Encrypted");
-                v37 = fopen(v36,(char *)"rb");
-                if (v37 == (void *)0x0) {
+                strcpy(v36 + ((int)length2 - 10),(char *)".Encrypted");
+                file2 = fopen(v36,(char *)"rb");
+                if (file2 == (void *)0x0) {
                   // never ran
-                  v37 = fopen(v36,(char *)"wb");
-                  if (v37 == (void *)0x0) {
+                  file2 = fopen(v36,(char *)"wb");
+                  if (file2 == (void *)0x0) {
                     goto LABEL_403d61;
                   }
-                  sub_4022a3(v37, v35);
+                  sub_4022a3(file2, file);
                   v38 = (__int64)v27->f_8;
                   v39 = (*(code *)qword_404110)(2, 0, v38);
                   fprintf(v39,"%s\n", v38);
                   v30++;
                 }
-                fclose(v37);
+                fclose(file2);
 LABEL_403d61:
-                fclose(v35);
+                fclose(file);
                 free(v36);
                 v27 = (struct_2 *)&v27->f_8;
               }
@@ -1259,24 +1259,24 @@ __int64 sub_401a70(__int64 *a1)
 
 void sub_401caf(__int64 *a1)
 {
-  __int64 v1;
+  __int64 index;
   __int64 v2;
   unsigned int v3;
-  __int64 v4;
+  __int64 index2;
   unsigned __int16 var_1028 [2068];
 
 LABEL_401cc9:
   while (true) {
     sub_401a70(a1);
-    for (v1 = 1; v1 * 2 != 4096; v1++) {
-      v2 = sub_401941(a1,(unsigned __int64)word_405160[v1]);
-      var_1028[v1] = (unsigned __int16)v2;
+    for (index = 1; index * 2 != 4096; index++) {
+      v2 = sub_401941(a1,(unsigned __int64)word_405160[index]);
+      var_1028[index] = (unsigned __int16)v2;
     }
     v3 = 0;
 LABEL_401cf7:
     while (true) {
-      for (v4 = 1; v4 * 2 != 4096; v4++) {
-        if ((var_1028[v4] + v3) % (unsigned int)word_405160[v4] == 0) {
+      for (index2 = 1; index2 * 2 != 4096; index2++) {
+        if ((var_1028[index2] + v3) % (unsigned int)word_405160[index2] == 0) {
           if (v3 == -17864) {
             goto LABEL_401cc9;
           }
@@ -1486,8 +1486,8 @@ void sub_4025a0(void)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
-  __int64 v3;
-  __int64 v4;
+  __int64 process_id;
+  __int64 thread_id;
   __int64 v5;
   unsigned __int64 v6;
   unsigned __int64 v7;
@@ -1500,11 +1500,11 @@ void sub_4025a0(void)
   if (v1 == 0x2b992ddfa232LL) {
     GetSystemTimeAsFileTime(var_38);
     v2 = (unsigned __int64)var_38[0];
-    v3 = GetCurrentProcessId();
-    v4 = GetCurrentThreadId();
+    process_id = GetCurrentProcessId();
+    thread_id = GetCurrentThreadId();
     v5 = GetTickCount();
     QueryPerformanceCounter(var_38 + 1);
-    v6 = (unsigned __int64)(unsigned int)v4 ^ ((unsigned __int64)(unsigned int)v3 ^ (v2 ^ (unsigned __int64)var_38[1]));
+    v6 = (unsigned __int64)(unsigned int)thread_id ^ ((unsigned __int64)(unsigned int)process_id ^ (v2 ^ (unsigned __int64)var_38[1]));
     v7 = ((unsigned int)v5 ^ v6) & 0xffffffffffffULL;
     if (v7 == v1) {
       v7 = 0x2b992ddfa233ULL;
@@ -1653,11 +1653,11 @@ __int64 sub_403580(struct_15 *a1)
 
 __int64 sub_403610(char *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  unsigned __int64 v1;
+  unsigned __int64 length;
 
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
-  v1 = strlen(a1);
-  if (v1 < 9) {
+  length = strlen(a1);
+  if (length < 9) {
     UNRECOVERED();
   }
   return 0;
@@ -1676,10 +1676,10 @@ __int64 sub_403610(char *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned 
 // UNRECOVERED
 // function at 0x39b0, read from the machine it runs on
 
-__int64 sub_4039b0(char *a1, char *a2, _QWORD a3)
+__int64 sub_4039b0(char *a1, char *a2, _QWORD length)
 {
 
-  return (unsigned int)strncmp(a1, a2, a3);
+  return (unsigned int)strncmp(a1, a2, length);
 }
 
 // function at 0x39b8, read from the machine it runs on
@@ -1692,11 +1692,11 @@ __int64 sub_4039b8(char *a1)
 
 // function at 0x39e0, read from the machine it runs on
 
-void sub_4039e0(void *a1, void *a2, _QWORD a3)
+void sub_4039e0(void *a1, void *a2, _QWORD size)
 {
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  memcpy(a1, a2, a3);
+  memcpy(a1, a2, size);
   return;
 }
 
@@ -1781,16 +1781,16 @@ __int64 sub_403bf0(__int64 a1, struct_17 *a2, _QWORD a3, _QWORD a4)
     unsigned __int16 f_e;
     unsigned __int8 unknown_10[56];
   } LocalFrame;
-  __int64 v1;
-  __int64 v2;
+  __int64 module;
+  __int64 procedure_address;
   unsigned int v3;
   void **v4;
   char *v5;
-  __int64 v6;
-  int v7;
-  void *v8;
+  __int64 length;
+  int comparison;
+  void *file;
   char *v9;
-  void *v10;
+  void *file2;
   __int64 v11;
   __int64 v12;
   __int64 v13;
@@ -1799,11 +1799,11 @@ __int64 sub_403bf0(__int64 a1, struct_17 *a2, _QWORD a3, _QWORD a4)
 
   sub_402560(a1, a2, a3, a4);
   memcpy((char *)((__int64)&frame + 6),".EncryptMe", 10);
-  v1 = LoadLibraryA("advapi32");
-  if (v1 != 0) {
-    v2 = GetProcAddress(v1,"SystemFunction036");
-    qword_409040 = v2;
-    if (v2 != 0) {
+  module = LoadLibraryA("advapi32");
+  if (module != 0) {
+    procedure_address = GetProcAddress(module,"SystemFunction036");
+    qword_409040 = procedure_address;
+    if (procedure_address != 0) {
       if ((int)a1 >= 2) {
         sub_4021d0();
         v3 = 0;
@@ -1814,35 +1814,35 @@ __int64 sub_403bf0(__int64 a1, struct_17 *a2, _QWORD a3, _QWORD a4)
           if (v5 == (char *)0x0) {
             break;
           }
-          v6 = (__int64)strlen(v5);
-          if ((int)v6 - 10 < 1) {
+          length = (__int64)strlen(v5);
+          if ((int)length - 10 < 1) {
             a2 = (struct_17 *)v4;
           }
           else {
-            v7 = memcmp(v5 + (__int64)((int)v6 - 10),(void *)((__int64)&frame + 6), 10);
-            if (v7 == 0) {
-              v8 = fopen(v5,(char *)"rb");
-              if (v8 == (void *)0x0) {
+            comparison = memcmp(v5 + (__int64)((int)length - 10),(void *)((__int64)&frame + 6), 10);
+            if (comparison == 0) {
+              file = fopen(v5,(char *)"rb");
+              if (file == (void *)0x0) {
                 a2 = (struct_17 *)v4;
               }
               else {
                 v9 = _strdup((char *)a2->f_8);
-                strcpy(v9 + ((int)v6 - 10),(char *)".Encrypted");
-                v10 = fopen(v9,(char *)"rb");
-                if (v10 == (void *)0x0) {
-                  v10 = fopen(v9,(char *)"wb");
-                  if (v10 == (void *)0x0) {
+                strcpy(v9 + ((int)length - 10),(char *)".Encrypted");
+                file2 = fopen(v9,(char *)"rb");
+                if (file2 == (void *)0x0) {
+                  file2 = fopen(v9,(char *)"wb");
+                  if (file2 == (void *)0x0) {
                     goto LABEL_403d61;
                   }
-                  sub_4022a3(v10, v8);
+                  sub_4022a3(file2, file);
                   v11 = (__int64)a2->f_8;
                   v12 = (*(code *)qword_404110)(2, 0, v11);
                   fprintf(v12,"%s\n", v11);
                   v3++;
                 }
-                fclose(v10);
+                fclose(file2);
 LABEL_403d61:
-                fclose(v8);
+                fclose(file);
                 free(v9);
                 a2 = (struct_17 *)&a2->f_8;
               }
@@ -2274,7 +2274,7 @@ __int64 sub_40239b(void)
   __int64 v3;
   unsigned __int8 *v4;
   unsigned __int8 *v5;
-  void *v6;
+  void *file;
   _BYTE var_130 [304];
 
   v1 = SHGetFolderPathA(0, 0, 0, 0,(__int64)var_130 + 4);
@@ -2287,15 +2287,15 @@ __int64 sub_40239b(void)
   v5 = v4 + v3;
   *v5 = 0;
   _snprintf(v4, v3,"%s\\HOW_TO_DECRYPT.txt",(__int64)var_130 + 4,(__int64)var_130 + 4);
-  v6 = fopen((char *)v4,(char *)&byte_406176);
-  fputs((char *)"~*~*~* The FLARE-ON Encryptor ~*~*~*\n\nAll your files have been encrypted with a powerful combination of\nsymmetric and asymmetric cryptography. Do not tamper with the encrypted files.\nIt is of no use and will only risk corrupting your data.\n\nTo get your files decrypted send lots of cryptocurrency over Tor.\n\nYou'll need to copy and paste us these values to get your key.\n\n<", v6);
-  sub_401af6(v6,&byte_4050a0, 0, 0);
-  fputs((char *)",\n", v6);
-  sub_401af6(v6,&byte_409100, 0, 0);
-  fputs((char *)",\n", v6);
-  sub_401af6(v6,&byte_409060, 0, 0);
-  fputs((char *)">\n\n", v6);
-  fclose(v6);
+  file = fopen((char *)v4,(char *)&byte_406176);
+  fputs((char *)"~*~*~* The FLARE-ON Encryptor ~*~*~*\n\nAll your files have been encrypted with a powerful combination of\nsymmetric and asymmetric cryptography. Do not tamper with the encrypted files.\nIt is of no use and will only risk corrupting your data.\n\nTo get your files decrypted send lots of cryptocurrency over Tor.\n\nYou'll need to copy and paste us these values to get your key.\n\n<", file);
+  sub_401af6(file,&byte_4050a0, 0, 0);
+  fputs((char *)",\n", file);
+  sub_401af6(file,&byte_409100, 0, 0);
+  fputs((char *)",\n", file);
+  sub_401af6(file,&byte_409060, 0, 0);
+  fputs((char *)">\n\n", file);
+  fclose(file);
   free(v4);
   return 0;
 }
@@ -2306,14 +2306,14 @@ __int64 sub_403310(void)
 {
   struct_14 *v1;
   __int64 v2;
-  __int64 v3;
+  __int64 error_code;
 
   EnterCriticalSection(&byte_409a80);
   for (v1 = off_409a60; v1 != (struct_14 *)0x0; v1 = v1->f_10) {
     // never ran
     v2 = TlsGetValue((unsigned __int64)(unsigned int)v1->f_0);
-    v3 = GetLastError();
-    if ((int)v3 == 0 && v2 != 0) {
+    error_code = GetLastError();
+    if ((int)error_code == 0 && v2 != 0) {
       v1->f_8(v2);
     }
   }

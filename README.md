@@ -45,13 +45,13 @@ Native programs only for now; .NET and programs that hold another language come 
 | 2017 | [4 notepad](2017-04-notepad) | 2 of 6 | 50 | not verified |
 | 2017 | [6 payload](2017-06-payload) | 197 of 203 | 10840 | not verified |
 | 2017 | [7 zsud](2017-07-zsud) | 224 of 305 | 15106 | not verified |
-| 2017 | [11 covfefe](2017-11-covfefe) | 3 of 8 | 549 | read against the machine code |
+| 2017 | [11 covfefe](2017-11-covfefe) | 3 of 8 | 549 | checked by execution |
 | 2017 | [12 coolprogram](2017-12-coolprogram) | 24 of 157 | 2578 | not verified |
 | 2018 | [7 WorldOfWarcraft](2018-07-WorldOfWarcraft) | 27 of 36 | 1631 | not verified |
 | 2018 | [9 leet_editr](2018-09-leet_editr) | 44 of 64 | 1539 | not verified |
 | 2018 | [10 golf](2018-10-golf) | 27 of 29 | 71775 | not verified |
 | 2018 | [11 malware_skillz](2018-11-malware_skillz) | 24 of 156 | 2487 | not verified |
-| 2019 | [2 Overlong](2019-02-Overlong) | 3 of 3 | 106 | read against the machine code |
+| 2019 | [2 Overlong](2019-02-Overlong) | 3 of 3 | 106 | checked by execution |
 | 2019 | [9 reloaderd](2019-09-reloaderd) | 0 of 64 | 194 | not verified |
 | 2019 | [10 Mugatuware](2019-10-Mugatuware) | 158 of 219 | 8998 | not verified |
 | 2019 | [11 vv_max](2019-11-vv_max) | 307 of 316 | 18582 | not verified |
@@ -67,3 +67,15 @@ Native programs only for now; .NET and programs that hold another language come 
 | 2022 | [3 magic8ball](2022-03-magic8ball) | 50 of 96 | 2238 | not verified |
 | 2022 | [4 darn_mice](2022-04-darn_mice) | 407 of 444 | 17465 | not verified |
 | 2022 | [5 t8](2022-05-t8) | 494 of 549 | 28217 | not verified |
+| 2022 | [9 encryptor](2022-09-encryptor) | 52 of 57 | 2342 | read against the machine code |
+| 2023 | [1 X](2023-01-X) | 212 of 224 | 14835 | not verified |
+| 2023 | [3 mypassion](2023-03-mypassion) | 138 of 153 | 6299 | not verified |
+| 2023 | [4 aimbot](2023-04-aimbot) | 46 of 51 | 6355 | not verified |
+| 2023 | [5 AmongRust](2023-05-AmongRust) | 149 of 169 | 10379 | not verified |
+| 2023 | [7 FlareSay](2023-07-FlareSay) | 2 of 3 | 104 | not verified |
+| 2023 | [8 flake](2023-08-flake) | 292 of 315 | 30913 | not verified |
+| 2023 | [9 where_am_i](2023-09-where_am_i) | 18 of 51 | 353 | not verified |
+| 2023 | [10 over_the_rainbow](2023-10-over_the_rainbow) | 793 of 859 | 71398 | not verified |
+| 2023 | [11 hvm](2023-11-hvm) | 287 of 293 | 16537 | not verified |
+| 2023 | [12 y0da](2023-12-y0da) | 17 of 19 | 9107 | not verified |
+| 2024 | [1 frog](2024-01-frog) | 739 of 820 | 41621 | not verified |
