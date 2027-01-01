@@ -15,12 +15,22 @@ Flare-On challenges turned back into C.
 - it finds the loops, conditions, calls and variables again, and writes C;
 - the recording says where computed jumps and calls really go. A branch that never ran is read from the program file and marked `// never ran`.
 
-**3. Check.** The C is compiled and compared with the original machine code on thousands of inputs. One difference and it is not published.
+**3. Check.** The C is compiled. Then it is checked in one of two ways, and each table below says which: run against the original machine code on thousands of inputs, or read against the machine code by a reviewer.
 
-## Challenges
+## Compared by execution
 
 | year | challenge | functions right | runs compared | different |
 |---|---|---|---|---|
 | 2017 | [2, IgniteMe.exe](2017-02-IgniteMe) | 5 of 5 | 21,000 | 0 |
 
-Each folder has the challenge program, the pseudo-code, a solver and how it was checked. The programs belong to the Flare-On authors.
+The IgniteMe folder has the challenge program, the pseudo-code, a solver and how it was checked. The programs belong to the Flare-On authors.
+
+## Read against the machine code, not run
+
+This is a weaker check: a mistake can be missed. These folders hold the pseudo-code only.
+
+| year | challenge | functions written | what was read |
+|---|---|---|---|
+| 2017 | [11, covfefe](2017-11-covfefe) | 3 of 3 of its own | all three |
+| 2019 | [2, Overlong](2019-02-Overlong) | 3 of 3 | all three |
+| 2022 | [9, encryptor](2022-09-encryptor) | 48 of 54 | four of them; the encryption loop of main is not rebuilt |
