@@ -1,61 +1,3 @@
-#define CloseHandle CloseHandle_of_headers
-#define CreateDirectoryA CreateDirectoryA_of_headers
-#define CreateFileA CreateFileA_of_headers
-#define CreateProcessA CreateProcessA_of_headers
-#define CreateRemoteThread CreateRemoteThread_of_headers
-#define CreateWindowExA CreateWindowExA_of_headers
-#define CreateWindowExW CreateWindowExW_of_headers
-#define DefWindowProcA DefWindowProcA_of_headers
-#define DeleteCriticalSection DeleteCriticalSection_of_headers
-#define DeleteObject DeleteObject_of_headers
-#define DispatchMessageA DispatchMessageA_of_headers
-#define EnterCriticalSection EnterCriticalSection_of_headers
-#define ExitProcess ExitProcess_of_headers
-#define ExpandEnvironmentStringsA ExpandEnvironmentStringsA_of_headers
-#define FindResourceA FindResourceA_of_headers
-#define GetCurrentProcessId GetCurrentProcessId_of_headers
-#define GetCurrentThreadId GetCurrentThreadId_of_headers
-#define GetExitCodeProcess GetExitCodeProcess_of_headers
-#define GetFileSizeEx GetFileSizeEx_of_headers
-#define GetLastError GetLastError_of_headers
-#define GetMessageA GetMessageA_of_headers
-#define GetModuleHandleA GetModuleHandleA_of_headers
-#define GetProcAddress GetProcAddress_of_headers
-#define GetStartupInfoA GetStartupInfoA_of_headers
-#define GetSystemTimeAsFileTime GetSystemTimeAsFileTime_of_headers
-#define GetTickCount GetTickCount_of_headers
-#define GetWindowLongPtrA GetWindowLongPtrA_of_headers
-#define InitializeCriticalSection InitializeCriticalSection_of_headers
-#define InternetCloseHandle InternetCloseHandle_of_headers
-#define InternetOpenA InternetOpenA_of_headers
-#define InternetOpenUrlA InternetOpenUrlA_of_headers
-#define InternetReadFile InternetReadFile_of_headers
-#define LeaveCriticalSection LeaveCriticalSection_of_headers
-#define LoadCursorA LoadCursorA_of_headers
-#define LoadIconA LoadIconA_of_headers
-#define LoadResource LoadResource_of_headers
-#define LockResource LockResource_of_headers
-#define PostQuitMessage PostQuitMessage_of_headers
-#define QueryPerformanceCounter QueryPerformanceCounter_of_headers
-#define ReadFile ReadFile_of_headers
-#define RegisterClassExA RegisterClassExA_of_headers
-#define SHFileOperationA SHFileOperationA_of_headers
-#define SetUnhandledExceptionFilter SetUnhandledExceptionFilter_of_headers
-#define ShowWindow ShowWindow_of_headers
-#define SizeofResource SizeofResource_of_headers
-#define Sleep Sleep_of_headers
-#define TerminateProcess TerminateProcess_of_headers
-#define TlsGetValue TlsGetValue_of_headers
-#define TranslateMessage TranslateMessage_of_headers
-#define VirtualAllocEx VirtualAllocEx_of_headers
-#define WriteFile WriteFile_of_headers
-#define WriteProcessMemory WriteProcessMemory_of_headers
-#define __getmainargs __getmainargs_of_headers
-#define __lconv_init __lconv_init_of_headers
-#define __set_app_type __set_app_type_of_headers
-#define _amsg_exit _amsg_exit_of_headers
-#define _cexit _cexit_of_headers
-#define _initterm _initterm_of_headers
 #define _onexit _onexit_of_headers
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdlib.h>
@@ -65,64 +7,6 @@
 #include <stdbool.h>
 #include <stdint.h>
 
-#undef CloseHandle
-#undef CreateDirectoryA
-#undef CreateFileA
-#undef CreateProcessA
-#undef CreateRemoteThread
-#undef CreateWindowExA
-#undef CreateWindowExW
-#undef DefWindowProcA
-#undef DeleteCriticalSection
-#undef DeleteObject
-#undef DispatchMessageA
-#undef EnterCriticalSection
-#undef ExitProcess
-#undef ExpandEnvironmentStringsA
-#undef FindResourceA
-#undef GetCurrentProcessId
-#undef GetCurrentThreadId
-#undef GetExitCodeProcess
-#undef GetFileSizeEx
-#undef GetLastError
-#undef GetMessageA
-#undef GetModuleHandleA
-#undef GetProcAddress
-#undef GetStartupInfoA
-#undef GetSystemTimeAsFileTime
-#undef GetTickCount
-#undef GetWindowLongPtrA
-#undef InitializeCriticalSection
-#undef InternetCloseHandle
-#undef InternetOpenA
-#undef InternetOpenUrlA
-#undef InternetReadFile
-#undef LeaveCriticalSection
-#undef LoadCursorA
-#undef LoadIconA
-#undef LoadResource
-#undef LockResource
-#undef PostQuitMessage
-#undef QueryPerformanceCounter
-#undef ReadFile
-#undef RegisterClassExA
-#undef SHFileOperationA
-#undef SetUnhandledExceptionFilter
-#undef ShowWindow
-#undef SizeofResource
-#undef Sleep
-#undef TerminateProcess
-#undef TlsGetValue
-#undef TranslateMessage
-#undef VirtualAllocEx
-#undef WriteFile
-#undef WriteProcessMemory
-#undef __getmainargs
-#undef __lconv_init
-#undef __set_app_type
-#undef _amsg_exit
-#undef _cexit
-#undef _initterm
 #undef _onexit
 typedef uint8_t _BYTE;
 typedef uint16_t _WORD;
@@ -4749,7 +4633,7 @@ unsigned __int8 byte_4e004f[65537] = {239, 144, 145, 226, 13, 22, 113, 178, 50, 
 // function at 0x1010, read from the machine it runs on
 // a way not written: it reads at a place no argument leads to, at 0x1051
 
-void sub_401010(double a1, double a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_401010(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
 
   // the parameters after the first 0 are for the way not written: what it reads there could not be told apart
@@ -4804,7 +4688,7 @@ __int64 sub_401180(void)
   void *v17;
   __int64 v18;
   void **v19;
-  __int64 length;
+  __int64 v20;
   __int64 v21;
   void *v22;
   unsigned int v23;
@@ -4945,8 +4829,8 @@ LABEL_4012f7:
     v18 = 0;
     while (true) {
       v19 = (void **)(v16 + v18);
-      length = sub_4046a0((char *)*v19);
-      v21 = length + 1;
+      v20 = sub_4046a0((char *)*v19);
+      v21 = v20 + 1;
       v22 = sub_4046c8(v21);
       *(void **)(v15 + v18) = (void *)v22;
       v18 += 8;
@@ -5032,7 +4916,7 @@ __int64 sub_401fd0(_QWORD a1, _QWORD a2, _QWORD a3, unsigned int a4)
   __int64 v2;
   __int64 v3;
   __int64 v4;
-  __int64 window;
+  __int64 v5;
   __int64 v6;
   LocalFrame frame;
 
@@ -5053,8 +4937,8 @@ __int64 sub_401fd0(_QWORD a1, _QWORD a2, _QWORD a3, unsigned int a4)
   if ((unsigned __int16)v4 == 0) {
     return 0;
   }
-  window = CreateWindowExA(0,&byte_405010,"BananaAimBot", 0xcf0000, 0x80000000LL, 0x80000000LL, 400LL, 150LL, 0LL, 0LL, a1, 0LL);
-  ShowWindow(window,(unsigned __int64)a4);
+  v5 = CreateWindowExA(0,&byte_405010,"BananaAimBot", 0xcf0000, 0x80000000LL, 0x80000000LL, 400LL, 150LL, 0LL, 0LL, a1, 0LL);
+  ShowWindow(v5,(unsigned __int64)a4);
   while (true) {
     v6 = GetMessageA(&frame, 0, 0, 0);
     if ((int)v6 == 0) {
@@ -5071,9 +4955,9 @@ __int64 sub_401fd0(_QWORD a1, _QWORD a2, _QWORD a3, unsigned int a4)
 __int64 sub_402af0(_QWORD a1, __int64 a2, __int64 a3, __int64 a4)
 {
   __int64 v1;
-  __int64 window;
+  __int64 v2;
   __int64 v3;
-  __int64 window2;
+  __int64 v4;
 
   // how many arguments the function at 0x402150 takes could not be read: it is given what the registers hold
   if ((int)a2 == 2) {
@@ -5098,11 +4982,11 @@ __int64 sub_402af0(_QWORD a1, __int64 a2, __int64 a3, __int64 a4)
     return DefWindowProcA(a1, a2, a3, a4);
   }
   v1 = GetWindowLongPtrA(a1, 0xfffffffaLL, a3, a4);
-  window = CreateWindowExW(0,&byte_406328,&byte_4062e8, 0x50010001, 10LL, 70LL, 300LL, 30LL, a1, 0LL, v1, 0LL);
-  qword_409038 = window;
+  v2 = CreateWindowExW(0,&byte_406328,&byte_4062e8, 0x50010001, 10LL, 70LL, 300LL, 30LL, a1, 0LL, v1, 0LL);
+  qword_409038 = v2;
   v3 = GetWindowLongPtrA(a1, 0xfffffffaLL, 0, 0, 10LL, 70LL, 300LL, 30LL, a1, 0LL, v1, 0LL);
-  window2 = CreateWindowExW(0,&byte_4063f8,&byte_406338, 0x50000000, 0LL, 0LL, 350LL, 50LL, a1, 0LL, v3, 0LL);
-  qword_409030 = window2;
+  v4 = CreateWindowExW(0,&byte_4063f8,&byte_406338, 0x50000000, 0LL, 0LL, 350LL, 50LL, a1, 0LL, v3, 0LL);
+  qword_409030 = v4;
   return 0;
 }
 
@@ -5177,8 +5061,8 @@ void sub_4032c0(void)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
-  __int64 process_id;
-  __int64 thread_id;
+  __int64 v3;
+  __int64 v4;
   __int64 v5;
   unsigned __int64 v6;
   unsigned __int64 v7;
@@ -5191,11 +5075,11 @@ void sub_4032c0(void)
   if (v1 == 0x2b992ddfa232LL) {
     GetSystemTimeAsFileTime(var_38);
     v2 = (unsigned __int64)var_38[0];
-    process_id = GetCurrentProcessId();
-    thread_id = GetCurrentThreadId();
+    v3 = GetCurrentProcessId();
+    v4 = GetCurrentThreadId();
     v5 = GetTickCount();
     QueryPerformanceCounter(var_38 + 1);
-    v6 = (unsigned __int64)(unsigned int)thread_id ^ ((unsigned __int64)(unsigned int)process_id ^ (v2 ^ (unsigned __int64)var_38[1]));
+    v6 = (unsigned __int64)(unsigned int)v4 ^ ((unsigned __int64)(unsigned int)v3 ^ (v2 ^ (unsigned __int64)var_38[1]));
     v7 = ((unsigned int)v5 ^ v6) & 0xffffffffffffULL;
     if (v7 == v1) {
       v7 = 0x2b992ddfa233ULL;
@@ -5344,11 +5228,11 @@ __int64 sub_404270(struct_14 *a1)
 
 __int64 sub_404300(char *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  unsigned __int64 length;
+  unsigned __int64 v1;
 
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
-  length = strlen(a1);
-  if (length < 9) {
+  v1 = strlen(a1);
+  if (v1 < 9) {
     UNRECOVERED();
   }
   return 0;
@@ -5367,10 +5251,10 @@ __int64 sub_404300(char *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned 
 // UNRECOVERED
 // function at 0x4698, read from the machine it runs on
 
-__int64 sub_404698(char *a1, char *a2, _QWORD length)
+__int64 sub_404698(char *a1, char *a2, _QWORD a3)
 {
 
-  return (unsigned int)strncmp(a1, a2, length);
+  return (unsigned int)strncmp(a1, a2, a3);
 }
 
 // function at 0x46a0, read from the machine it runs on
@@ -5383,11 +5267,11 @@ __int64 sub_4046a0(char *a1)
 
 // function at 0x46c0, read from the machine it runs on
 
-void sub_4046c0(void *a1, void *a2, _QWORD size)
+void sub_4046c0(void *a1, void *a2, _QWORD a3)
 {
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  memcpy(a1, a2, size);
+  memcpy(a1, a2, a3);
   return;
 }
 
@@ -5776,7 +5660,7 @@ __int64 sub_401e80(_QWORD a1, char *a2)
   __int64 v2;
   __int64 v3;
   __int64 v4;
-  __int64 module;
+  __int64 v5;
   __int64 v6;
 
   v1 = sub_4046a0(a2);
@@ -5789,8 +5673,8 @@ __int64 sub_401e80(_QWORD a1, char *a2)
   if ((int)v4 == 0) {
     return 0;
   }
-  module = GetModuleHandleA("kernel32.dll");
-  v6 = GetProcAddress(module,"LoadLibraryA");
+  v5 = GetModuleHandleA("kernel32.dll");
+  v6 = GetProcAddress(v5,"LoadLibraryA");
   if (v6 == 0) {
     return 0;
   }
@@ -5883,7 +5767,7 @@ __int64 sub_402150(_QWORD a1, unsigned __int64 a2, unsigned __int64 a3, unsigned
   unsigned __int8 *v21;
   unsigned __int8 *v22;
   __int64 v23;
-  __int64 module;
+  __int64 v24;
   __int64 v25;
   __int64 v26;
   __int64 v27;
@@ -5983,12 +5867,12 @@ __int64 sub_402150(_QWORD a1, unsigned __int64 a2, unsigned __int64 a3, unsigned
       if (v23 == -1) {
         return v23;
       }
-      module = GetModuleHandleA(0);
-      v25 = FindResourceA(module, 1, 10);
+      v24 = GetModuleHandleA(0);
+      v25 = FindResourceA(v24, 1, 10);
       if (v25 != 0) {
-        v26 = SizeofResource(module, v25);
+        v26 = SizeofResource(v24, v25);
         if ((int)v26 != 0) {
-          v27 = LoadResource(module, v25);
+          v27 = LoadResource(v24, v25);
           if (v27 != 0) {
             v28 = LockResource(v27);
             v29 = sub_401f50(v28,(unsigned __int64)(unsigned int)v26);
@@ -6000,15 +5884,15 @@ __int64 sub_402150(_QWORD a1, unsigned __int64 a2, unsigned __int64 a3, unsigned
               if (v23 == -1) {
                 return v23;
               }
-              v31 = FindResourceA(module, 2, 10);
+              v31 = FindResourceA(v24, 2, 10);
               if (v31 == 0) {
                 return CloseHandle(v23);
               }
-              v32 = SizeofResource(module, v31);
+              v32 = SizeofResource(v24, v31);
               if ((int)v32 == 0) {
                 return CloseHandle(v23);
               }
-              v33 = LoadResource(module, v31);
+              v33 = LoadResource(v24, v31);
               if (v33 == 0) {
                 return CloseHandle(v23);
               }
@@ -6029,11 +5913,11 @@ __int64 sub_402150(_QWORD a1, unsigned __int64 a2, unsigned __int64 a3, unsigned
                   }
                   v39 = CreateFileA(v4, 0x40000000, 0, 0, 2LL, 128LL, 0LL);
                   if (v39 != -1) {
-                    v40 = FindResourceA(module, 3, 10);
+                    v40 = FindResourceA(v24, 3, 10);
                     if (v40 != 0) {
-                      v41 = SizeofResource(module, v40);
+                      v41 = SizeofResource(v24, v40);
                       if ((int)v41 != 0) {
-                        v42 = LoadResource(module, v40);
+                        v42 = LoadResource(v24, v40);
                         if (v42 == 0) {
                           goto LABEL_4029cc;
                         }
@@ -6319,14 +6203,14 @@ __int64 sub_404000(void)
 {
   struct_13 *v1;
   __int64 v2;
-  __int64 error_code;
+  __int64 v3;
 
   EnterCriticalSection(&byte_409900);
   for (v1 = off_4098e0; v1 != (struct_13 *)0x0; v1 = v1->f_10) {
     // never ran
     v2 = TlsGetValue((unsigned __int64)(unsigned int)v1->f_0);
-    error_code = GetLastError();
-    if ((int)error_code == 0 && v2 != 0) {
+    v3 = GetLastError();
+    if ((int)v3 == 0 && v2 != 0) {
       v1->f_8(v2);
     }
   }

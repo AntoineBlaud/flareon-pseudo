@@ -1,11 +1,9 @@
-#define ExitProcess ExitProcess_of_headers
 #define printf printf_of_headers
 #include <intrin.h>
 #include <stdarg.h>
 #include <stdbool.h>
 #include <stdint.h>
 
-#undef ExitProcess
 #undef printf
 typedef uint8_t _BYTE;
 typedef uint16_t _WORD;
@@ -22,7 +20,7 @@ int __cdecl sub_401000();
 
 // variables of the program, as they are when it starts: their name says where they are
 #pragma pack(push, 1)
-unsigned __int8 byte_4ce000[512] = {116, 104, 101, 32, 111, 110, 101, 32, 119, 104, 111, 32, 115, 101, 101, 107, 115, 32, 102, 105, 110, 100, 115, 46, 46, 46, 10}; // its end is not proven
+unsigned __int8 byte_4ce000[512] = "the one who seeks finds...\n"; // its end is not proven
 #pragma pack(pop)
 
 

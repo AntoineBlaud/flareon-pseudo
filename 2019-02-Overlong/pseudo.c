@@ -1,10 +1,8 @@
-#define MessageBoxA MessageBoxA_of_headers
 #include <intrin.h>
 #include <stdarg.h>
 #include <stdbool.h>
 #include <stdint.h>
 
-#undef MessageBoxA
 typedef uint8_t _BYTE;
 typedef uint16_t _WORD;
 typedef uint32_t _DWORD;
@@ -66,19 +64,19 @@ int __cdecl sub_401000(int a1, int a2)
 
 int __cdecl sub_401160(int a1, int a2, unsigned int a3)
 {
-  unsigned int index;
+  unsigned int v1;
   int v2;
   int v3;
 
-  for (index = 0; a3 > index; index++) {
-    v2 = a1 + (int)index;
+  for (v1 = 0; a3 > v1; v1++) {
+    v2 = a1 + (int)v1;
     v3 = sub_401000(v2, a2);
     if (*(_BYTE *)v2 == 0) {
-      return index;
+      return v1;
     }
     a2 += v3;
   }
-  return index;
+  return v1;
 }
 
 

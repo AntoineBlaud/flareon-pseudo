@@ -266,25 +266,9 @@ struct struct_39 { // 416 bytes
   __int64 f_80;
   __int64 f_88;
   __int64 f_90;
-  unsigned __int8 f_98;
-  unsigned __int8 unknown_99[128];
+  unsigned __int8 unknown_98[129];
   __int64 f_119;
-  __int64 f_121;
-  __int64 f_129;
-  __int64 f_131;
-  __int64 f_139;
-  __int64 f_141;
-  __int64 f_149;
-  __int64 f_151;
-  __int64 f_159;
-  __int64 f_161;
-  __int64 f_169;
-  __int64 f_171;
-  __int64 f_179;
-  __int64 f_181;
-  __int64 f_189;
-  __int64 f_191;
-  unsigned __int8 unknown_199[7];
+  unsigned __int8 unknown_121[127];
 };
 
 struct struct_40 { // 136 bytes
@@ -343,9 +327,7 @@ struct struct_53 { // 72 bytes, several in a row
   __int64 f_30;
   int f_38;
   unsigned __int8 f_3c;
-  unsigned __int8 f_3d;
-  unsigned __int8 f_3e;
-  unsigned __int8 unknown_3f[9];
+  unsigned __int8 unknown_3d[11];
 };
 
 struct struct_54 { // 120 bytes
@@ -418,12 +400,8 @@ struct struct_62 { // 24 bytes
 #pragma pack(pop)
 
 static __inline uint32_t cpuid_of(uint32_t leaf, uint32_t sub, int k) { int r[4]; __cpuidex(r, (int)leaf, (int)sub); return (uint32_t)r[k]; }
-static unsigned long long second_result; // the second value a function gives back, in rdx
 static void UNRECOVERED_here(void) { for (;;) __debugbreak(); }
 void *memset(void *, int, size_t);
-#ifndef SECOND_GIVEN
-#define SECOND_GIVEN() second_result
-#endif
 #ifndef UNRECOVERED
 #define UNRECOVERED() UNRECOVERED_here() // what the program does there is not known: it stops
 #endif
@@ -635,29 +613,7 @@ struct data_7ff73eba41c8 { // next to each other, as in the program
   unsigned __int8 byte_7ff73eba4400[336]; // its end is not proven
   unsigned __int8 byte_7ff73eba4550[80]; // its end is not proven
   void *off_7ff73eba45a0[1]; // its end is not proven
-  unsigned __int8 more_7ff73eba45a8[8];
-  void *more_7ff73eba45b0[1];
-  unsigned __int8 more_7ff73eba45b8[8];
-  void *more_7ff73eba45c0[1];
-  unsigned __int8 more_7ff73eba45c8[8];
-  void *more_7ff73eba45d0[1];
-  unsigned __int8 more_7ff73eba45d8[8];
-  void *more_7ff73eba45e0[1];
-  unsigned __int8 more_7ff73eba45e8[8];
-  void *more_7ff73eba45f0[1];
-  unsigned __int8 more_7ff73eba45f8[24];
-  void *more_7ff73eba4610[1];
-  unsigned __int8 more_7ff73eba4618[8];
-  void *more_7ff73eba4620[1];
-  unsigned __int8 more_7ff73eba4628[8];
-  void *more_7ff73eba4630[1];
-  unsigned __int8 more_7ff73eba4638[8];
-  void *more_7ff73eba4640[1];
-  unsigned __int8 more_7ff73eba4648[56];
-  void *more_7ff73eba4680[1];
-  unsigned __int8 more_7ff73eba4688[8];
-  void *more_7ff73eba4690[1];
-  unsigned __int8 more_7ff73eba4698[8];
+  void *more_7ff73eba45a8[31];
   unsigned __int8 byte_7ff73eba46a0[1904]; // its end is not proven
   unsigned __int8 byte_7ff73eba4e10[1776]; // its end is not proven
   __int64 qword_7ff73eba5500[36]; // its end is not proven
@@ -1580,29 +1536,9 @@ struct data_7ff73eba41c8 data_7ff73eba41c8 = {
   {0},
   {109, 0, 115, 0, 99, 0, 111, 0, 114, 0, 101, 0, 101, 0, 46, 0, 100, 0, 108, 0, 108},
   {(void *)sub_7ff73eb988a4},
-  {0},
-  {(void *)sub_7ff73eb988ec},
-  {0},
-  {(void *)sub_7ff73eb9cdb0},
-  {0},
-  {(void *)sub_7ff73eb93544},
-  {0},
-  {(void *)sub_7ff73eb9b988},
-  {0},
-  {(void *)sub_7ff73eb9ceb0},
-  {0},
-  {(void *)sub_7ff73eb99974},
-  {0},
-  {(void *)sub_7ff73eb9bfb4},
-  {0},
-  {(void *)sub_7ff73eb9830c},
-  {0},
-  {(void *)sub_7ff73eb9af60},
-  {0},
-  {(void *)sub_7ff73eb93544},
-  {0},
-  {(void *)sub_7ff73eb988b8},
-  {0},
+  {0, (void *)sub_7ff73eb988ec, 0, (void *)sub_7ff73eb9cdb0, 0, (void *)sub_7ff73eb93544, 0, (void *)sub_7ff73eb9b988, 0, 
+  (void *)sub_7ff73eb9ceb0, 0, 0, 0, (void *)sub_7ff73eb99974, 0, (void *)sub_7ff73eb9bfb4, 0, (void *)sub_7ff73eb9830c, 0, 
+  (void *)sub_7ff73eb9af60, 0, 0, 0, 0, 0, 0, 0, (void *)sub_7ff73eb93544, 0, (void *)sub_7ff73eb988b8},
   {0},
   {0},
   {0LL, 0LL, (__int64)(void *)&byte_7ff73eba5620, 0LL, 0LL, 0LL, (__int64)(void *)&byte_7ff73eba4220, 0LL, 0LL, 0LL, 0LL, 0LL, 0LL, 0LL, 0LL, 
@@ -4452,7 +4388,6 @@ _QWORD a4;
       UNRECOVERED();
     }
     v2 = dword_7ff73ebae058;
-    SECOND_GIVEN();
   }
   v4 = sub_7ff73eb9cbec((unsigned __int64)v2,-1LL);
   if ((int)v4 == 0) {
@@ -5614,10 +5549,15 @@ __int64 sub_7ff73eb9cbd4(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 
 // function at 0xcbe4, read from the machine it runs on
 
-__int64 sub_7ff73eb9cbe4(_QWORD a1)
+__int64 sub_7ff73eb9cbe4(a1, a2, a3, a4)
+_QWORD a1;
+_QWORD a2;
+_QWORD a3;
+_QWORD a4;
+
 {
 
-  return (*(code *)qword_7ff73eba3290)(a1);
+  return (*(code *)qword_7ff73eba3290)(a1, a2, a3, a4);
 }
 
 // function at 0xcbec, read from the machine it runs on

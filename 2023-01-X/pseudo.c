@@ -1,82 +1,8 @@
-#define DecodePointer DecodePointer_of_headers
-#define DeleteCriticalSection DeleteCriticalSection_of_headers
-#define DeregisterEventSource DeregisterEventSource_of_headers
-#define EncodePointer EncodePointer_of_headers
-#define EnterCriticalSection EnterCriticalSection_of_headers
-#define FreeLibrary FreeLibrary_of_headers
-#define GetCurrentProcess GetCurrentProcess_of_headers
-#define GetCurrentProcessId GetCurrentProcessId_of_headers
-#define GetCurrentThreadId GetCurrentThreadId_of_headers
-#define GetEnvironmentVariableW GetEnvironmentVariableW_of_headers
-#define GetFileAttributesExW GetFileAttributesExW_of_headers
-#define GetFullPathNameW GetFullPathNameW_of_headers
-#define GetLastError GetLastError_of_headers
-#define GetModuleFileNameW GetModuleFileNameW_of_headers
-#define GetModuleHandleExW GetModuleHandleExW_of_headers
-#define GetModuleHandleW GetModuleHandleW_of_headers
-#define GetProcAddress GetProcAddress_of_headers
-#define GetSystemTimeAsFileTime GetSystemTimeAsFileTime_of_headers
-#define InitializeCriticalSection InitializeCriticalSection_of_headers
-#define InitializeCriticalSectionAndSpinCount InitializeCriticalSectionAndSpinCount_of_headers
-#define InitializeCriticalSectionEx InitializeCriticalSectionEx_of_headers
-#define InitializeSListHead InitializeSListHead_of_headers
-#define IsDebuggerPresent IsDebuggerPresent_of_headers
-#define IsProcessorFeaturePresent IsProcessorFeaturePresent_of_headers
-#define IsWow64Process IsWow64Process_of_headers
-#define LeaveCriticalSection LeaveCriticalSection_of_headers
-#define LoadLibraryA LoadLibraryA_of_headers
-#define LoadLibraryExW LoadLibraryExW_of_headers
-#define MessageBoxW MessageBoxW_of_headers
-#define MultiByteToWideChar MultiByteToWideChar_of_headers
-#define OutputDebugStringW OutputDebugStringW_of_headers
-#define QueryPerformanceCounter QueryPerformanceCounter_of_headers
-#define RaiseException RaiseException_of_headers
-#define RegCloseKey RegCloseKey_of_headers
-#define RegGetValueW RegGetValueW_of_headers
-#define RegOpenKeyExW RegOpenKeyExW_of_headers
-#define RegisterEventSourceW RegisterEventSourceW_of_headers
-#define ReportEventW ReportEventW_of_headers
-#define RtlCaptureContext RtlCaptureContext_of_headers
-#define RtlLookupFunctionEntry RtlLookupFunctionEntry_of_headers
-#define RtlPcToFileHeader RtlPcToFileHeader_of_headers
-#define RtlVirtualUnwind RtlVirtualUnwind_of_headers
-#define SetLastError SetLastError_of_headers
-#define SetUnhandledExceptionFilter SetUnhandledExceptionFilter_of_headers
-#define ShellExecuteW ShellExecuteW_of_headers
-#define TerminateProcess TerminateProcess_of_headers
-#define TlsAlloc TlsAlloc_of_headers
-#define TlsFree TlsFree_of_headers
-#define TlsGetValue TlsGetValue_of_headers
-#define TlsSetValue TlsSetValue_of_headers
-#define UnhandledExceptionFilter UnhandledExceptionFilter_of_headers
-#define ___lc_codepage_func ___lc_codepage_func_of_headers
-#define ___lc_locale_name_func ___lc_locale_name_func_of_headers
-#define ___mb_cur_max_func ___mb_cur_max_func_of_headers
-#define __p___argc __p___argc_of_headers
-#define __p___wargv __p___wargv_of_headers
-#define __p__commode __p__commode_of_headers
-#define __pctype_func __pctype_func_of_headers
-#define __setusermatherr __setusermatherr_of_headers
 #define _callnewh _callnewh_of_headers
-#define _configthreadlocale _configthreadlocale_of_headers
-#define _configure_wide_argv _configure_wide_argv_of_headers
-#define _crt_atexit _crt_atexit_of_headers
-#define _get_initial_wide_environment _get_initial_wide_environment_of_headers
-#define _initialize_onexit_table _initialize_onexit_table_of_headers
-#define _initialize_wide_environment _initialize_wide_environment_of_headers
-#define _initterm _initterm_of_headers
-#define _initterm_e _initterm_e_of_headers
 #define _invalid_parameter_noinfo_noreturn _invalid_parameter_noinfo_noreturn_of_headers
-#define _lock_locales _lock_locales_of_headers
-#define _register_onexit_function _register_onexit_function_of_headers
-#define _set_app_type _set_app_type_of_headers
 #define _set_fmode _set_fmode_of_headers
-#define _set_new_mode _set_new_mode_of_headers
-#define _unlock_locales _unlock_locales_of_headers
 #define fputwc fputwc_of_headers
 #define fputws fputws_of_headers
-#define setlocale setlocale_of_headers
-#define terminate terminate_of_headers
 #define wcsftime wcsftime_of_headers
 #define _CRT_SECURE_NO_WARNINGS
 #include <ctype.h>
@@ -90,87 +16,12 @@
 #include <stdbool.h>
 #include <stdint.h>
 
-#undef DecodePointer
-#undef DeleteCriticalSection
-#undef DeregisterEventSource
-#undef EncodePointer
-#undef EnterCriticalSection
-#undef FreeLibrary
-#undef GetCurrentProcess
-#undef GetCurrentProcessId
-#undef GetCurrentThreadId
-#undef GetEnvironmentVariableW
-#undef GetFileAttributesExW
-#undef GetFullPathNameW
-#undef GetLastError
-#undef GetModuleFileNameW
-#undef GetModuleHandleExW
-#undef GetModuleHandleW
-#undef GetProcAddress
-#undef GetSystemTimeAsFileTime
-#undef InitializeCriticalSection
-#undef InitializeCriticalSectionAndSpinCount
-#undef InitializeCriticalSectionEx
-#undef InitializeSListHead
-#undef IsDebuggerPresent
-#undef IsProcessorFeaturePresent
-#undef IsWow64Process
-#undef LeaveCriticalSection
-#undef LoadLibraryA
-#undef LoadLibraryExW
-#undef MessageBoxW
-#undef MultiByteToWideChar
-#undef OutputDebugStringW
-#undef QueryPerformanceCounter
-#undef RaiseException
-#undef RegCloseKey
-#undef RegGetValueW
-#undef RegOpenKeyExW
-#undef RegisterEventSourceW
-#undef ReportEventW
-#undef RtlCaptureContext
-#undef RtlLookupFunctionEntry
-#undef RtlPcToFileHeader
-#undef RtlVirtualUnwind
-#undef SetLastError
-#undef SetUnhandledExceptionFilter
-#undef ShellExecuteW
-#undef TerminateProcess
-#undef TlsAlloc
-#undef TlsFree
-#undef TlsGetValue
-#undef TlsSetValue
-#undef UnhandledExceptionFilter
-#undef ___lc_codepage_func
-#undef ___lc_locale_name_func
-#undef ___mb_cur_max_func
-#undef __p___argc
-#undef __p___wargv
-#undef __p__commode
-#undef __pctype_func
-#undef __setusermatherr
 #undef _callnewh
-#undef _configthreadlocale
-#undef _configure_wide_argv
-#undef _crt_atexit
-#undef _get_initial_wide_environment
-#undef _initialize_onexit_table
-#undef _initialize_wide_environment
-#undef _initterm
-#undef _initterm_e
 #undef _invalid_parameter_noinfo_noreturn
-#undef _lock_locales
-#undef _register_onexit_function
-#undef _set_app_type
 #undef _set_fmode
-#undef _set_new_mode
-#undef _unlock_locales
 #undef fputwc
 #undef fputws
-#undef setlocale
-#undef terminate
 #undef wcsftime
-#define memmove memmove_of_program
 typedef uint8_t _BYTE;
 typedef uint16_t _WORD;
 typedef uint32_t _DWORD;
@@ -242,6 +93,8 @@ typedef struct struct_140 struct_140;
 typedef struct struct_141 struct_141;
 typedef struct struct_144 struct_144;
 typedef struct struct_147 struct_147;
+typedef struct struct_149 struct_149;
+typedef struct struct_150 struct_150;
 typedef struct struct_152 struct_152;
 typedef struct struct_154 struct_154;
 typedef struct struct_156 struct_156;
@@ -294,8 +147,7 @@ struct struct_40 { // 152 bytes
   __int64 f_58;
   unsigned __int8 unknown_60[8];
   unsigned __int8 f_68;
-  unsigned __int8 unknown_69[45];
-  unsigned __int16 f_96[1];
+  unsigned __int8 unknown_69[47];
 };
 
 struct struct_45 { // 16 bytes
@@ -709,14 +561,13 @@ struct struct_136 { // 32 bytes
 
 struct struct_140 { // 56 bytes
   void *f_0;
-  unsigned __int8 unknown_8[2];
-  unsigned __int16 f_a[1];
+  unsigned __int8 unknown_8[4];
   unsigned __int16 f_c[2];
   __int64 f_10;
   __int64 f_18;
   unsigned __int8 unknown_20[8];
   unsigned __int16 f_28[7];
-  unsigned __int16 f_36[1];
+  unsigned __int8 unknown_36[2];
 };
 
 struct struct_141 { // 32 bytes
@@ -736,6 +587,20 @@ struct struct_144 { // 8 bytes
 struct struct_147 { // 32 bytes
   void *f_0;
   unsigned __int16 *f_8;
+  __int64 f_10;
+  __int64 f_18;
+};
+
+struct struct_149 { // 32 bytes
+  __int64 f_0;
+  __int64 f_8;
+  __int64 f_10;
+  __int64 f_18;
+};
+
+struct struct_150 { // 32 bytes
+  __int64 f_0;
+  __int64 f_8;
   __int64 f_10;
   __int64 f_18;
 };
@@ -943,7 +808,6 @@ struct struct_195 { // 16 bytes
 #pragma pack(pop)
 
 static __inline uint32_t cpuid_of(uint32_t leaf, uint32_t sub, int k) { int r[4]; __cpuidex(r, (int)leaf, (int)sub); return (uint32_t)r[k]; }
-static unsigned long long second_result; // the second value a function gives back, in rdx
 static void UNRECOVERED_here(void) { for (;;) __debugbreak(); }
 void *memset(void *, int, size_t);
 #ifndef CONCAT51
@@ -954,9 +818,6 @@ void *memset(void *, int, size_t);
 #endif
 #ifndef CONCAT71
 #define CONCAT71(high, low) ((uint64_t)((uint64_t)(high) << 8 | ((uint8_t)(low))))
-#endif
-#ifndef SECOND_GIVEN
-#define SECOND_GIVEN() second_result
 #endif
 #ifndef UNRECOVERED
 #define UNRECOVERED() UNRECOVERED_here() // what the program does there is not known: it stops
@@ -1095,13 +956,11 @@ uint64_t sub_140006410() { for (;;) __debugbreak(); }
 uint64_t sub_140006420() { for (;;) __debugbreak(); }
 uint64_t sub_140006430() { for (;;) __debugbreak(); }
 uint64_t sub_14000df20() { for (;;) __debugbreak(); }
-uint64_t sub_14000e6a0() { for (;;) __debugbreak(); }
 uint64_t sub_140010310() { for (;;) __debugbreak(); }
 uint64_t sub_1400135cc() { for (;;) __debugbreak(); }
 uint64_t sub_140018a20() { for (;;) __debugbreak(); }
 uint64_t sub_140018bf0() { for (;;) __debugbreak(); }
 uint64_t sub_140018ce0() { for (;;) __debugbreak(); }
-uint64_t memmove() { for (;;) __debugbreak(); }
 uint64_t std__ctype_wchar_t___method_0() { for (;;) __debugbreak(); }
 uint64_t std__ctype_wchar_t___method_10() { for (;;) __debugbreak(); }
 uint64_t std__ctype_wchar_t___method_11() { for (;;) __debugbreak(); }
@@ -1183,6 +1042,7 @@ struct_140 * sub_140007c80();
 struct_40 * sub_140007fc0();
 __int64 sub_14000d8f0();
 __int64 sub_14000dd40();
+void sub_14000e6a0();
 __int64 sub_14000ea40();
 struct_140 * sub_14000edc0();
 __int64 sub_14000f040();
@@ -1367,166 +1227,12 @@ struct data_1400197b8 { // next to each other, as in the program
 struct data_140019820 { // next to each other, as in the program
   void *std__locale___Locimp__vtable[3];
   unsigned __int8 byte_140019838[4];
-  unsigned __int8 byte_14001983c[668]; // its end is not proven
-  void *more_140019ad8[1];
-  unsigned __int8 more_140019ae0[8];
-  void *more_140019ae8[1];
-  unsigned __int8 more_140019af0[8];
-  void *more_140019af8[1];
-  unsigned __int8 more_140019b00[8];
-  void *more_140019b08[1];
-  unsigned __int8 more_140019b10[8];
-  void *more_140019b18[1];
-  unsigned __int8 more_140019b20[8];
-  void *more_140019b28[1];
-  unsigned __int8 more_140019b30[8];
-  void *more_140019b38[1];
-  unsigned __int8 more_140019b40[8];
-  void *more_140019b48[1];
-  unsigned __int8 more_140019b50[8];
-  void *more_140019b58[1];
-  unsigned __int8 more_140019b60[8];
-  void *more_140019b68[1];
-  unsigned __int8 more_140019b70[8];
-  void *more_140019b78[1];
-  unsigned __int8 more_140019b80[8];
-  void *more_140019b88[1];
-  unsigned __int8 more_140019b90[8];
-  void *more_140019b98[1];
-  unsigned __int8 more_140019ba0[8];
-  void *more_140019ba8[1];
-  unsigned __int8 more_140019bb0[8];
-  void *more_140019bb8[1];
-  unsigned __int8 more_140019bc0[8];
-  void *more_140019bc8[1];
-  unsigned __int8 more_140019bd0[8];
-  void *more_140019bd8[1];
-  unsigned __int8 more_140019be0[8];
-  void *more_140019be8[1];
-  unsigned __int8 more_140019bf0[8];
-  void *more_140019bf8[1];
-  unsigned __int8 more_140019c00[8];
-  void *more_140019c08[1];
-  unsigned __int8 more_140019c10[8];
-  void *more_140019c18[1];
-  unsigned __int8 more_140019c20[8];
-  void *more_140019c28[1];
-  unsigned __int8 more_140019c30[8];
-  void *more_140019c38[1];
-  unsigned __int8 more_140019c40[8];
-  void *more_140019c48[1];
-  unsigned __int8 more_140019c50[8];
-  void *more_140019c58[1];
-  unsigned __int8 more_140019c60[8];
-  void *more_140019c68[1];
-  unsigned __int8 more_140019c70[8];
-  void *more_140019c78[1];
-  unsigned __int8 more_140019c80[8];
-  void *more_140019c88[1];
-  unsigned __int8 more_140019c90[8];
-  void *more_140019c98[1];
-  unsigned __int8 more_140019ca0[8];
-  void *more_140019ca8[1];
-  unsigned __int8 more_140019cb0[8];
-  void *more_140019cb8[1];
-  unsigned __int8 more_140019cc0[8];
-  void *more_140019cc8[1];
-  unsigned __int8 more_140019cd0[8];
-  void *more_140019cd8[1];
-  unsigned __int8 more_140019ce0[8];
-  void *more_140019ce8[1];
-  unsigned __int8 more_140019cf0[8];
-  void *more_140019cf8[1];
-  unsigned __int8 more_140019d00[8];
-  void *more_140019d08[1];
-  unsigned __int8 more_140019d10[8];
-  void *more_140019d18[1];
-  unsigned __int8 more_140019d20[8];
-  void *more_140019d28[1];
-  unsigned __int8 more_140019d30[8];
-  void *more_140019d38[1];
-  unsigned __int8 more_140019d40[8];
-  void *more_140019d48[1];
-  unsigned __int8 more_140019d50[8];
-  void *more_140019d58[1];
-  unsigned __int8 more_140019d60[8];
-  void *more_140019d68[1];
-  unsigned __int8 more_140019d70[8];
-  void *more_140019d78[1];
-  unsigned __int8 more_140019d80[8];
-  void *more_140019d88[1];
-  unsigned __int8 more_140019d90[8];
-  void *more_140019d98[1];
-  unsigned __int8 more_140019da0[8];
-  void *more_140019da8[1];
-  unsigned __int8 more_140019db0[8];
-  void *more_140019db8[1];
-  unsigned __int8 more_140019dc0[8];
-  void *more_140019dc8[1];
-  unsigned __int8 more_140019dd0[8];
-  void *more_140019dd8[1];
-  unsigned __int8 more_140019de0[8];
-  void *more_140019de8[1];
-  unsigned __int8 more_140019df0[8];
-  void *more_140019df8[1];
-  unsigned __int8 more_140019e00[8];
-  void *more_140019e08[1];
-  unsigned __int8 more_140019e10[8];
-  void *more_140019e18[1];
-  unsigned __int8 more_140019e20[8];
-  void *more_140019e28[1];
-  unsigned __int8 more_140019e30[8];
-  void *more_140019e38[1];
-  unsigned __int8 more_140019e40[8];
-  void *more_140019e48[1];
-  unsigned __int8 more_140019e50[8];
-  void *more_140019e58[1];
-  unsigned __int8 more_140019e60[8];
-  void *more_140019e68[1];
-  unsigned __int8 more_140019e70[8];
-  void *more_140019e78[1];
-  unsigned __int8 more_140019e80[8];
-  void *more_140019e88[1];
-  unsigned __int8 more_140019e90[8];
-  void *more_140019e98[1];
-  unsigned __int8 more_140019ea0[8];
-  void *more_140019ea8[1];
-  unsigned __int8 more_140019eb0[8];
-  void *more_140019eb8[1];
-  unsigned __int8 more_140019ec0[8];
-  void *more_140019ec8[1];
-  unsigned __int8 more_140019ed0[8];
-  void *more_140019ed8[1];
-  unsigned __int8 more_140019ee0[8];
-  void *more_140019ee8[1];
-  unsigned __int8 more_140019ef0[8];
-  void *more_140019ef8[1];
-  unsigned __int8 more_140019f00[8];
-  void *more_140019f08[1];
-  unsigned __int8 more_140019f10[8];
-  void *more_140019f18[1];
-  unsigned __int8 more_140019f20[8];
-  void *more_140019f28[1];
-  unsigned __int8 more_140019f30[8];
-  void *more_140019f38[1];
-  unsigned __int8 more_140019f40[8];
-  void *more_140019f48[1];
-  unsigned __int8 more_140019f50[8];
-  void *more_140019f58[1];
-  unsigned __int8 more_140019f60[8];
-  void *more_140019f68[1];
-  unsigned __int8 more_140019f70[8];
-  void *more_140019f78[1];
-  unsigned __int8 more_140019f80[8];
-  void *more_140019f88[1];
-  unsigned __int8 more_140019f90[8];
-  void *more_140019f98[1];
-  unsigned __int8 more_140019fa0[8];
-  void *more_140019fa8[1];
+  unsigned int DAT_14001983c_w[167]; // its end is not proven
+  void *more_140019ad8[155];
 };
 #define std__locale___Locimp__vtable data_140019820.std__locale___Locimp__vtable
 #define byte_140019838 data_140019820.byte_140019838
-#define byte_14001983c data_140019820.byte_14001983c
+#define unk_14001983c (*(unsigned __int8 (*)[668])data_140019820.DAT_14001983c_w)
 struct data_14001a678 { // next to each other, as in the program
   void *std__bad_array_new_length__vtable[3]; // its end is not proven
   void *std__bad_cast__vtable[2];
@@ -1725,16 +1431,22 @@ struct data_14001c678 { // next to each other, as in the program
 #define byte_14001c900 data_14001c678.byte_14001c900
 #define byte_14001c948 data_14001c678.byte_14001c948
 #define byte_14001c968 data_14001c678.byte_14001c968
-struct data_14001ca80 { // next to each other, as in the program
+struct data_14001ca50 { // next to each other, as in the program
+  unsigned __int8 byte_14001ca50[8];
+  unsigned __int8 byte_14001ca58[16];
+  unsigned __int8 byte_14001ca68[24]; // its end is not proven
   unsigned __int8 byte_14001ca80[80]; // its end is not proven
   unsigned __int8 byte_14001cad0[144]; // its end is not proven
   unsigned __int8 byte_14001cb60[176]; // its end is not proven
   unsigned __int8 byte_14001cc10[144]; // its end is not proven
 };
-#define byte_14001ca80 data_14001ca80.byte_14001ca80
-#define byte_14001cad0 data_14001ca80.byte_14001cad0
-#define byte_14001cb60 data_14001ca80.byte_14001cb60
-#define byte_14001cc10 data_14001ca80.byte_14001cc10
+#define byte_14001ca50 data_14001ca50.byte_14001ca50
+#define byte_14001ca58 data_14001ca50.byte_14001ca58
+#define byte_14001ca68 data_14001ca50.byte_14001ca68
+#define byte_14001ca80 data_14001ca50.byte_14001ca80
+#define byte_14001cad0 data_14001ca50.byte_14001cad0
+#define byte_14001cb60 data_14001ca50.byte_14001cb60
+#define byte_14001cc10 data_14001ca50.byte_14001cc10
 struct data_14001ccc0 { // next to each other, as in the program
   unsigned __int8 byte_14001ccc0[16]; // its end is not proven
   unsigned __int8 byte_14001ccd0[16]; // its end is not proven
@@ -2005,177 +1717,36 @@ struct data_1400197b8 data_1400197b8 = {
 __declspec(align(16)) struct data_140019820 data_140019820 = {
   {(void *)std__locale___Locimp__method_0, (void *)sub_140001ba0, (void *)sub_140001bb0},
   {42},
-  {67, 0, 0, 0, 255, 255, 255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 0, 13, 0, 0, 0, 183, 0, 0, 0, 17, 0, 0, 0, 53, 0, 0, 0, 
-  2, 0, 0, 0, 20, 0, 0, 0, 19, 0, 0, 0, 109, 0, 0, 0, 32, 0, 0, 0, 111, 0, 0, 0, 38, 0, 0, 0, 170, 0, 0, 0, 16, 0, 0, 0, 142, 0, 0, 0, 16, 0, 
-  0, 0, 82, 0, 0, 0, 13, 0, 0, 0, 243, 3, 0, 0, 5, 0, 0, 0, 244, 3, 0, 0, 5, 0, 0, 0, 245, 3, 0, 0, 5, 0, 0, 0, 16, 0, 0, 0, 13, 0, 0, 0, 55, 
-  0, 0, 0, 19, 0, 0, 0, 100, 9, 0, 0, 16, 0, 0, 0, 145, 0, 0, 0, 41, 0, 0, 0, 11, 1, 0, 0, 22, 0, 0, 0, 112, 0, 0, 0, 28, 0, 0, 0, 80, 0, 0, 0, 
-  17, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0, 39, 0, 0, 0, 28, 0, 0, 0, 12, 0, 0, 0, 13, 0, 0, 0, 15, 0, 0, 0, 19, 0, 0, 0, 1, 0, 0, 0, 40, 0, 0, 0, 
-  6, 0, 0, 0, 22, 0, 0, 0, 123, 0, 0, 0, 2, 0, 0, 0, 87, 0, 0, 0, 22, 0, 0, 0, 33, 0, 0, 0, 39, 0, 0, 0, 212, 0, 0, 0, 39, 0, 0, 0, 131, 0, 0, 
-  0, 22, 0, 0, 0, 230, 3, 0, 0, 13, 0, 0, 0, 8, 0, 0, 0, 12, 0, 0, 0, 21, 0, 0, 0, 11, 0, 0, 0, 17, 0, 0, 0, 18, 0, 0, 0, 50, 0, 0, 0, 129, 0, 
-  0, 0, 110, 0, 0, 0, 5, 0, 0, 0, 97, 9, 0, 0, 16, 0, 0, 0, 227, 3, 0, 0, 105, 0, 0, 0, 14, 0, 0, 0, 12, 0, 0, 0, 3, 0, 0, 0, 2, 0, 0, 0, 30, 
-  0, 0, 0, 5, 0, 0, 0, 41, 17, 0, 0, 22, 0, 0, 0, 213, 4, 0, 0, 11, 0, 0, 0, 25, 0, 0, 0, 5, 0, 0, 0, 32, 0, 0, 0, 13, 0, 0, 0, 4, 0, 0, 0, 24, 
-  0, 0, 0, 29, 0, 0, 0, 5, 0, 0, 0, 19, 0, 0, 0, 13, 0, 0, 0, 29, 39, 0, 0, 13, 0, 0, 0, 64, 39, 0, 0, 100, 0, 0, 0, 65, 39, 0, 0, 101, 0, 0, 
-  0, 63, 39, 0, 0, 102, 0, 0, 0, 53, 39, 0, 0, 103, 0, 0, 0, 25, 39, 0, 0, 9, 0, 0, 0, 69, 39, 0, 0, 106, 0, 0, 0, 77, 39, 0, 0, 107, 0, 0, 0, 
-  70, 39, 0, 0, 108, 0, 0, 0, 55, 39, 0, 0, 109, 0, 0, 0, 30, 39, 0, 0, 14, 0, 0, 0, 81, 39, 0, 0, 110, 0, 0, 0, 52, 39, 0, 0, 112, 0, 0, 0, 
-  20, 39, 0, 0, 4, 0, 0, 0, 38, 39, 0, 0, 22, 0, 0, 0, 72, 39, 0, 0, 113, 0, 0, 0, 40, 39, 0, 0, 24, 0, 0, 0, 56, 39, 0, 0, 115, 0, 0, 0, 79, 
-  39, 0, 0, 38, 0, 0, 0, 66, 39, 0, 0, 116, 0, 0, 0, 68, 39, 0, 0, 117, 0, 0, 0, 67, 39, 0, 0, 118, 0, 0, 0, 71, 39, 0, 0, 119, 0, 0, 0, 58, 
-  39, 0, 0, 123, 0, 0, 0, 73, 39, 0, 0, 126, 0, 0, 0, 54, 39, 0, 0, 128, 0, 0, 0, 61, 39, 0, 0, 130, 0, 0, 0, 59, 39, 0, 0, 135, 0, 0, 0, 57, 
-  39, 0, 0, 136, 0, 0, 0, 76, 39, 0, 0, 138, 0, 0, 0, 51, 39, 0, 0, 140, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 102},
-  {"address family not supported"},
-  {100},
-  {"address in use"},
-  {101},
-  {"address not available"},
-  {113},
-  {"already connected"},
-  {7},
-  {"argument list too long"},
-  {33},
-  {"argument out of domain"},
-  {14},
-  {"bad address"},
-  {9},
-  {"bad file descriptor"},
-  {104},
-  {"bad message"},
-  {32},
-  {"broken pipe"},
-  {106},
-  {"connection aborted"},
-  {103},
-  {"connection already in progress"},
-  {107},
-  {"connection refused"},
-  {108},
-  {"connection reset"},
-  {18},
-  {"cross device link"},
-  {109},
-  {"destination address required"},
-  {16},
-  {"device or resource busy"},
-  {41},
-  {"directory not empty"},
-  {8},
-  {"executable format error"},
-  {17},
-  {"file exists"},
-  {27},
-  {"file too large"},
-  {38},
-  {"filename too long"},
-  {40},
-  {"function not supported"},
-  {110},
-  {"host unreachable"},
-  {111},
-  {"identifier removed"},
-  {42},
-  {"illegal byte sequence"},
-  {25},
-  {"inappropriate io control operation"},
-  {4},
-  {"interrupted"},
-  {22},
-  {"invalid argument"},
-  {29},
-  {"invalid seek"},
-  {5},
-  {"io error"},
-  {21},
-  {"is a directory"},
-  {115},
-  {"message size"},
-  {116},
-  {"network down"},
-  {117},
-  {"network reset"},
-  {118},
-  {"network unreachable"},
-  {119},
-  {"no buffer space"},
-  {10},
-  {"no child process"},
-  {121},
-  {"no link"},
-  {39},
-  {"no lock available"},
-  {120},
-  {"no message available"},
-  {122},
-  {"no message"},
-  {123},
-  {"no protocol option"},
-  {28},
-  {"no space on device"},
-  {124},
-  {"no stream resources"},
-  {6},
-  {"no such device or address"},
-  {19},
-  {"no such device"},
-  {2},
-  {"no such file or directory"},
-  {3},
-  {"no such process"},
-  {20},
-  {"not a directory"},
-  {128},
-  {"not a socket"},
-  {125},
-  {"not a stream"},
-  {126},
-  {"not connected"},
-  {12},
-  {"not enough memory"},
-  {129},
-  {"not supported"},
-  {105},
-  {"operation canceled"},
-  {112},
-  {"operation in progress"},
-  {1},
-  {"operation not permitted"},
-  {130},
-  {"operation not supported"},
-  {140},
-  {"operation would block"},
-  {133},
-  {"owner dead"},
-  {13},
-  {"permission denied"},
-  {134},
-  {"protocol error"},
-  {135},
-  {"protocol not supported"},
-  {30},
-  {"read only file system"},
-  {36},
-  {"resource deadlock would occur"},
-  {11},
-  {"resource unavailable try again"},
-  {34},
-  {"result out of range"},
-  {127},
-  {"state not recoverable"},
-  {137},
-  {"stream timeout"},
-  {139},
-  {"text file busy"},
-  {138},
-  {"timed out"},
-  {23},
-  {"too many files open in system"},
-  {24},
-  {"too many files open"},
-  {31},
-  {"too many links"},
-  {114},
-  {"too many symbolic link levels"},
-  {132},
-  {"value too large"},
-  {136},
-  {"wrong protocol type"},
+  // it spells: "m o&"
+  {67, 0xffffffff, 0xffffffff, 0, 0, 5, 13, 183, 17, 53, 2, 20, 19, 109, 32, 111, 38, 170, 16, 142, 16, 82, 13, 1011, 5, 1012, 5, 1013, 5, 16, 
+  13, 55, 19, 2404, 16, 145, 41, 267, 22, 112, 28, 80, 17, 2, 2, 39, 28, 12, 13, 15, 19, 1, 40, 6, 22, 123, 2, 87, 22, 33, 39, 212, 39, 131, 
+  22, 998, 13, 8, 12, 21, 11, 17, 18, 50, 129, 110, 5, 2401, 16, 995, 105, 14, 12, 3, 2, 30, 5, 4393, 22, 1237, 11, 25, 5, 32, 13, 4, 24, 29, 
+  5, 19, 13, 10013, 13, 10048, 100, 10049, 101, 10047, 102, 10037, 103, 10009, 9, 10053, 106, 10061, 107, 10054, 108, 10039, 109, 10014, 14, 
+  10065, 110, 10036, 112, 10004, 4, 10022, 22, 10056, 113, 10024, 24, 10040, 115, 10063, 38, 10050, 116, 10052, 117, 10051, 118, 10055, 119, 
+  10042, 123, 10057, 126, 10038, 128, 10045, 130, 10043, 135, 10041, 136, 10060, 138, 10035, 140, 0, 0, 102},
+  {"address family not supported", (void *)0x64ULL, "address in use", (void *)0x65ULL, "address not available", (void *)0x71ULL, 
+  "already connected", (void *)0x7ULL, "argument list too long", (void *)0x21ULL, "argument out of domain", (void *)0xeULL, "bad address", 
+  (void *)0x9ULL, "bad file descriptor", (void *)0x68ULL, "bad message", (void *)0x20ULL, "broken pipe", (void *)0x6aULL, "connection aborted", 
+  (void *)0x67ULL, "connection already in progress", (void *)0x6bULL, "connection refused", (void *)0x6cULL, "connection reset", 
+  (void *)0x12ULL, "cross device link", (void *)0x6dULL, "destination address required", (void *)0x10ULL, "device or resource busy", 
+  (void *)0x29ULL, "directory not empty", (void *)0x8ULL, "executable format error", (void *)0x11ULL, "file exists", (void *)0x1bULL, 
+  "file too large", (void *)0x26ULL, "filename too long", (void *)0x28ULL, "function not supported", (void *)0x6eULL, "host unreachable", 
+  (void *)0x6fULL, "identifier removed", (void *)0x2aULL, "illegal byte sequence", (void *)0x19ULL, "inappropriate io control operation", 
+  (void *)0x4ULL, "interrupted", (void *)0x16ULL, "invalid argument", (void *)0x1dULL, "invalid seek", (void *)0x5ULL, "io error", 
+  (void *)0x15ULL, "is a directory", (void *)0x73ULL, "message size", (void *)0x74ULL, "network down", (void *)0x75ULL, "network reset", 
+  (void *)0x76ULL, "network unreachable", (void *)0x77ULL, "no buffer space", (void *)0xaULL, "no child process", (void *)0x79ULL, "no link", 
+  (void *)0x27ULL, "no lock available", (void *)0x78ULL, "no message available", (void *)0x7aULL, "no message", (void *)0x7bULL, 
+  "no protocol option", (void *)0x1cULL, "no space on device", (void *)0x7cULL, "no stream resources", (void *)0x6ULL, 
+  "no such device or address", (void *)0x13ULL, "no such device", (void *)0x2ULL, "no such file or directory", (void *)0x3ULL, 
+  "no such process", (void *)0x14ULL, "not a directory", (void *)0x80ULL, "not a socket", (void *)0x7dULL, "not a stream", (void *)0x7eULL, 
+  "not connected", (void *)0xcULL, "not enough memory", (void *)0x81ULL, "not supported", (void *)0x69ULL, "operation canceled", 
+  (void *)0x70ULL, "operation in progress", (void *)0x1ULL, "operation not permitted", (void *)0x82ULL, "operation not supported", 
+  (void *)0x8cULL, "operation would block", (void *)0x85ULL, "owner dead", (void *)0xdULL, "permission denied", (void *)0x86ULL, 
+  "protocol error", (void *)0x87ULL, "protocol not supported", (void *)0x1eULL, "read only file system", (void *)0x24ULL, 
+  "resource deadlock would occur", (void *)0xbULL, "resource unavailable try again", (void *)0x22ULL, "result out of range", (void *)0x7fULL, 
+  "state not recoverable", (void *)0x89ULL, "stream timeout", (void *)0x8bULL, "text file busy", (void *)0x8aULL, "timed out", (void *)0x17ULL, 
+  "too many files open in system", (void *)0x18ULL, "too many files open", (void *)0x1fULL, "too many links", (void *)0x72ULL, 
+  "too many symbolic link levels", (void *)0x84ULL, "value too large", (void *)0x88ULL, "wrong protocol type"},
 };
 struct data_14001a678 data_14001a678 = {
   {(void *)std__exception__method_0, (void *)std__exception__method_1, (void *)&byte_14001e7a0},
@@ -2241,10 +1812,24 @@ struct data_14001b988 data_14001b988 = {
   (void *)sub_1400048c0, (void *)sub_140004870, (void *)sub_1400047a0, (void *)sub_1400046d0, (void *)sub_1400046b0, (void *)sub_1400046b0, 
   (void *)sub_1400046a0, (void *)sub_140004690, (void *)sub_140004680},
   {(void *)sub_140006400},
-  {104, 111, 115, 116, 102, 120, 114, 95, 109, 97, 105, 110, 95, 98, 117, 110, 100, 108, 101, 95, 115, 116, 97, 114, 116, 117, 112, 105, 110, 
-  102, 111, 0, 104, 111, 115, 116, 102, 120, 114, 95, 115, 101, 116, 95, 101, 114, 114, 111, 114, 95, 119, 114, 105, 116, 101, 114, 0, 0, 0, 0, 
-  0, 0, 0, 0, 104, 111, 115, 116, 102, 120, 114, 95, 109, 97, 105, 110, 95, 115, 116, 97, 114, 116, 117, 112, 105, 110, 102, 111, 0, 0, 0, 0, 
-  0, 0, 0, 0, 104, 111, 115, 116, 102, 120, 114, 95, 109, 97, 105, 110},
+  "hostfxr_main_bundle_startupinfo\000"
+  "hostfxr_set_error_writer\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "hostfxr_main_startupinfo\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "hostfxr_main",
   {104, 0, 111, 0, 115, 0, 116, 0, 102, 0, 120, 0, 114, 0, 46, 0, 100, 0, 108, 0, 108},
   {84, 0, 104, 0, 101, 0, 32, 0, 108, 0, 105, 0, 98, 0, 114, 0, 97, 0, 114, 0, 121, 0, 32, 0, 37, 0, 115, 0, 32, 0, 119, 0, 97, 0, 115, 0, 32, 
   0, 102, 0, 111, 0, 117, 0, 110, 0, 100, 0, 44, 0, 32, 0, 98, 0, 117, 0, 116, 0, 32, 0, 108, 0, 111, 0, 97, 0, 100, 0, 105, 0, 110, 0, 103, 0, 
@@ -2328,8 +1913,12 @@ struct data_14001c438 data_14001c438 = {
   {85, 0, 110, 0, 97, 0, 98, 0, 108, 0, 101, 0, 32, 0, 116, 0, 111, 0, 32, 0, 111, 0, 112, 0, 101, 0, 110, 0, 32, 0, 67, 0, 79, 0, 82, 0, 69, 0, 
   72, 0, 79, 0, 83, 0, 84, 0, 95, 0, 84, 0, 82, 0, 65, 0, 67, 0, 69, 0, 70, 0, 73, 0, 76, 0, 69, 0, 61, 0, 37, 0, 115, 0, 32, 0, 102, 0, 111, 
   0, 114, 0, 32, 0, 119, 0, 114, 0, 105, 0, 116, 0, 105, 0, 110, 0, 103},
-  {0, 0, 0, 0, 118, 101, 99, 116, 111, 114, 32, 116, 111, 111, 32, 108, 111, 110, 103, 0, 105, 110, 118, 97, 108, 105, 100, 32, 115, 116, 111, 
-  117, 108, 32, 97, 114, 103, 117, 109, 101, 110, 116},
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "vector too long\000"
+  "invalid stoul argument",
 };
 __declspec(align(16)) struct data_14001c5d0 data_14001c5d0 = {
   {119, 0, 105, 0, 110, 0, 49, 0, 48},
@@ -2368,7 +1957,10 @@ struct data_14001c678 data_14001c678 = {
   116, 0, 110, 0, 101, 0, 116, 0, 0, 0, 95, 0, 68, 0, 79, 0, 84, 0, 78, 0, 69, 0, 84, 0, 95, 0, 84, 0, 69, 0, 83, 0, 84, 0, 95, 0, 82, 0, 69, 
   0, 71, 0, 73, 0, 83, 0, 84, 0, 82, 0, 89, 0, 95, 0, 80, 0, 65, 0, 84, 0, 72},
 };
-__declspec(align(16)) struct data_14001ca80 data_14001ca80 = {
+__declspec(align(16)) struct data_14001ca50 data_14001ca50 = {
+  {92},
+  {72, 0, 75, 0, 67, 0, 85, 0, 92},
+  {72, 0, 75, 0, 76, 0, 77, 0, 92},
   {95, 0, 68, 0, 79, 0, 84, 0, 78, 0, 69, 0, 84, 0, 95, 0, 84, 0, 69, 0, 83, 0, 84, 0, 95, 0, 71, 0, 76, 0, 79, 0, 66, 0, 65, 0, 76, 0, 76, 0, 
   89, 0, 95, 0, 82, 0, 69, 0, 71, 0, 73, 0, 83, 0, 84, 0, 69, 0, 82, 0, 69, 0, 68, 0, 95, 0, 80, 0, 65, 0, 84, 0, 72},
   {67, 0, 97, 0, 110, 0, 39, 0, 116, 0, 32, 0, 111, 0, 112, 0, 101, 0, 110, 0, 32, 0, 116, 0, 104, 0, 101, 0, 32, 0, 83, 0, 68, 0, 75, 0, 32, 0, 
@@ -2856,40 +2448,40 @@ void sub_140001030(void)
 
 // function at 0x1060, read from the machine it runs on
 
-void sub_140001060(_QWORD a1, _QWORD a2, _QWORD a3, double a4)
+void sub_140001060(void)
 {
 
-  sub_140005120(&qword_140023518,&byte_14001ce88, 4, a4);
+  sub_140005120(&qword_140023518,&byte_14001ce88, 4);
   sub_14001347c(sub_140018a30, 0, 0, 0);
   return;
 }
 
 // function at 0x1090, read from the machine it runs on
 
-void sub_140001090(_QWORD a1, _QWORD a2, _QWORD a3, double a4)
+void sub_140001090(void)
 {
 
-  sub_140005120(&off_1400234f8,&byte_14001ce98, 4, a4);
+  sub_140005120(&off_1400234f8,&byte_14001ce98, 4);
   sub_14001347c(sub_140018aa0, 0, 0, 0);
   return;
 }
 
 // function at 0x10c0, read from the machine it runs on
 
-void sub_1400010c0(_QWORD a1, _QWORD a2, _QWORD a3, double a4)
+void sub_1400010c0(void)
 {
 
-  sub_140005120(&qword_140023558,&byte_14001cea8, 8, a4);
+  sub_140005120(&qword_140023558,&byte_14001cea8, 8);
   sub_14001347c(sub_140018b10, 0, 0, 0);
   return;
 }
 
 // function at 0x10f0, read from the machine it runs on
 
-void sub_1400010f0(_QWORD a1, _QWORD a2, _QWORD a3, double a4)
+void sub_1400010f0(void)
 {
 
-  sub_140005120(&off_140023538,&byte_14001cebc, 2, a4);
+  sub_140005120(&off_140023538,&byte_14001cebc, 2);
   sub_14001347c(sub_140018b80, 0, 0, 0);
   return;
 }
@@ -3068,7 +2660,7 @@ __int64 sub_140001fc0(__int64 a1, unsigned __int8 a2)
 
 // function at 0x2340, read from the machine it runs on
 
-void sub_140002340(_WORD *a1, _QWORD a2, _QWORD a3, double a4)
+void sub_140002340(_WORD *a1)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
@@ -3097,7 +2689,7 @@ void sub_140002340(_WORD *a1, _QWORD a2, _QWORD a3, double a4)
     v6 = (__int64)v3 + (__int64)v1;
     qword_1400234e8 = v6 + 1;
     v7 = (_WORD *)(v2 > 7 ? (__int64)off_1400234d8[0] : (__int64)&off_1400234d8);
-    sub_140014aa0((void *)((__int64)v7 + v3 * 2), a1, v1 * 2 + 2, a4);
+    sub_140014aa0((void *)((__int64)v7 + v3 * 2), a1, v1 * 2 + 2);
     v7[v6 + 1] = 0;
     v5 = (_BYTE *)&off_1400234d8;
   }
@@ -3213,11 +2805,11 @@ void sub_140002480(_QWORD a1, _QWORD a2)
   else {
     frame.f_68 = v3 + 13;
     v6 = (_BYTE *)((v4 > 7 ? (__int64)*(void **)v1 : (__int64)v1) + v3 * 2);
-    sub_140014aa0(v6,&byte_14001be28, 26, 0);
+    sub_140014aa0(v6,&byte_14001be28, 26);
     *(_WORD *)(v6 + 26) = 0;
     v5 = v1;
   }
-  v7 = sub_140004be0(v5, a2, 0, 0.0);
+  v7 = sub_140004be0(v5, a2);
   v8 = *(__int64 *)(v7 + 16);
   v9 = *(_QWORD *)(v7 + 24);
   if (v9 == v8) {
@@ -3239,11 +2831,11 @@ void sub_140002480(_QWORD a1, _QWORD a2)
   else {
     frame.f_68 = v10 + 6;
     v13 = (_BYTE *)((v11 > 7 ? (__int64)*(void **)v1 : (__int64)v1) + v10 * 2);
-    sub_140014aa0(v13,&byte_14001be48, 12, 0);
+    sub_140014aa0(v13,&byte_14001be48, 12);
     *(_WORD *)(v13 + 12) = 0;
     v12 = v1;
   }
-  v14 = sub_140004be0(v12, a1, 0, 0.0);
+  v14 = sub_140004be0(v12, a1);
   v15 = *(__int64 *)(v14 + 16);
   v16 = *(_QWORD *)(v14 + 24);
   if (v16 == v15) {
@@ -3265,7 +2857,7 @@ void sub_140002480(_QWORD a1, _QWORD a2)
   else {
     frame.f_68 = v17 + 9;
     v20 = (_BYTE *)((v18 > 7 ? (__int64)*(void **)v1 : (__int64)v1) + v17 * 2);
-    sub_140014aa0(v20,&byte_14001be58, 18, 0);
+    sub_140014aa0(v20,&byte_14001be58, 18);
     *(_WORD *)(v20 + 18) = 0;
     v19 = (_BYTE *)v1;
   }
@@ -3287,7 +2879,7 @@ void sub_140002480(_QWORD a1, _QWORD a2)
       // never ran
       v26 = (_BYTE *)*(void **)v19;
     }
-    sub_140014aa0((void *)(v26 + v24 * 2),(void *)(v21 > 7 ? (__int64)v22 : (__int64)&off_1400234d8), v23 * 2, 0);
+    sub_140014aa0(v26 + v24 * 2,(void *)(v21 > 7 ? (__int64)v22 : (__int64)&off_1400234d8), v23 * 2);
     *(_WORD *)(v26 + (v24 + v23) * 2) = 0;
   }
   v27 = *(__int64 *)(v19 + 16);
@@ -3367,10 +2959,10 @@ __int64 sub_140002850(struct_62 *a1, struct_62 *a2)
   } LocalFrame;
   unsigned __int64 v1;
   struct_62 *v2;
-  __int64 comparison;
+  __int64 v3;
   struct_62 *v4;
   unsigned __int64 v5;
-  __int64 comparison2;
+  __int64 v6;
   struct_62 *v7;
   unsigned __int64 v8;
   unsigned __int64 v9;
@@ -3397,10 +2989,10 @@ __int64 sub_140002850(struct_62 *a1, struct_62 *a2)
     else {
       v2 = a1->f_0;
     }
-    comparison = (__int64)sub_140006cc0((_WORD *)v2,(_WORD *)&frame.f_40, 37);
-    if ((int)comparison == 0) {
+    v3 = (__int64)sub_140006cc0((_WORD *)v2,(_WORD *)&frame.f_40, 37);
+    if ((int)v3 == 0) {
       if (a2 == a1) {
-        return (unsigned __int64)comparison & 0xffffffffffffff00ULL | (unsigned __int64)1;
+        return (unsigned __int64)v3 & 0xffffffffffffff00ULL | (unsigned __int64)1;
       }
       if ((unsigned __int64)a1->f_18 < 8) {
         v4 = a1;
@@ -3408,7 +3000,7 @@ __int64 sub_140002850(struct_62 *a1, struct_62 *a2)
       else {
         v4 = a1->f_0;
       }
-      return (unsigned __int64)sub_140005120(a2, v4, a1->f_10, 0.0) & 0xffffffffffffff00ULL | (unsigned __int64)1;
+      return (unsigned __int64)sub_140005120(a2, v4, a1->f_10) & 0xffffffffffffff00ULL | (unsigned __int64)1;
     }
   }
   v5 = (unsigned __int64)a1->f_10;
@@ -3424,7 +3016,7 @@ __int64 sub_140002850(struct_62 *a1, struct_62 *a2)
   frame.f_c8 = 0x61002d00650072LL;
   frame.f_e0 = 63;
   if (v5 < 41) {
-    comparison2 = 0;
+    v6 = 0;
   }
   else {
     if ((unsigned __int64)a1->f_18 < 8) {
@@ -3433,8 +3025,8 @@ __int64 sub_140002850(struct_62 *a1, struct_62 *a2)
     else {
       v7 = a1->f_0;
     }
-    comparison2 = (__int64)sub_140006cc0((_WORD *)v7,(_WORD *)&frame.f_90, 41);
-    if ((int)comparison2 == 0) {
+    v6 = (__int64)sub_140006cc0((_WORD *)v7,(_WORD *)&frame.f_90, 41);
+    if ((int)v6 == 0) {
       // never ran
       frame.f_38 = 7;
       frame.f_20 = 0;
@@ -3446,12 +3038,12 @@ __int64 sub_140002850(struct_62 *a1, struct_62 *a2)
       if ((unsigned __int64)a1->f_18 >= 8) {
         a1 = a1->f_0;
       }
-      sub_140005120((void **)&frame.f_20,(void *)&a1->f_8, v8 - 4, 0.0);
+      sub_140005120((void **)&frame.f_20,(void *)&a1->f_8, v8 - 4);
       sub_140004d00(a2,(void **)&frame.f_20);
       v9 = (unsigned __int64)frame.f_38;
       if (v9 < 8) {
-        comparison = 0;
-        return (unsigned __int64)comparison & 0xffffffffffffff00ULL | (unsigned __int64)1;
+        v3 = 0;
+        return (unsigned __int64)v3 & 0xffffffffffffff00ULL | (unsigned __int64)1;
       }
       v10 = (void **)frame.f_20;
       if (v9 * 2 + 2 < 4096) {
@@ -3466,16 +3058,16 @@ __int64 sub_140002850(struct_62 *a1, struct_62 *a2)
         }
       }
       sub_140013200(v11);
-      comparison = 0;
-      return (unsigned __int64)comparison & 0xffffffffffffff00ULL | (unsigned __int64)1;
+      v3 = 0;
+      return (unsigned __int64)v3 & 0xffffffffffffff00ULL | (unsigned __int64)1;
     }
   }
-  return (unsigned __int64)comparison2 & 0xffffffffffffff00ULL | (unsigned __int64)0;
+  return (unsigned __int64)v6 & 0xffffffffffffff00ULL | (unsigned __int64)0;
 }
 
 // function at 0x2a70, read from the machine it runs on
 
-struct_140 * sub_140002a70(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
+struct_140 * sub_140002a70(struct_140 *a1)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
@@ -3491,7 +3083,7 @@ struct_140 * sub_140002a70(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
   a1->f_10 = 0;
   a1->f_18 = 7;
   *(_WORD *)a1 = 0;
-  sub_140005120(a1,&byte_14001bf20, 78, a4);
+  sub_140005120(a1,&byte_14001bf20, 78);
   v1 = (unsigned __int64)a1->f_10;
   v2 = (unsigned __int64)a1->f_18;
   if (v2 - v1 < 3) {
@@ -3507,7 +3099,7 @@ struct_140 * sub_140002a70(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
       v3 = (_BYTE *)a1->f_0;
     }
     v4 = v3 + v1 * 2;
-    sub_140014aa0(v4,&byte_14001c5e0, 6, 0);
+    sub_140014aa0(v4,&byte_14001c5e0, 6);
     *(_WORD *)(v4 + 6) = 0;
   }
   v5 = (unsigned __int64)a1->f_10;
@@ -3525,7 +3117,7 @@ struct_140 * sub_140002a70(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
     v7 = (struct_140 *)a1->f_0;
   }
   v8 = (_BYTE *)((__int64)v7 + v5 * 2);
-  sub_140014aa0(v8,&byte_14001bfc0, 54, 0);
+  sub_140014aa0(v8,&byte_14001bfc0, 54);
   *(_WORD *)(v8 + 54) = 0;
   return a1;
 }
@@ -3581,39 +3173,39 @@ __int64 sub_140002ba0(_QWORD a1, unsigned int a2)
   unsigned __int64 v26;
   void **v27;
   void **v28;
-  unsigned __int64 v29;
-  struct_69 *v30;
-  unsigned __int8 *v31;
-  unsigned __int8 v32;
-  unsigned __int64 v33;
-  __int64 comparison;
-  int v35;
-  __int64 comparison2;
-  int v37;
+  struct_69 *v29;
+  unsigned __int8 *v30;
+  unsigned __int8 v31;
+  unsigned __int64 v32;
+  __int64 v33;
+  int v34;
+  __int64 v35;
+  int v36;
+  __int64 v37;
   __int64 v38;
   __int64 v39;
-  __int64 comparison3;
-  int v41;
+  int v40;
+  unsigned __int64 v41;
   unsigned __int64 v42;
   unsigned __int64 v43;
-  unsigned __int64 v44;
-  void *v45;
+  void *v44;
+  unsigned __int64 v45;
   unsigned __int64 v46;
   unsigned __int64 v47;
   unsigned __int64 v48;
   unsigned __int64 v49;
-  unsigned __int64 v50;
-  void *v51;
+  void *v50;
+  unsigned __int64 v51;
   unsigned __int64 v52;
   unsigned __int64 v53;
   unsigned __int64 v54;
   unsigned __int64 v55;
   unsigned __int64 v56;
-  unsigned __int64 v57;
-  __int64 v58;
-  unsigned __int8 *v59;
-  void *v60;
-  unsigned __int16 *v61;
+  __int64 v57;
+  unsigned __int8 *v58;
+  void *v59;
+  unsigned __int16 *v60;
+  unsigned __int64 v61;
   unsigned __int64 v62;
   int *v63;
   __int64 v64;
@@ -3626,62 +3218,62 @@ __int64 sub_140002ba0(_QWORD a1, unsigned int a2)
   void *v71;
   unsigned __int16 *v72;
   unsigned __int64 v73;
-  int *v74;
-  unsigned __int64 v75;
-  void **v76;
-  struct_71 *v77;
-  int v78;
+  unsigned __int64 v74;
+  int *v75;
+  unsigned __int64 v76;
+  void **v77;
+  struct_71 *v78;
   unsigned __int8 *v79;
   unsigned __int8 v80;
-  __int64 comparison4;
-  unsigned __int8 v82;
-  struct_73 *v83;
-  unsigned __int64 v84;
+  __int64 v81;
+  struct_73 *v82;
+  unsigned __int64 v83;
+  void **v84;
   void **v85;
-  void **v86;
+  __int64 v86;
   __int64 v87;
-  __int64 v88;
-  unsigned __int64 v89;
+  unsigned __int64 v88;
+  void **v89;
   void **v90;
-  void **v91;
-  struct_74 *v92;
-  unsigned __int64 v93;
+  struct_74 *v91;
+  unsigned __int64 v92;
+  void **v93;
   void **v94;
-  void **v95;
+  __int64 v95;
   __int64 v96;
-  __int64 v97;
-  unsigned __int64 v98;
+  unsigned __int64 v97;
+  void **v98;
   void **v99;
-  void **v100;
+  unsigned __int64 v100;
   unsigned __int64 v101;
-  unsigned __int64 v102;
-  unsigned __int8 *v103;
+  unsigned __int8 *v102;
+  unsigned __int64 v103;
   unsigned __int64 v104;
-  unsigned __int64 v105;
-  unsigned __int8 *v106;
-  unsigned __int64 v107;
+  unsigned __int8 *v105;
+  unsigned __int64 v106;
+  void **v107;
   void **v108;
-  void **v109;
-  unsigned __int64 v110;
-  void **v111;
+  unsigned __int64 v109;
+  void **v110;
+  unsigned __int64 v111;
   unsigned __int64 v112;
-  unsigned __int64 v113;
-  unsigned __int8 *v114;
+  unsigned __int8 *v113;
+  unsigned __int64 v114;
   unsigned __int64 v115;
-  unsigned __int64 v116;
-  unsigned __int8 *v117;
+  unsigned __int8 *v116;
+  unsigned __int64 v117;
   unsigned __int64 v118;
-  unsigned __int64 v119;
-  unsigned __int8 *v120;
-  __int64 v121;
-  unsigned __int64 v122;
-  void **v123;
-  unsigned __int64 v124;
-  void **v125;
-  unsigned __int64 v126;
-  void **v127;
+  unsigned __int8 *v119;
+  __int64 v120;
+  unsigned __int64 v121;
+  void **v122;
+  unsigned __int64 v123;
+  void **v124;
+  unsigned __int64 v125;
+  void **v126;
   _BYTE var_288 [648];
 
+  // it gives the function at 0x140006830 as many arguments as the text before them asks for, the way printf counts them
   // when an exception passes through it, what it destroys is not written
   v1 = (_WORD *)((__int64)var_288 + 0x200);
   v2 = (_WORD *)((__int64)var_288 + 0x220);
@@ -3709,7 +3301,7 @@ __int64 sub_140002ba0(_QWORD a1, unsigned int a2)
   *(__int64 *)((__int64)var_288 + 0x188) = 7;
   *(_WORD *)((__int64)var_288 + 0x170) = 0;
   if (a2 == -0x7fff7f7d) {
-    v6 = sub_140002a70((void *)((__int64)var_288 + 0x190), 0, 0, 0.0);
+    v6 = sub_140002a70((void *)((__int64)var_288 + 0x190));
     if ((__int64)v6 != (__int64)var_288 + 0x130) {
       v7 = *(_QWORD *)((__int64)var_288 + 0x148);
       if (v7 >= 8) {
@@ -3764,8 +3356,8 @@ LABEL_140002d3b:
     *(__int64 *)((__int64)var_288 + 0x160) = 0;
     *(__int64 *)((__int64)var_288 + 0x168) = 7;
     *(_WORD *)((__int64)var_288 + 0x150) = 0;
-    sub_140004930((__int64 *)((__int64)var_288 + 0x30));
-    v15 = sub_140005bc0((__int64 *)((__int64)var_288 + 0x30),(void *)((__int64)var_288 + 0x150), 0, 0);
+    sub_140004930((__int64)var_288 + 0x30);
+    v15 = sub_140005bc0((__int64)var_288 + 0x30,(void *)((__int64)var_288 + 0x150));
     v16 = (_BYTE *)(v15->f_0->f_4 + (__int64)v15);
     v17 = v16[16];
     if ((unsigned __int8)(v17 & 2) == 0 && (unsigned __int8)(v17 & 4) == 0) {
@@ -3774,12 +3366,12 @@ LABEL_140002d3b:
         if ((unsigned __int8)v18 != 0) {
           break;
         }
-        v19 = sub_140005bc0((__int64 *)((__int64)var_288 + 0x30),(void *)((__int64)var_288 + 0x150), 0, 0);
+        v19 = sub_140005bc0((__int64)var_288 + 0x30,(void *)((__int64)var_288 + 0x150));
         v20 = (_BYTE *)(v19->f_0->f_4 + (__int64)v19);
         v21 = v20[16];
       } while ((unsigned __int8)(v21 & 2) == 0 && (unsigned __int8)(v21 & 4) == 0);
     }
-    sub_140003ab0((__int64 *)((__int64)var_288 + 0x30));
+    sub_140003ab0((__int64)var_288 + 0x30);
     v22 = *(_QWORD *)((__int64)var_288 + 0x168);
     if (v22 < 8) {
       v23 = (void *)0x0;
@@ -3804,7 +3396,7 @@ LABEL_140002d3b:
     *(__int64 *)((__int64)var_288 + 0x150) = 0;
     *(__int64 *)((__int64)var_288 + 0x160) = 0;
     *(__int64 *)((__int64)var_288 + 0x168) = 7;
-    sub_140005120((void *)((__int64)var_288 + 0x150),&byte_14001c030, 58, 0.0);
+    sub_140005120((void *)((__int64)var_288 + 0x150),&byte_14001c030, 58);
     v26 = *(_QWORD *)((__int64)var_288 + 0x148);
     if (v26 >= 8) {
       v27 = (void **)*(void **)((__int64)var_288 + 0x130);
@@ -3827,13 +3419,12 @@ LABEL_140002d3b:
     *(__int64 *)((__int64)var_288 + 0x1a0) = 0;
     *(__int64 *)((__int64)var_288 + 0x1a8) = 7;
     *(_WORD *)((__int64)var_288 + 0x190) = 0;
-    sub_140004930((__int64 *)((__int64)var_288 + 0x30));
-    v29 = 0;
+    sub_140004930((__int64)var_288 + 0x30);
     while (true) {
-      v30 = sub_140005bc0((__int64 *)((__int64)var_288 + 0x30),(void *)((__int64)var_288 + 0x190), v29, 0);
-      v31 = (_BYTE *)(v30->f_0->f_4 + (__int64)v30);
-      v32 = v31[16];
-      if ((unsigned __int8)(v32 & 2) != 0 || (unsigned __int8)(v32 & 4) != 0) {
+      v29 = sub_140005bc0((__int64)var_288 + 0x30,(void *)((__int64)var_288 + 0x190));
+      v30 = (_BYTE *)(v29->f_0->f_4 + (__int64)v29);
+      v31 = v30[16];
+      if ((unsigned __int8)(v31 & 2) != 0 || (unsigned __int8)(v31 & 4) != 0) {
         break;
       }
       *(__int64 *)((__int64)var_288 + 0x200) = 0x6d006100720046LL;
@@ -3850,146 +3441,144 @@ LABEL_140002d3b:
       *(__int64 *)((__int64)var_288 + 0x1e8) = 0x2e0064006eLL;
       *(__int64 *)((__int64)var_288 + 0x1f0) = 0x20005f00200020LL;
       *(_WORD *)((__int64)var_288 + 0x1f8) = 0;
-      v33 = *(_QWORD *)((__int64)var_288 + 0x1a0);
-      if (v33 >= 12) {
-        comparison = (__int64)sub_140006cc0((_WORD *)(*(_QWORD *)((__int64)var_288 + 0x1a8) > 7 ? (__int64)*(void **)((__int64)var_288 + 0x190) : (__int64)var_288 + 0x190), v1, 12);
-        v33 = *(_QWORD *)((__int64)var_288 + 0x1a0);
-        v35 = (int)comparison;
-        if (v35 == 0) {
+      v32 = *(_QWORD *)((__int64)var_288 + 0x1a0);
+      if (v32 >= 12) {
+        v33 = (__int64)sub_140006cc0((_WORD *)(*(_QWORD *)((__int64)var_288 + 0x1a8) > 7 ? (__int64)*(void **)((__int64)var_288 + 0x190) : (__int64)var_288 + 0x190), v1, 12);
+        v32 = *(_QWORD *)((__int64)var_288 + 0x1a0);
+        v34 = (int)v33;
+        if (v34 == 0) {
           goto LABEL_14000301f;
         }
       }
-      if (v33 >= 15) {
-        comparison2 = (__int64)sub_140006cc0((_WORD *)(*(_QWORD *)((__int64)var_288 + 0x1a8) > 7 ? (__int64)*(void **)((__int64)var_288 + 0x190) : (__int64)var_288 + 0x190), v2, 15);
-        v33 = *(_QWORD *)((__int64)var_288 + 0x1a0);
-        v37 = (int)comparison2;
-        if (v37 == 0 && v33 >= 15) {
-          v38 = (*(_QWORD *)((__int64)var_288 + 0x1a8) > 7 ? *(__int64 *)((__int64)var_288 + 0x190) : (__int64)var_288 + 0x190) + (__int64)v33 * 2;
-          v39 = sub_140006ca0(v38 - 30,(void **)((__int64)var_288 + 0x1d0));
-          if ((int)v39 == 0) {
+      if (v32 >= 15) {
+        v35 = (__int64)sub_140006cc0((_WORD *)(*(_QWORD *)((__int64)var_288 + 0x1a8) > 7 ? (__int64)*(void **)((__int64)var_288 + 0x190) : (__int64)var_288 + 0x190), v2, 15);
+        v32 = *(_QWORD *)((__int64)var_288 + 0x1a0);
+        v36 = (int)v35;
+        if (v36 == 0 && v32 >= 15) {
+          v37 = (*(_QWORD *)((__int64)var_288 + 0x1a8) > 7 ? *(__int64 *)((__int64)var_288 + 0x190) : (__int64)var_288 + 0x190) + (__int64)v32 * 2;
+          v38 = sub_140006ca0(v37 - 30,(void **)((__int64)var_288 + 0x1d0));
+          if ((int)v38 == 0) {
             goto LABEL_14000301f;
           }
         }
       }
-      if (v33 >= 4) {
-        comparison3 = (__int64)sub_140006cc0((_WORD *)(*(_QWORD *)((__int64)var_288 + 0x1a8) > 7 ? (__int64)*(void **)((__int64)var_288 + 0x190) : (__int64)var_288 + 0x190), v3, 4);
-        v41 = (int)comparison3;
-        if (v41 == 0) {
+      if (v32 >= 4) {
+        v39 = (__int64)sub_140006cc0((_WORD *)(*(_QWORD *)((__int64)var_288 + 0x1a8) > 7 ? (__int64)*(void **)((__int64)var_288 + 0x190) : (__int64)var_288 + 0x190), v3, 4);
+        v40 = (int)v39;
+        if (v40 == 0) {
           *(__int64 *)((__int64)var_288 + 0x140) = 0;
           *(_WORD *)(*(_QWORD *)((__int64)var_288 + 0x148) > 7 ? (__int64)*(void **)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130) = 0;
           *(__int64 *)((__int64)var_288 + 0x150) = 0;
           *(__int64 *)((__int64)var_288 + 0x160) = 0;
           *(__int64 *)((__int64)var_288 + 0x168) = 7;
           *(_WORD *)((__int64)var_288 + 0x150) = 0;
-          v42 = *(_QWORD *)((__int64)var_288 + 0x1a0);
-          if (v42 < 4) {
+          v41 = *(_QWORD *)((__int64)var_288 + 0x1a0);
+          if (v41 < 4) {
             sub_140005720();
           }
-          v43 = v42 - 4;
-          v44 = *(_QWORD *)((__int64)var_288 + 0x1a8);
-          v45 = *(void **)((__int64)var_288 + 0x190);
-          if (v43 >= 8) {
-            if (v42 < 4 || v42 > 0x8000000000000002ULL) {
+          v42 = v41 - 4;
+          v43 = *(_QWORD *)((__int64)var_288 + 0x1a8);
+          v44 = *(void **)((__int64)var_288 + 0x190);
+          if (v42 >= 8) {
+            if (v41 < 4 || v41 > 0x8000000000000002ULL) {
               sub_1400014b0();
             }
-            v46 = v43 | 7;
-            if ((v42 - 4 | 7) < 0x7ffffffffffffffeULL) {
-              v47 = v42 - 4 | 7;
-              v48 = max(v46, 10);
-              if (max(v47, 10) + 1 >= 0x8000000000000000ULL) {
+            v45 = v42 | 7;
+            if ((v41 - 4 | 7) < 0x7ffffffffffffffeULL) {
+              v46 = v41 - 4 | 7;
+              v47 = max(v45, 10);
+              if (max(v46, 10) + 1 >= 0x8000000000000000ULL) {
                 goto LABEL_140003a9e;
               }
-              v49 = v42 - 4 | 7;
-              if (max(v49, 10) * 2 + 2 < 4096) {
-                v50 = v42 - 4 | 7;
-                if ((__int64)max(v50, 10) * 2 == -2) {
-                  v51 = (void *)0x0;
+              v48 = v41 - 4 | 7;
+              if (max(v48, 10) * 2 + 2 < 4096) {
+                v49 = v41 - 4 | 7;
+                if ((__int64)max(v49, 10) * 2 == -2) {
+                  v50 = (void *)0x0;
                   goto LABEL_140003245;
                 }
-                v52 = v42 - 4 | 7;
-                v51 = sub_140013208((__int64)max(v52, 10) * 2 + 2);
+                v51 = v41 - 4 | 7;
+                v50 = sub_140013208((__int64)max(v51, 10) * 2 + 2);
                 goto LABEL_140003245;
               }
-              v53 = v48 * 2 + 2;
+              v52 = v47 * 2 + 2;
             }
             else {
-              v53 = 0xfffffffffffffffeULL;
-              v48 = 0x7ffffffffffffffeULL;
+              v52 = 0xfffffffffffffffeULL;
+              v47 = 0x7ffffffffffffffeULL;
             }
-            if (v53 >= v53 + 39) {
+            if (v52 >= v52 + 39) {
               goto LABEL_140003a9e;
             }
-            v54 = sub_140013208(v53 + 39);
-            if (v54 == 0) {
+            v53 = sub_140013208(v52 + 39);
+            if (v53 == 0) {
               v23 = (void *)0x0;
               goto LABEL_1400033dd;
             }
-            v51 = (void *)(v54 + 39 & 0xffffffffffffffe0ULL);
-            *(_QWORD *)((__int64)v51 - 8) = v54;
+            v50 = (void *)(v53 + 39 & 0xffffffffffffffe0ULL);
+            *(_QWORD *)((__int64)v50 - 8) = v53;
 LABEL_140003245:
-            v55 = v42 - 4;
-            *(_QWORD *)((__int64)var_288 + 0x160) = v55;
-            *(_QWORD *)((__int64)var_288 + 0x168) = v48;
-            sub_140014aa0(v51,(void *)((v44 > 7 ? (__int64)v45 : (__int64)var_288 + 0x190) + 8), v42 * 2 - 8, 0);
-            *(_WORD *)((__int64)v51 + v42 * 2 - 8) = 0;
-            *(void **)((__int64)var_288 + 0x150) = (void *)v51;
+            v54 = v41 - 4;
+            *(_QWORD *)((__int64)var_288 + 0x160) = v54;
+            *(_QWORD *)((__int64)var_288 + 0x168) = v47;
+            sub_140014aa0(v50,(void *)((v43 > 7 ? (__int64)v44 : (__int64)var_288 + 0x190) + 8), v41 * 2 - 8);
+            *(_WORD *)((__int64)v50 + v41 * 2 - 8) = 0;
+            *(void **)((__int64)var_288 + 0x150) = (void *)v50;
             goto LABEL_14000326a;
 LABEL_140003a9e:
             sub_140001410();
           }
-          *(__int64 *)((__int64)var_288 + 0x160) = v42 - 4;
-          sub_140014aa0((void *)((__int64)var_288 + 0x150),(void *)((v44 > 7 ? (__int64)v45 : (__int64)var_288 + 0x190) + 8), v42 * 2 - 8, 0);
-          *(_WORD *)(v42 * 2 + (__int64)var_288 + 328) = 0;
-          v51 = *(void **)((__int64)var_288 + 0x150);
-          v48 = *(__int64 *)((__int64)var_288 + 0x168);
-          v55 = *(__int64 *)((__int64)var_288 + 0x160);
+          *(__int64 *)((__int64)var_288 + 0x160) = v41 - 4;
+          sub_140014aa0((void *)((__int64)var_288 + 0x150),(void *)((v43 > 7 ? (__int64)v44 : (__int64)var_288 + 0x190) + 8), v41 * 2 - 8);
+          *(_WORD *)(v41 * 2 + (__int64)var_288 + 328) = 0;
+          v50 = *(void **)((__int64)var_288 + 0x150);
+          v47 = *(__int64 *)((__int64)var_288 + 0x168);
+          v54 = *(__int64 *)((__int64)var_288 + 0x160);
 LABEL_14000326a:
-          v56 = *(_QWORD *)((__int64)var_288 + 0x140);
-          v57 = *(_QWORD *)((__int64)var_288 + 0x148);
-          if (v57 - v56 < v55) {
-            *(_QWORD *)((__int64)var_288 + 0x20) = v55;
-            sub_140005740((void *)((__int64)var_288 + 0x130), v55, 0, v48 > 7 ? (__int64)v51 : (__int64)var_288 + 0x150, v55);
-            v51 = *(void **)((__int64)var_288 + 0x150);
-            v48 = *(__int64 *)((__int64)var_288 + 0x168);
+          v55 = *(_QWORD *)((__int64)var_288 + 0x140);
+          v56 = *(_QWORD *)((__int64)var_288 + 0x148);
+          if (v56 - v55 < v54) {
+            *(_QWORD *)((__int64)var_288 + 0x20) = v54;
+            sub_140005740((void *)((__int64)var_288 + 0x130), v54, 0, v47 > 7 ? (__int64)v50 : (__int64)var_288 + 0x150, v54);
+            v50 = *(void **)((__int64)var_288 + 0x150);
+            v47 = *(__int64 *)((__int64)var_288 + 0x168);
           }
           else {
-            v58 = (__int64)v55 + (__int64)v56;
-            *(__int64 *)((__int64)var_288 + 0x140) = v58;
-            v59 = (_BYTE *)(v57 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130);
-            v60 = (void *)(v59 + v56 * 2);
-            sub_140014aa0(v60,(void *)(v48 > 7 ? (__int64)v51 : (__int64)var_288 + 0x150), v55 * 2, 0);
-            v61 = (_WORD *)(v59 + v58 * 2);
-            *v61 = 0;
+            v57 = (__int64)v54 + (__int64)v55;
+            *(__int64 *)((__int64)var_288 + 0x140) = v57;
+            v58 = (_BYTE *)(v56 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130);
+            v59 = (void *)(v58 + v55 * 2);
+            sub_140014aa0(v59,(void *)(v47 > 7 ? (__int64)v50 : (__int64)var_288 + 0x150), v54 * 2);
+            v60 = (_WORD *)(v58 + v57 * 2);
+            *v60 = 0;
           }
-          if (v48 >= 8) {
-            if (v48 * 2 + 2 < 4096) {
-              v23 = v51;
+          if (v47 >= 8) {
+            if (v47 * 2 + 2 < 4096) {
+              v23 = v50;
             }
             else {
-              v23 = *(void **)((__int64)v51 - 8);
-              if ((unsigned __int64)v51 - (unsigned __int64)v23 - 8 >= 32) {
+              v23 = *(void **)((__int64)v50 - 8);
+              if ((unsigned __int64)v50 - (unsigned __int64)v23 - 8 >= 32) {
                 goto LABEL_1400033dd;
               }
             }
             sub_140013200(v23);
           }
-          v62 = *(_QWORD *)((__int64)var_288 + 0x140);
-          v29 = *(_QWORD *)((__int64)var_288 + 0x148);
-          if (v29 - v62 < 2) {
+          v61 = *(_QWORD *)((__int64)var_288 + 0x140);
+          v62 = *(_QWORD *)((__int64)var_288 + 0x148);
+          if (v62 - v61 < 2) {
             *(__int64 *)((__int64)var_288 + 0x20) = 2;
-            sub_140005740((void *)((__int64)var_288 + 0x130), 2, v29,&byte_14001c114, 2LL);
-            v29 = 0;
+            sub_140005740((void *)((__int64)var_288 + 0x130), 2, v62,&byte_14001c114, 2LL);
             continue;
           }
-          *(__int64 *)((__int64)var_288 + 0x140) = v62 + 2;
-          v63 = (int *)((v29 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130) + v62 * 2);
+          *(__int64 *)((__int64)var_288 + 0x140) = v61 + 2;
+          v63 = (int *)((v62 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130) + v61 * 2);
           *v63 = 0xa000a;
           *(_WORD *)((__int64)v63 + 4) = 0;
           continue;
         }
       }
       v64 = sub_140002850((void *)((__int64)var_288 + 0x190),(void *)((__int64)var_288 + 0x170));
-      v29 = 0;
       if ((unsigned __int8)v64 == 0) {
         continue;
       }
@@ -3999,48 +3588,47 @@ LABEL_14000301f:
       v66 = *(void **)((__int64)var_288 + 0x190);
       v67 = *(_QWORD *)((__int64)var_288 + 0x140);
       v68 = *(_QWORD *)((__int64)var_288 + 0x148);
-      if (v68 - v67 < v33) {
-        *(_QWORD *)((__int64)var_288 + 0x20) = v33;
-        sub_140005740((void *)((__int64)var_288 + 0x130), v33, 0, v65 > 7 ? (__int64)v66 : (__int64)var_288 + 0x190, v33);
+      if (v68 - v67 < v32) {
+        *(_QWORD *)((__int64)var_288 + 0x20) = v32;
+        sub_140005740((void *)((__int64)var_288 + 0x130), v32, 0, v65 > 7 ? (__int64)v66 : (__int64)var_288 + 0x190, v32);
       }
       else {
-        v69 = (__int64)v67 + (__int64)v33;
+        v69 = (__int64)v67 + (__int64)v32;
         *(__int64 *)((__int64)var_288 + 0x140) = v69;
         v70 = (_BYTE *)(v68 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130);
         v71 = (void *)(v70 + v67 * 2);
-        sub_140014aa0(v71,(void *)(v65 > 7 ? (__int64)v66 : (__int64)var_288 + 0x190), v33 * 2, 0);
+        sub_140014aa0(v71,(void *)(v65 > 7 ? (__int64)v66 : (__int64)var_288 + 0x190), v32 * 2);
         v72 = (_WORD *)(v70 + v69 * 2);
         *v72 = 0;
       }
       v73 = *(_QWORD *)((__int64)var_288 + 0x140);
-      v29 = *(_QWORD *)((__int64)var_288 + 0x148);
-      if (v29 - v73 < 2) {
+      v74 = *(_QWORD *)((__int64)var_288 + 0x148);
+      if (v74 - v73 < 2) {
         *(__int64 *)((__int64)var_288 + 0x20) = 2;
-        sub_140005740((void *)((__int64)var_288 + 0x130), 2, v29,&byte_14001c114, 2LL);
-        v29 = 0;
+        sub_140005740((void *)((__int64)var_288 + 0x130), 2, v74,&byte_14001c114, 2LL);
       }
       else {
         *(__int64 *)((__int64)var_288 + 0x140) = v73 + 2;
-        v74 = (int *)((v29 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130) + v73 * 2);
-        *v74 = 0xa000a;
-        *(_WORD *)((__int64)v74 + 4) = 0;
+        v75 = (int *)((v74 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130) + v73 * 2);
+        *v75 = 0xa000a;
+        *(_WORD *)((__int64)v75 + 4) = 0;
       }
     }
 LABEL_140003382:
-    sub_140003ab0((__int64 *)((__int64)var_288 + 0x30));
-    v75 = *(_QWORD *)((__int64)var_288 + 0x1a8);
-    if (v75 < 8) {
+    sub_140003ab0((__int64)var_288 + 0x30);
+    v76 = *(_QWORD *)((__int64)var_288 + 0x1a8);
+    if (v76 < 8) {
       v23 = (void *)0x0;
       goto LABEL_140003797;
     }
-    v76 = (void **)*(void **)((__int64)var_288 + 0x190);
-    if (v75 * 2 + 2 < 4096) {
-      v25 = v76;
+    v77 = (void **)*(void **)((__int64)var_288 + 0x190);
+    if (v76 * 2 + 2 < 4096) {
+      v25 = v77;
       v23 = (void *)0x0;
       goto LABEL_140003792;
     }
-    v25 = (void **)v76[-1];
-    if ((unsigned __int64)v76 - (unsigned __int64)v25 - 8 < 32) {
+    v25 = (void **)v77[-1];
+    if ((unsigned __int64)v77 - (unsigned __int64)v25 - 8 < 32) {
       v23 = (void *)0x0;
       goto LABEL_140003792;
     }
@@ -4060,182 +3648,172 @@ LABEL_1400033dd:
   *(void **)((__int64)var_288 + 0x160) = (void *)v23;
   *(__int64 *)((__int64)var_288 + 0x168) = 7;
   *(_WORD *)((__int64)var_288 + 0x150) = (unsigned __int16)(__int64)v23;
-  sub_140004930((__int64 *)((__int64)var_288 + 0x30));
+  sub_140004930((__int64)var_288 + 0x30);
   while (true) {
     // never ran
-    v77 = sub_140005bc0((__int64 *)((__int64)var_288 + 0x30),(void *)((__int64)var_288 + 0x150), 0, 0);
-    v78 = v77->f_0->f_4;
-    v79 = (_BYTE *)(v78 + (__int64)v77);
+    v78 = sub_140005bc0((__int64)var_288 + 0x30,(void *)((__int64)var_288 + 0x150));
+    v79 = (_BYTE *)(v78->f_0->f_4 + (__int64)v78);
     v80 = v79[16];
     if ((unsigned __int8)(v80 & 2) != 0 || (unsigned __int8)(v80 & 4) != 0) {
       break;
     }
     if (*(_QWORD *)((__int64)var_288 + 0x160) >= 49) {
-      comparison4 = (__int64)sub_140006cc0((_WORD *)(*(_QWORD *)((__int64)var_288 + 0x168) > 7 ? (__int64)*(void **)((__int64)var_288 + 0x150) : (__int64)var_288 + 0x150),(_WORD *)&word_14001c120, 49);
-      if ((int)comparison4 == 0) {
-        v82 = 1;
-        v78 = 0;
-        goto LABEL_140003461;
-      }
-      v78 = 0;
-    }
-    v82 = 0;
-LABEL_140003461:
-    if (v82 != 0) {
-      v83 = sub_140002a70((void **)((__int64)var_288 + 0x1d0),(__int64)v78, 0, 0.0);
-      if ((__int64)v83 != (__int64)var_288 + 0x130) {
-        v84 = *(_QWORD *)((__int64)var_288 + 0x148);
-        if (v84 >= 8) {
-          v85 = (void **)*(void **)((__int64)var_288 + 0x130);
-          if (v84 * 2 + 2 < 4096) {
-            v86 = v85;
+      v81 = (__int64)sub_140006cc0((_WORD *)(*(_QWORD *)((__int64)var_288 + 0x168) > 7 ? (__int64)*(void **)((__int64)var_288 + 0x150) : (__int64)var_288 + 0x150),(_WORD *)&word_14001c120, 49);
+      if ((int)v81 == 0) {
+        v82 = sub_140002a70((void **)((__int64)var_288 + 0x1d0));
+        if ((__int64)v82 != (__int64)var_288 + 0x130) {
+          v83 = *(_QWORD *)((__int64)var_288 + 0x148);
+          if (v83 >= 8) {
+            v84 = (void **)*(void **)((__int64)var_288 + 0x130);
+            if (v83 * 2 + 2 < 4096) {
+              v85 = v84;
+            }
+            else {
+              v85 = (void **)v84[-1];
+              if ((unsigned __int64)v84 - (unsigned __int64)v85 - 8 >= 32) {
+                goto LABEL_1400036e9;
+              }
+            }
+            sub_140013200(v85);
+          }
+          *(void **)((__int64)var_288 + 0x140) = (void *)v23;
+          *(__int64 *)((__int64)var_288 + 0x148) = 7;
+          *(_WORD *)((__int64)var_288 + 0x130) = (unsigned __int16)(__int64)v23;
+          v86 = (__int64)v82->f_8;
+          *(void **)((__int64)var_288 + 0x130) = (void *)v82->f_0;
+          *(__int64 *)((__int64)var_288 + 0x138) = v86;
+          v87 = v82->f_18;
+          *(void **)((__int64)var_288 + 0x140) = (void *)v82->f_10;
+          *(__int64 *)((__int64)var_288 + 0x148) = v87;
+          v82->f_10 = (_WORD *)v23;
+          v82->f_18 = 7;
+          *(_WORD *)v82 = (unsigned __int16)(__int64)v23;
+        }
+        v88 = *(_QWORD *)((__int64)var_288 + 0x1e8);
+        if (v88 >= 8) {
+          v89 = (void **)*(void **)((__int64)var_288 + 0x1d0);
+          if (v88 * 2 + 2 < 4096) {
+            v90 = v89;
           }
           else {
-            v86 = (void **)v85[-1];
-            if ((unsigned __int64)v85 - (unsigned __int64)v86 - 8 >= 32) {
+            v90 = (void **)v89[-1];
+            if ((unsigned __int64)v89 - (unsigned __int64)v90 - 8 >= 32) {
               goto LABEL_1400036e9;
             }
           }
-          sub_140013200(v86);
+          sub_140013200(v90);
         }
-        *(void **)((__int64)var_288 + 0x140) = (void *)v23;
-        *(__int64 *)((__int64)var_288 + 0x148) = 7;
-        *(_WORD *)((__int64)var_288 + 0x130) = (unsigned __int16)(__int64)v23;
-        v87 = (__int64)v83->f_8;
-        *(void **)((__int64)var_288 + 0x130) = (void *)v83->f_0;
-        *(__int64 *)((__int64)var_288 + 0x138) = v87;
-        v88 = v83->f_18;
-        *(void **)((__int64)var_288 + 0x140) = (void *)v83->f_10;
-        *(__int64 *)((__int64)var_288 + 0x148) = v88;
-        v83->f_10 = (_WORD *)v23;
-        v83->f_18 = 7;
-        *(_WORD *)v83 = (unsigned __int16)(__int64)v23;
-      }
-      v89 = *(_QWORD *)((__int64)var_288 + 0x1e8);
-      if (v89 >= 8) {
-        v90 = (void **)*(void **)((__int64)var_288 + 0x1d0);
-        if (v89 * 2 + 2 < 4096) {
-          v91 = v90;
-        }
-        else {
-          v91 = (void **)v90[-1];
-          if ((unsigned __int64)v90 - (unsigned __int64)v91 - 8 >= 32) {
-            goto LABEL_1400036e9;
+        v91 = sub_140007c80((void **)((__int64)var_288 + 0x1d0));
+        if ((__int64)v91 != (__int64)var_288 + 0x170) {
+          v92 = *(_QWORD *)((__int64)var_288 + 0x188);
+          if (v92 >= 8) {
+            v93 = (void **)*(void **)((__int64)var_288 + 0x170);
+            if (v92 * 2 + 2 < 4096) {
+              v94 = v93;
+            }
+            else {
+              v94 = (void **)v93[-1];
+              if ((unsigned __int64)v93 - (unsigned __int64)v94 - 8 >= 32) {
+                goto LABEL_1400036f0;
+              }
+            }
+            sub_140013200(v94);
           }
+          *(void **)((__int64)var_288 + 0x180) = (void *)v23;
+          *(__int64 *)((__int64)var_288 + 0x188) = 7;
+          *(_WORD *)((__int64)var_288 + 0x170) = (unsigned __int16)(__int64)v23;
+          v95 = (__int64)v91->f_8;
+          *(void **)((__int64)var_288 + 0x170) = (void *)v91->f_0;
+          *(__int64 *)((__int64)var_288 + 0x178) = v95;
+          v96 = v91->f_18;
+          *(void **)((__int64)var_288 + 0x180) = (void *)v91->f_10;
+          *(__int64 *)((__int64)var_288 + 0x188) = v96;
+          v91->f_10 = (_WORD *)v23;
+          v91->f_18 = 7;
+          *(_WORD *)v91 = (unsigned __int16)(__int64)v23;
         }
-        sub_140013200(v91);
-        v89 = 0;
-      }
-      v92 = sub_140007c80((void **)((__int64)var_288 + 0x1d0), v89, 0, 0.0);
-      if ((__int64)v92 != (__int64)var_288 + 0x170) {
-        v93 = *(_QWORD *)((__int64)var_288 + 0x188);
-        if (v93 >= 8) {
-          v94 = (void **)*(void **)((__int64)var_288 + 0x170);
-          if (v93 * 2 + 2 < 4096) {
-            v95 = v94;
+        v97 = *(_QWORD *)((__int64)var_288 + 0x1e8);
+        if (v97 >= 8) {
+          v98 = (void **)*(void **)((__int64)var_288 + 0x1d0);
+          if (v97 * 2 + 2 < 4096) {
+            v99 = v98;
           }
           else {
-            v95 = (void **)v94[-1];
-            if ((unsigned __int64)v94 - (unsigned __int64)v95 - 8 >= 32) {
+            v99 = (void **)v98[-1];
+            if ((unsigned __int64)v98 - (unsigned __int64)v99 - 8 >= 32) {
               goto LABEL_1400036f0;
             }
           }
-          sub_140013200(v95);
+          sub_140013200(v99);
         }
-        *(void **)((__int64)var_288 + 0x180) = (void *)v23;
-        *(__int64 *)((__int64)var_288 + 0x188) = 7;
-        *(_WORD *)((__int64)var_288 + 0x170) = (unsigned __int16)(__int64)v23;
-        v96 = (__int64)v92->f_8;
-        *(void **)((__int64)var_288 + 0x170) = (void *)v92->f_0;
-        *(__int64 *)((__int64)var_288 + 0x178) = v96;
-        v97 = v92->f_18;
-        *(void **)((__int64)var_288 + 0x180) = (void *)v92->f_10;
-        *(__int64 *)((__int64)var_288 + 0x188) = v97;
-        v92->f_10 = (_WORD *)v23;
-        v92->f_18 = 7;
-        *(_WORD *)v92 = (unsigned __int16)(__int64)v23;
-      }
-      v98 = *(_QWORD *)((__int64)var_288 + 0x1e8);
-      if (v98 >= 8) {
-        v99 = (void **)*(void **)((__int64)var_288 + 0x1d0);
-        if (v98 * 2 + 2 < 4096) {
-          v100 = v99;
+        v100 = *(_QWORD *)((__int64)var_288 + 0x180);
+        v101 = *(_QWORD *)((__int64)var_288 + 0x188);
+        if (v101 - v100 < 17) {
+          *(__int64 *)((__int64)var_288 + 0x20) = 17;
+          sub_140005740((void *)((__int64)var_288 + 0x170), 17, 0,&byte_14001c188, 17LL);
         }
         else {
-          v100 = (void **)v99[-1];
-          if ((unsigned __int64)v99 - (unsigned __int64)v100 - 8 >= 32) {
-            goto LABEL_1400036f0;
-          }
+          *(__int64 *)((__int64)var_288 + 0x180) = v100 + 17;
+          v102 = (_BYTE *)((v101 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x170) : (__int64)var_288 + 0x170) + v100 * 2);
+          sub_140014aa0(v102,&byte_14001c188, 34);
+          *(_WORD *)(v102 + 34) = (unsigned __int16)(__int64)v23;
         }
-        sub_140013200(v100);
-      }
-      v101 = *(_QWORD *)((__int64)var_288 + 0x180);
-      v102 = *(_QWORD *)((__int64)var_288 + 0x188);
-      if (v102 - v101 < 17) {
-        *(__int64 *)((__int64)var_288 + 0x20) = 17;
-        sub_140005740((void *)((__int64)var_288 + 0x170), 17, 0,&byte_14001c188, 17LL);
-      }
-      else {
-        *(__int64 *)((__int64)var_288 + 0x180) = v101 + 17;
-        v103 = (_BYTE *)((v102 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x170) : (__int64)var_288 + 0x170) + v101 * 2);
-        sub_140014aa0(v103,&byte_14001c188, 34, 0);
-        *(_WORD *)(v103 + 34) = (unsigned __int16)(__int64)v23;
-      }
-      v104 = *(_QWORD *)((__int64)var_288 + 0x180);
-      v105 = *(_QWORD *)((__int64)var_288 + 0x188);
-      if (v105 - v104 < 6) {
-        *(__int64 *)((__int64)var_288 + 0x20) = 6;
-        sub_140005740((void *)((__int64)var_288 + 0x170), 6, 0,&byte_14001c1b0, 6LL);
+        v103 = *(_QWORD *)((__int64)var_288 + 0x180);
+        v104 = *(_QWORD *)((__int64)var_288 + 0x188);
+        if (v104 - v103 < 6) {
+          *(__int64 *)((__int64)var_288 + 0x20) = 6;
+          sub_140005740((void *)((__int64)var_288 + 0x170), 6, 0,&byte_14001c1b0, 6LL);
+          continue;
+        }
+        *(__int64 *)((__int64)var_288 + 0x180) = v103 + 6;
+        v105 = (_BYTE *)((v104 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x170) : (__int64)var_288 + 0x170) + v103 * 2);
+        sub_140014aa0(v105,&byte_14001c1b0, 12);
+        *(_WORD *)(v105 + 12) = (unsigned __int16)(__int64)v23;
         continue;
-      }
-      *(__int64 *)((__int64)var_288 + 0x180) = v104 + 6;
-      v106 = (_BYTE *)((v105 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x170) : (__int64)var_288 + 0x170) + v104 * 2);
-      sub_140014aa0(v106,&byte_14001c1b0, 12, 0);
-      *(_WORD *)(v106 + 12) = (unsigned __int16)(__int64)v23;
-      continue;
 LABEL_1400036e9:
-      _invalid_parameter_noinfo_noreturn();
-      __debugbreak();
+        _invalid_parameter_noinfo_noreturn();
+        __debugbreak();
 LABEL_1400036f0:
-      _invalid_parameter_noinfo_noreturn();
-      goto LABEL_1400036f7;
+        _invalid_parameter_noinfo_noreturn();
+        goto LABEL_1400036f7;
+      }
     }
   }
 LABEL_1400036f7:
   if (*(__int64 *)((__int64)var_288 + 0x140) == 0) {
     // never ran
-    v4 = sub_140003ab0((__int64 *)((__int64)var_288 + 0x30));
-    v107 = *(_QWORD *)((__int64)var_288 + 0x168);
-    if (v107 < 8) {
+    v4 = sub_140003ab0((__int64)var_288 + 0x30);
+    v106 = *(_QWORD *)((__int64)var_288 + 0x168);
+    if (v106 < 8) {
       goto LABEL_140003976;
     }
-    v108 = (void **)*(void **)((__int64)var_288 + 0x150);
-    if (v107 * 2 + 2 < 4096) {
-      v109 = v108;
+    v107 = (void **)*(void **)((__int64)var_288 + 0x150);
+    if (v106 * 2 + 2 < 4096) {
+      v108 = v107;
     }
     else {
-      v109 = (void **)v108[-1];
-      if ((unsigned __int64)v108 - (unsigned __int64)v109 - 8 >= 32) {
+      v108 = (void **)v107[-1];
+      if ((unsigned __int64)v107 - (unsigned __int64)v108 - 8 >= 32) {
         goto LABEL_14000378b;
       }
     }
-    sub_140013200(v109);
+    sub_140013200(v108);
     v4 = 0;
     goto LABEL_140003976;
   }
-  sub_140003ab0((__int64 *)((__int64)var_288 + 0x30));
-  v110 = *(_QWORD *)((__int64)var_288 + 0x168);
-  if (v110 < 8) {
+  sub_140003ab0((__int64)var_288 + 0x30);
+  v109 = *(_QWORD *)((__int64)var_288 + 0x168);
+  if (v109 < 8) {
     goto LABEL_140003797;
   }
-  v111 = (void **)*(void **)((__int64)var_288 + 0x150);
-  if (v110 * 2 + 2 < 4096) {
+  v110 = (void **)*(void **)((__int64)var_288 + 0x150);
+  if (v109 * 2 + 2 < 4096) {
     // never ran
-    v25 = v111;
+    v25 = v110;
     goto LABEL_140003792;
   }
-  v25 = (void **)v111[-1];
-  if ((unsigned __int64)v111 - (unsigned __int64)v25 - 8 < 32) {
+  v25 = (void **)v110[-1];
+  if ((unsigned __int64)v110 - (unsigned __int64)v25 - 8 < 32) {
     goto LABEL_140003792;
   }
 LABEL_14000378b:
@@ -4245,49 +3823,49 @@ LABEL_14000378b:
 LABEL_140003792:
   sub_140013200(v25);
 LABEL_140003797:
-  v112 = *(_QWORD *)((__int64)var_288 + 0x140);
-  v113 = *(_QWORD *)((__int64)var_288 + 0x148);
-  if (v113 - v112 < 48) {
+  v111 = *(_QWORD *)((__int64)var_288 + 0x140);
+  v112 = *(_QWORD *)((__int64)var_288 + 0x148);
+  if (v112 - v111 < 48) {
     *(__int64 *)((__int64)var_288 + 0x20) = 48;
     sub_140005740((void *)((__int64)var_288 + 0x130), 48, 0,&byte_14001c1c0, 48LL);
   }
   else {
     // never ran
-    *(__int64 *)((__int64)var_288 + 0x140) = v112 + 48;
-    v114 = (_BYTE *)((v113 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130) + v112 * 2);
-    sub_140014aa0(v114,&byte_14001c1c0, 96, 0);
-    *(_WORD *)(v114 + 96) = (unsigned __int16)(__int64)v23;
+    *(__int64 *)((__int64)var_288 + 0x140) = v111 + 48;
+    v113 = (_BYTE *)((v112 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130) + v111 * 2);
+    sub_140014aa0(v113,&byte_14001c1c0, 96);
+    *(_WORD *)(v113 + 96) = (unsigned __int16)(__int64)v23;
   }
-  sub_140004be0((void *)((__int64)var_288 + 0x130), a2 == -0x7fff7f6a ? (__int64)&byte_14001c228 : (__int64)&byte_14001c258, 0, 0.0);
-  v115 = *(_QWORD *)((__int64)var_288 + 0x140);
-  v116 = *(_QWORD *)((__int64)var_288 + 0x148);
-  if (v116 - v115 < 40) {
+  sub_140004be0((void *)((__int64)var_288 + 0x130), a2 == -0x7fff7f6a ? (__int64)&byte_14001c228 : (__int64)&byte_14001c258);
+  v114 = *(_QWORD *)((__int64)var_288 + 0x140);
+  v115 = *(_QWORD *)((__int64)var_288 + 0x148);
+  if (v115 - v114 < 40) {
     *(__int64 *)((__int64)var_288 + 0x20) = 40;
     sub_140005740((void *)((__int64)var_288 + 0x130), 40, 0,&byte_14001c290, 40LL);
   }
   else {
     // never ran
-    *(__int64 *)((__int64)var_288 + 0x140) = v115 + 40;
-    v117 = (_BYTE *)((v116 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130) + v115 * 2);
-    sub_140014aa0(v117,&byte_14001c290, 80, 0);
-    *(_WORD *)(v117 + 80) = (unsigned __int16)(__int64)v23;
+    *(__int64 *)((__int64)var_288 + 0x140) = v114 + 40;
+    v116 = (_BYTE *)((v115 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130) + v114 * 2);
+    sub_140014aa0(v116,&byte_14001c290, 80);
+    *(_WORD *)(v116 + 80) = (unsigned __int16)(__int64)v23;
   }
-  v118 = *(_QWORD *)((__int64)var_288 + 0x180);
-  v119 = *(_QWORD *)((__int64)var_288 + 0x188);
-  if (v119 - v118 < 9) {
+  v117 = *(_QWORD *)((__int64)var_288 + 0x180);
+  v118 = *(_QWORD *)((__int64)var_288 + 0x188);
+  if (v118 - v117 < 9) {
     *(__int64 *)((__int64)var_288 + 0x20) = 9;
     sub_140005740((void *)((__int64)var_288 + 0x170), 9, 0,&byte_14001c2e8, 9LL);
   }
   else {
     // never ran
-    *(__int64 *)((__int64)var_288 + 0x180) = v118 + 9;
-    v120 = (_BYTE *)((v119 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x170) : (__int64)var_288 + 0x170) + v118 * 2);
-    sub_140014aa0(v120,&byte_14001c2e8, 18, 0);
-    *(_WORD *)(v120 + 18) = (unsigned __int16)(__int64)v23;
+    *(__int64 *)((__int64)var_288 + 0x180) = v117 + 9;
+    v119 = (_BYTE *)((v118 > 7 ? (__int64)*(void **)((__int64)var_288 + 0x170) : (__int64)var_288 + 0x170) + v117 * 2);
+    sub_140014aa0(v119,&byte_14001c2e8, 18);
+    *(_WORD *)(v119 + 18) = (unsigned __int16)(__int64)v23;
   }
-  v121 = *(_QWORD *)((__int64)var_288 + 0x148) > 7 ? *(__int64 *)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130;
-  *(__int64 *)((__int64)var_288 + 0x20) = v121;
-  sub_140006830(&byte_14001c300, a1,(unsigned __int64)a2,*(_QWORD *)((__int64)var_288 + 0x188) > 7 ? *(__int64 *)((__int64)var_288 + 0x170) : (__int64)var_288 + 0x170, v121,*(__int64 *)((__int64)var_288 + 0x28),*(__int64 *)((__int64)var_288 + 0x30),*(__int64 *)((__int64)var_288 + 0x38),*(__int64 *)((__int64)var_288 + 0x40),*(__int64 *)((__int64)var_288 + 0x48),*(__int64 *)((__int64)var_288 + 0x50),*(__int64 *)((__int64)var_288 + 0x58));
+  v120 = *(_QWORD *)((__int64)var_288 + 0x148) > 7 ? *(__int64 *)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130;
+  *(__int64 *)((__int64)var_288 + 0x20) = v120;
+  sub_140006830(&byte_14001c300, a1,(unsigned __int64)a2,*(_QWORD *)((__int64)var_288 + 0x188) > 7 ? *(__int64 *)((__int64)var_288 + 0x170) : (__int64)var_288 + 0x170, v120);
   v4 = MessageBoxW(0,*(_QWORD *)((__int64)var_288 + 0x148) > 7 ? *(__int64 *)((__int64)var_288 + 0x130) : (__int64)var_288 + 0x130, a1, 20);
   if ((int)v4 == 6) {
     // never ran
@@ -4296,33 +3874,33 @@ LABEL_140003797:
     v4 = ShellExecuteW(0,&byte_14001c3c0,*(_QWORD *)((__int64)var_288 + 0x188) > 7 ? *(__int64 *)((__int64)var_288 + 0x170) : (__int64)var_288 + 0x170, 0, v23,*(__int64 *)((__int64)var_288 + 0x28));
   }
 LABEL_140003976:
-  v122 = *(_QWORD *)((__int64)var_288 + 0x188);
-  if (v122 >= 8) {
+  v121 = *(_QWORD *)((__int64)var_288 + 0x188);
+  if (v121 >= 8) {
     // never ran
-    v123 = (void **)*(void **)((__int64)var_288 + 0x170);
-    part1_FUN_140002ba0(v122, v123);
+    v122 = (void **)*(void **)((__int64)var_288 + 0x170);
+    part1_FUN_140002ba0(v121, v122);
     v4 = 0;
   }
   *(void **)((__int64)var_288 + 0x180) = (void *)v23;
   *(__int64 *)((__int64)var_288 + 0x188) = 7;
   *(_WORD *)((__int64)var_288 + 0x170) = (unsigned __int16)(__int64)v23;
-  v124 = *(_QWORD *)((__int64)var_288 + 0x148);
-  if (v124 >= 8) {
+  v123 = *(_QWORD *)((__int64)var_288 + 0x148);
+  if (v123 >= 8) {
     // never ran
-    v125 = (void **)*(void **)((__int64)var_288 + 0x130);
-    part1_FUN_140002ba0(v124, v125);
+    v124 = (void **)*(void **)((__int64)var_288 + 0x130);
+    part1_FUN_140002ba0(v123, v124);
     v4 = 0;
   }
   *(void **)((__int64)var_288 + 0x140) = (void *)v23;
   *(__int64 *)((__int64)var_288 + 0x148) = 7;
   *(_WORD *)((__int64)var_288 + 0x130) = (unsigned __int16)(__int64)v23;
 LABEL_140003a25:
-  v126 = *(_QWORD *)((__int64)var_288 + 0x1c8);
-  if (v126 < 8) {
+  v125 = *(_QWORD *)((__int64)var_288 + 0x1c8);
+  if (v125 < 8) {
     return v4;
   }
-  v127 = (void **)*(void **)((__int64)var_288 + 0x1b0);
-  part1_FUN_140002ba0(v126, v127);
+  v126 = (void **)*(void **)((__int64)var_288 + 0x1b0);
+  part1_FUN_140002ba0(v125, v126);
   return 0;
 }
 
@@ -4412,7 +3990,7 @@ struct_79 * sub_140003bb0(int a1)
   unsigned __int64 v51;
   void **v52;
   void **v53;
-  struct_79 *module;
+  struct_79 *v54;
   unsigned __int64 v55;
   void **v56;
   void **v57;
@@ -4466,7 +4044,7 @@ struct_79 * sub_140003bb0(int a1)
           v15 = (_BYTE *)((v11 > 7 ? (__int64)v12 : (__int64)var_C8 + 0x30) + v13 * 2);
           *(_QWORD *)((__int64)var_C8 + 0x60) = v10;
           v16 = (__int64)min(v14, 0xffffffffffffffffULL) * 2;
-          sub_140014aa0((void **)((__int64)var_C8 + 0x50),(void *)(v15 + 2), v16, 0);
+          sub_140014aa0((void *)((__int64)var_C8 + 0x50), v15 + 2, v16);
           *(_WORD *)(v16 + (__int64)var_C8 + 80) = 0;
           goto LABEL_140003e8a;
         }
@@ -4521,7 +4099,7 @@ LABEL_140003e67:
         v33 = (_BYTE *)((v11 > 7 ? (__int64)v12 : (__int64)var_C8 + 0x30) + v32 * 2);
         v34 = v3 - ((unsigned __int64)v32 + 1);
         v35 = (__int64)min(v34, 0xffffffffffffffffULL) * 2;
-        sub_140014aa0(v27,(void *)(v33 + 2), v35, 0);
+        sub_140014aa0(v27, v33 + 2, v35);
         *(_WORD *)(v35 + (__int64)v27) = 0;
         *(void **)((__int64)var_C8 + 0x50) = (void *)v27;
         goto LABEL_140003e8a;
@@ -4570,7 +4148,7 @@ LABEL_140003cae:
         v43[-1] = v48;
       }
       *(void **)((__int64)var_C8 + 0x50) = (void *)v43;
-      sub_140014aa0(v43, v36, v3 * 2 + 2, 0);
+      sub_140014aa0(v43, v36, v3 * 2 + 2);
       *(_QWORD *)((__int64)var_C8 + 0x60) = v3;
       *(_QWORD *)((__int64)var_C8 + 0x68) = v40;
 LABEL_140003e8a:
@@ -4615,9 +4193,9 @@ LABEL_140003ed5:
     *(__int64 *)((__int64)var_C8 + 0x88) = *(__int64 *)((__int64)var_C8 + 0x68);
   }
   sub_140002480(*(_QWORD *)((__int64)var_C8 + 0x48) > 7 ? *(__int64 *)((__int64)var_C8 + 0x30) : (__int64)var_C8 + 0x30,*(_QWORD *)((__int64)var_C8 + 0x88) > 7 ? *(__int64 *)((__int64)var_C8 + 0x70) : (__int64)var_C8 + 0x70);
-  module = (struct_79 *)GetModuleHandleW(0);
-  if (*(_WORD *)((unsigned __int64)(unsigned int)module->f_3c + (__int64)module + 92) == 2) {
-    module = sub_140002ba0(*(_QWORD *)((__int64)var_C8 + 0x88) > 7 ? *(__int64 *)((__int64)var_C8 + 0x70) : (__int64)var_C8 + 0x70, a1);
+  v54 = (struct_79 *)GetModuleHandleW(0);
+  if (*(_WORD *)((unsigned __int64)(unsigned int)v54->f_3c + (__int64)v54 + 92) == 2) {
+    v54 = sub_140002ba0(*(_QWORD *)((__int64)var_C8 + 0x88) > 7 ? *(__int64 *)((__int64)var_C8 + 0x70) : (__int64)var_C8 + 0x70, a1);
   }
   v55 = *(_QWORD *)((__int64)var_C8 + 0x88);
   if (v55 >= 8) {
@@ -4635,14 +4213,14 @@ LABEL_140003ed5:
       }
     }
     sub_140013200(v57);
-    module = (struct_79 *)0x0;
+    v54 = (struct_79 *)0x0;
   }
   *(__int64 *)((__int64)var_C8 + 0x80) = 0;
   *(__int64 *)((__int64)var_C8 + 0x88) = 7;
   *(_WORD *)((__int64)var_C8 + 0x70) = 0;
   v58 = *(_QWORD *)((__int64)var_C8 + 0x48);
   if (v58 < 8) {
-    return module;
+    return v54;
   }
   v59 = *(void **)((__int64)var_C8 + 0x30);
   if (v58 * 2 + 2 < 4096) {
@@ -4792,7 +4370,7 @@ void sub_140004930(_BYTE *a1)
   else {
     v9 = sub_1400052c0((void *)(a1 + 140), v7);
     v10 = (__int64)v7 * 2;
-    sub_140014aa0(v9,(void *)(v5 > 7 ? (__int64)v6 : (__int64)&off_1400234d8), v10, 0);
+    sub_140014aa0(v9,(void *)(v5 > 7 ? (__int64)v6 : (__int64)&off_1400234d8), v10);
     *(void **)(a1 + 128) = (void *)(v9 + v10);
     *(void **)*(void **)(a1 + 48) = (void *)v9;
     *(void **)*(void **)(a1 + 80) = (void *)v9;
@@ -4809,7 +4387,7 @@ void sub_140004930(_BYTE *a1)
 
 // function at 0x4be0, read from the machine it runs on
 
-struct_140 * sub_140004be0(struct_140 *a1, unsigned __int16 *a2, _QWORD a3, double a4)
+struct_140 * sub_140004be0(struct_140 *a1, unsigned __int16 *a2)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
@@ -4832,14 +4410,14 @@ struct_140 * sub_140004be0(struct_140 *a1, unsigned __int16 *a2, _QWORD a3, doub
   else {
     v5 = (_BYTE *)a1->f_0;
   }
-  sub_140014aa0((void *)(v5 + v3 * 2), a2, v1 * 2 + 2, a4);
+  sub_140014aa0(v5 + v3 * 2, a2, v1 * 2 + 2);
   *(_WORD *)(v5 + (v3 + v1) * 2 + 2) = 0;
   return a1;
 }
 
 // function at 0x4c70, read from the machine it runs on
 
-void sub_140004c70(_BYTE *a1, struct_85 *a2, _QWORD a3, double a4)
+void sub_140004c70(_BYTE *a1, struct_85 *a2)
 {
   struct_85 *v1;
   unsigned __int64 v2;
@@ -4867,7 +4445,7 @@ void sub_140004c70(_BYTE *a1, struct_85 *a2, _QWORD a3, double a4)
     // never ran
     a1 = (_BYTE *)*(void **)a1;
   }
-  sub_140014aa0((void *)(a1 + v3 * 2), v1, v4 * 2, a4);
+  sub_140014aa0(a1 + v3 * 2, v1, v4 * 2);
   *(_WORD *)(a1 + (v3 + v4) * 2) = 0;
   return;
 }
@@ -4918,7 +4496,7 @@ void sub_140004d00(struct_86 *a1, struct_86 *a2)
 
 // function at 0x5120, read from the machine it runs on
 
-struct_87 * sub_140005120(struct_87 *a1, void *a2, unsigned __int64 a3, double a4)
+struct_87 * sub_140005120(struct_87 *a1, void *a2, unsigned __int64 a3)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
@@ -4983,7 +4561,6 @@ struct_87 * sub_140005120(struct_87 *a1, void *a2, unsigned __int64 a3, double a
           v18 = (v1 >> 1) + v1;
           v19 = (__int64)max(v17, v18);
           v16 = sub_140013208(v19 * 2 + 2);
-          a4 = 0.0;
           goto LABEL_140005246;
         }
         v4 = v5 * 2 + 2;
@@ -5002,12 +4579,11 @@ struct_87 * sub_140005120(struct_87 *a1, void *a2, unsigned __int64 a3, double a
     }
     v16 = (void *)(v20 + 39 & 0xffffffffffffffe0ULL);
     *(_QWORD *)((__int64)v16 - 8) = v20;
-    a4 = 0.0;
 LABEL_140005246:
     a1->f_18 = v5;
     v21 = (__int64)a3 * 2;
     a1->f_10 = a3;
-    sub_140014aa0(v16, a2, v21,*(__int64 *)&a4);
+    sub_140014aa0(v16, a2, v21);
     *(_WORD *)(v21 + (__int64)v16) = 0;
     if (v1 >= 8) {
       // never ran
@@ -5039,7 +4615,7 @@ LABEL_1400052b1:
   }
   v25 = (__int64)a3 * 2;
   a1->f_10 = a3;
-  sub_140014aa0(v24, a2, v25,*(__int64 *)&a4);
+  sub_140014aa0(v24, a2, v25);
   *(_WORD *)(v24 + v25) = 0;
   return a1;
 }
@@ -5077,7 +4653,7 @@ __int64 sub_1400052c0(_QWORD a1, unsigned __int64 a2)
 
 // function at 0x5330, read from the machine it runs on
 
-void sub_140005330(struct_88 *a1, void *a2, unsigned __int64 a3, double a4)
+void sub_140005330(struct_88 *a1, void *a2, unsigned __int64 a3)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
@@ -5131,7 +4707,6 @@ void sub_140005330(struct_88 *a1, void *a2, unsigned __int64 a3, double a4)
           v14 = (v1 >> 1) + v1;
           v15 = (__int64)max(v13, v14);
           v12 = sub_140013208(v15 + 1);
-          a4 = 0.0;
           goto LABEL_14000540e;
         }
         v16 = a3 | 0xf;
@@ -5153,11 +4728,10 @@ LABEL_1400053dd:
     }
     v12 = (void *)(v20 + 39 & 0xffffffffffffffe0ULL);
     *(_QWORD *)((__int64)v12 - 8) = v20;
-    a4 = 0.0;
 LABEL_14000540e:
     a1->f_10 = a3;
     a1->f_18 = v5;
-    sub_140014aa0(v12, a2, a3,*(__int64 *)&a4);
+    sub_140014aa0(v12, a2, a3);
     *(_BYTE *)((__int64)v12 + a3) = 0;
     if (v1 >= 16) {
       v21 = (void **)a1->f_0;
@@ -5186,7 +4760,7 @@ LABEL_14000547a:
     v23 = a1->f_0;
   }
   a1->f_10 = a3;
-  sub_140014aa0(v23, a2, a3,*(__int64 *)&a4);
+  sub_140014aa0(v23, a2, a3);
   v23[a3] = 0;
   return;
 }
@@ -5316,13 +4890,13 @@ void sub_1400055a0(_BYTE *a1, _QWORD a2)
     v19 = (__int64)"ios_base::badbit set";
   }
   v20 = (__int64)sub_140001590(var_58);
-  sub_140002220((__int64)var_58 + 0x10, v19, v20, 0.0);
+  sub_140002220((__int64)var_58 + 0x10, v19, v20);
   sub_1400149cc((__int64)var_58 + 0x10,&byte_1400212b8);
 }
 
 // function at 0x5740, read from the machine it runs on
 
-struct_140 * sub_140005740(struct_140 *a1, unsigned __int64 a2, _QWORD a3, double a4, __int64 a5)
+struct_140 * sub_140005740(struct_140 *a1, unsigned __int64 a2, _QWORD a3, void *a4, __int64 a5)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
@@ -5346,7 +4920,6 @@ struct_140 * sub_140005740(struct_140 *a1, unsigned __int64 a2, _QWORD a3, doubl
   __int64 v20;
   unsigned __int64 v21;
   __int64 v22;
-  void *in_R9;
   void **v23;
   __int64 v24;
   void **v25;
@@ -5388,7 +4961,6 @@ struct_140 * sub_140005740(struct_140 *a1, unsigned __int64 a2, _QWORD a3, doubl
         v19 = (v2 >> 1) + v2;
         v20 = (__int64)max(v18, v19);
         v17 = sub_140013208(v20 * 2 + 2);
-        a4 = 0.0;
         goto LABEL_140005828;
       }
       v5 = v6 * 2 + 2;
@@ -5407,21 +4979,20 @@ struct_140 * sub_140005740(struct_140 *a1, unsigned __int64 a2, _QWORD a3, doubl
   }
   v17 = (void *)(v21 + 39 & 0xffffffffffffffe0ULL);
   *(_QWORD *)((__int64)v17 - 8) = v21;
-  a4 = 0.0;
 LABEL_140005828:
   a1->f_10 = v1 + a2;
   a1->f_18 = v6;
   if (v2 < 8) {
     v22 = (__int64)v1 * 2;
-    sub_140014aa0(v17, a1, v22,*(__int64 *)&a4);
-    sub_140014aa0((void *)(v22 + (__int64)v17), in_R9, a5 * 2, 0);
+    sub_140014aa0(v17, a1, v22);
+    sub_140014aa0((void *)(v22 + (__int64)v17), a4, a5 * 2);
     *(_WORD *)((__int64)v17 + (a5 + v1) * 2) = 0;
   }
   else {
     v23 = (void **)a1->f_0;
     v24 = (__int64)v1 * 2;
-    sub_140014aa0(v17, v23, v24,*(__int64 *)&a4);
-    sub_140014aa0((void *)(v24 + (__int64)v17), in_R9, a5 * 2, 0);
+    sub_140014aa0(v17, v23, v24);
+    sub_140014aa0((void *)(v24 + (__int64)v17), a4, a5 * 2);
     *(_WORD *)((__int64)v17 + (a5 + v1) * 2) = 0;
     if (v2 * 2 + 2 < 4096) {
       v25 = v23;
@@ -5518,244 +5089,236 @@ LABEL_140005b3a:
 
 // function at 0x5bc0, read from the machine it runs on
 
-__int64 sub_140005bc0(_BYTE *a1, struct_101 *a2, _QWORD a3, double a4)
+__int64 sub_140005bc0(_BYTE *a1, struct_101 *a2)
 {
   int v1;
   void **v2;
-  struct_101 *v3;
-  _QWORD in_R9;
-  __int64 v4;
-  void *v5;
-  struct_102 *v6;
-  unsigned __int16 *v7;
-  void *v8;
-  unsigned __int16 v9;
-  __int64 v10;
-  unsigned __int8 v11;
-  int *v12;
-  unsigned __int8 v13;
-  struct_101 *v14;
-  struct_106 *v15;
-  int *v16;
-  void **v17;
-  unsigned __int16 *v18;
-  int v19;
-  void **v20;
-  struct_108 *v21;
-  unsigned __int16 v22;
-  __int64 v23;
-  struct_108 *v24;
-  __int64 v25;
-  unsigned int v26;
-  struct_104 *v27;
-  int v28;
-  __int64 *v29;
-  unsigned __int8 *v30;
-  int *v31;
-  unsigned int v32;
-  __int64 v33;
+  __int64 v3;
+  void *v4;
+  struct_102 *v5;
+  unsigned __int16 *v6;
+  void *v7;
+  unsigned __int16 v8;
+  __int64 v9;
+  unsigned __int8 v10;
+  int *v11;
+  unsigned __int8 v12;
+  struct_101 *v13;
+  struct_106 *v14;
+  int *v15;
+  void **v16;
+  unsigned __int16 *v17;
+  int v18;
+  void **v19;
+  struct_108 *v20;
+  unsigned __int16 v21;
+  __int64 v22;
+  struct_108 *v23;
+  __int64 v24;
+  unsigned int v25;
+  struct_104 *v26;
+  int v27;
+  __int64 *v28;
+  unsigned __int8 *v29;
+  int *v30;
+  unsigned int v31;
+  __int64 v32;
+  unsigned int v33;
   unsigned int v34;
   unsigned int v35;
-  unsigned int v36;
-  int v37;
-  void **v38;
+  int v36;
+  void **v37;
+  __int64 v38;
   __int64 v39;
-  __int64 v40;
   _BYTE var_70 [112];
 
   // it catches exceptions: what it does then (its __except or catch) is NOT written
   // when an exception passes through it, what it destroys is not written
   v1 = *(int *)((__int64)*(void **)a1 + 4);
   v2 = (void **)*(void **)(a1 + (__int64)v1 + 72);
-  if (v2 == (void **)0x0) {
-    v3 = a2;
-  }
-  else {
+  if (v2 != (void **)0x0) {
     // an exception raised here is caught by this function, and what it does then is not written
-    (*(code *)*(__int64 *)((__int64)*v2 + 8))(v2, a2,(__int64)v1, in_R9);
-    v3 = (struct_101 *)0x0;
-    a4 = 0.0;
-    v1 = 0;
+    (*(code *)*(__int64 *)((__int64)*v2 + 8))(v2, a2,(__int64)v1);
   }
   // an exception raised here is caught by this function, and what it does then is not written
-  v4 = sub_140005f20(a1, v3,(__int64)v1, a4);
-  if ((unsigned __int8)v4 != 0) {
+  v3 = sub_140005f20(a1);
+  if ((unsigned __int8)v3 != 0) {
     a2->f_10 = (int *)0x0;
     if ((unsigned __int64)a2->f_18 < 8) {
-      v5 = (void *)a2;
+      v4 = (void *)a2;
     }
     else {
-      v5 = a2->f_0;
+      v4 = a2->f_0;
     }
-    *(_WORD *)v5 = 0;
-    v6 = *(void **)(a1 + (__int64)*(int *)((__int64)*(void **)a1 + 4) + 72);
-    v7 = (_WORD *)*(void **)v6->f_38;
-    if (v7 != (_WORD *)0x0 && *(int *)v6->f_50 >= 1) {
-      v8 = (void *)0x0;
-      v9 = *v7;
+    *(_WORD *)v4 = 0;
+    v5 = *(void **)(a1 + (__int64)*(int *)((__int64)*(void **)a1 + 4) + 72);
+    v6 = (_WORD *)*(void **)v5->f_38;
+    if (v6 != (_WORD *)0x0 && *(int *)v5->f_50 >= 1) {
+      v7 = (void *)0x0;
+      v8 = *v6;
     }
     else {
       // an exception raised here is caught by this function, and what it does then is not written
-      v10 = v6->f_0->f_30(v6, v7);
-      v8 = (void *)0x0;
-      v9 = (unsigned __int16)v10;
+      v9 = v5->f_0->f_30(v5, v6);
+      v7 = (void *)0x0;
+      v8 = (unsigned __int16)v9;
     }
-    v11 = 0;
+    v10 = 0;
 LABEL_140005c7f:
     while (true) {
       while (true) {
-        if (v9 == 0xffff) {
-          v12 = (int *)0xffff;
-          v13 = 1;
+        if (v8 == 0xffff) {
+          v11 = (int *)0xffff;
+          v12 = 1;
           break;
         }
-        if (v9 == 10) {
+        if (v8 == 10) {
           goto LABEL_140005c9e;
         }
-        v12 = (int *)a2->f_10;
-        if ((unsigned __int64)v12 >= 0x7ffffffffffffffeULL) {
-          v13 = 2;
+        v11 = (int *)a2->f_10;
+        if ((unsigned __int64)v11 >= 0x7ffffffffffffffeULL) {
+          v12 = 2;
           break;
         }
-        v8 = (void *)a2->f_18;
-        if (v12 < v8) {
-          a2->f_10 = (int *)((__int64)v12 + 1);
-          if ((unsigned __int64)v8 < 8) {
-            v14 = a2;
+        v7 = (void *)a2->f_18;
+        if (v11 < v7) {
+          a2->f_10 = (int *)((__int64)v11 + 1);
+          if ((unsigned __int64)v7 < 8) {
+            v13 = a2;
           }
           else {
-            v14 = (struct_101 *)a2->f_0;
+            v13 = (struct_101 *)a2->f_0;
           }
-          *(int *)((__int64)v14 + (__int64)v12 * 2) = v9;
+          *(int *)((__int64)v13 + (__int64)v11 * 2) = v8;
         }
         else {
           // an exception raised here is caught by this function, and what it does then is not written
-          sub_140006260(a2, v12, v8, v9);
-          v8 = (void *)0x0;
-          v12 = (int *)0x0;
+          sub_140006260(a2, v11, v7, v8);
+          v7 = (void *)0x0;
+          v11 = (int *)0x0;
         }
-        v15 = *(void **)(a1 + (__int64)*(int *)((__int64)*(void **)a1 + 4) + 72);
-        if (*(__int64 *)v15->f_38 != 0) {
-          v16 = (int *)v15->f_50;
-          if (*v16 >= 2) {
-            (*v16)--;
-            v17 = v15->f_38;
-            v18 = (_WORD *)((__int64)*v17 + 2);
-            *v17 = (void *)v18;
-            v9 = *v18;
-            v11 = 1;
+        v14 = *(void **)(a1 + (__int64)*(int *)((__int64)*(void **)a1 + 4) + 72);
+        if (*(__int64 *)v14->f_38 != 0) {
+          v15 = (int *)v14->f_50;
+          if (*v15 >= 2) {
+            (*v15)--;
+            v16 = v14->f_38;
+            v17 = (_WORD *)((__int64)*v16 + 2);
+            *v16 = (void *)v17;
+            v8 = *v17;
+            v10 = 1;
             goto LABEL_140005c7f;
           }
-          v19 = *v16;
-          if (v19 >= 1) {
+          v18 = *v15;
+          if (v18 >= 1) {
             // never ran
-            *v16 = v19 - 1;
-            v20 = v15->f_38;
-            v21 = *v20;
-            *v20 = (void *)&v21->f_2;
-            v22 = v21->f_0;
+            *v15 = v18 - 1;
+            v19 = v14->f_38;
+            v20 = *v19;
+            *v19 = (void *)&v20->f_2;
+            v21 = v20->f_0;
             goto LABEL_140005da6;
           }
         }
         // an exception raised here is caught by this function, and what it does then is not written
-        v23 = v15->f_0->f_38(v15, v12, v8);
-        v8 = (void *)0x0;
-        v22 = (unsigned __int16)v23;
+        v22 = v14->f_0->f_38(v14, v11, v7);
+        v7 = (void *)0x0;
+        v21 = (unsigned __int16)v22;
 LABEL_140005da6:
-        v9 = 0xffff;
-        v11 = 1;
-        if (v22 != 0xffff) {
-          v24 = *(void **)v15->f_38;
-          if (v24 != (struct_108 *)0x0) {
+        v8 = 0xffff;
+        v10 = 1;
+        if (v21 != 0xffff) {
+          v23 = *(void **)v14->f_38;
+          if (v23 != (struct_108 *)0x0) {
             // never ran
-            if (*(int *)v15->f_50 >= 1) {
-              v9 = v24->f_0;
-              v11 = 1;
+            if (*(int *)v14->f_50 >= 1) {
+              v8 = v23->f_0;
+              v10 = 1;
               continue;
             }
           }
           // an exception raised here is caught by this function, and what it does then is not written
-          v25 = v15->f_0->f_30(v15, 0xffff, v8);
-          v8 = (void *)0x0;
-          v9 = (unsigned __int16)v25;
-          v11 = 1;
+          v24 = v14->f_0->f_30(v14, 0xffff, v7);
+          v7 = (void *)0x0;
+          v8 = (unsigned __int16)v24;
+          v10 = 1;
           goto LABEL_140005c7f;
         }
       }
 LABEL_140005cfd:
-      if (v11 == 0) {
+      if (v10 == 0) {
         goto LABEL_140005e11;
       }
-      v26 = v13;
+      v25 = v12;
       goto LABEL_140005e14;
     }
 LABEL_140005c9e:
-    v27 = *(void **)(a1 + (__int64)*(int *)((__int64)*(void **)a1 + 4) + 72);
-    if (*(__int64 *)v27->f_38 == 0) {
-      v12 = (int *)0xffff;
+    v26 = *(void **)(a1 + (__int64)*(int *)((__int64)*(void **)a1 + 4) + 72);
+    if (*(__int64 *)v26->f_38 == 0) {
+      v11 = (int *)0xffff;
     }
     else {
-      v12 = (int *)v27->f_50;
-      v28 = *v12;
-      if (v28 >= 1) {
-        *v12 = v28 - 1;
-        v29 = v27->f_38;
-        *v29 += 2;
-        v13 = 0;
-        v11 = 1;
+      v11 = (int *)v26->f_50;
+      v27 = *v11;
+      if (v27 >= 1) {
+        *v11 = v27 - 1;
+        v28 = v26->f_38;
+        *v28 += 2;
+        v12 = 0;
+        v10 = 1;
         goto LABEL_140005cfd;
       }
     }
     // an exception raised here is caught by this function, and what it does then is not written
-    v27->f_0->f_38(v27, v12, v8);
-    v12 = (int *)0x0;
-    v8 = (void *)0x0;
-    v13 = 0;
-    v11 = 1;
+    v26->f_0->f_38(v26, v11, v7);
+    v11 = (int *)0x0;
+    v7 = (void *)0x0;
+    v12 = 0;
+    v10 = 1;
     goto LABEL_140005cfd;
   }
-  v12 = (int *)0x0;
-  v8 = (void *)0x0;
-  v13 = 0;
+  v11 = (int *)0x0;
+  v7 = (void *)0x0;
+  v12 = 0;
 LABEL_140005e11:
-  v26 = (unsigned int)v13 | 2;
+  v25 = (unsigned int)v12 | 2;
 LABEL_140005e14:
-  v30 = a1 + *(int *)((__int64)*(void **)a1 + 4);
-  v31 = (int *)(v30 + 16);
-  v32 = (unsigned int)*v31;
-  v33 = *(__int64 *)(v30 + 72);
-  v34 = (v33 != 0 ? 0 : 4) | (v26 | v32);
-  v35 = v34 & 0x17;
-  *v31 = v35;
-  v36 = *(_DWORD *)(v30 + 20);
-  v37 = (int)v35 & (int)v36;
-  if (v37 == 0) {
-    v38 = (void **)*(void **)(a1 + (__int64)*(int *)((__int64)*(void **)a1 + 4) + 72);
-    if (v38 == (void **)0x0) {
+  v29 = a1 + *(int *)((__int64)*(void **)a1 + 4);
+  v30 = (int *)(v29 + 16);
+  v31 = (unsigned int)*v30;
+  v32 = *(__int64 *)(v29 + 72);
+  v33 = (v32 != 0 ? 0 : 4) | (v25 | v31);
+  v34 = v33 & 0x17;
+  *v30 = v34;
+  v35 = *(_DWORD *)(v29 + 20);
+  v36 = (int)v34 & (int)v35;
+  if (v36 == 0) {
+    v37 = (void **)*(void **)(a1 + (__int64)*(int *)((__int64)*(void **)a1 + 4) + 72);
+    if (v37 == (void **)0x0) {
       return (__int64)a1;
     }
     // an exception raised here is caught by this function, and what it does then is not written
-    (*(code *)*(__int64 *)((__int64)*v38 + 0x10))(v38, v12, v8);
+    (*(code *)*(__int64 *)((__int64)*v37 + 0x10))(v37, v11, v7);
     return (__int64)a1;
   }
-  if ((v36 & 4) == 0 || v33 != 0 && ((v26 & 4) == 0 && (v32 & 4) == 0)) {
+  if ((v35 & 4) == 0 || v32 != 0 && ((v25 & 4) == 0 && (v31 & 4) == 0)) {
     // never ran
-    v39 = (unsigned __int8)(v37 & 2) == 0 ? (__int64)"ios_base::eofbit set" : (__int64)"ios_base::failbit set";
+    v38 = (unsigned __int8)(v36 & 2) == 0 ? (__int64)"ios_base::eofbit set" : (__int64)"ios_base::failbit set";
   }
   else {
-    v39 = (__int64)"ios_base::badbit set";
+    v38 = (__int64)"ios_base::badbit set";
   }
   // an exception raised here is caught by this function, and what it does then is not written
-  v40 = (__int64)sub_140001590(var_70);
+  v39 = (__int64)sub_140001590(var_70);
   // an exception raised here is caught by this function, and what it does then is not written
-  sub_140002220((__int64)var_70 + 0x10, v39, v40, 0.0);
+  sub_140002220((__int64)var_70 + 0x10, v38, v39);
   // an exception raised here is caught by this function, and what it does then is not written
   sub_1400149cc((__int64)var_70 + 0x10,&byte_1400212b8);
 }
 
 // function at 0x5f20, read from the machine it runs on
 
-__int64 sub_140005f20(_BYTE *a1, _QWORD a2, _QWORD a3, double a4)
+__int64 sub_140005f20(_BYTE *a1)
 {
   struct_99 *v1;
   int v2;
@@ -5801,7 +5364,7 @@ __int64 sub_140005f20(_BYTE *a1, _QWORD a2, _QWORD a3, double a4)
     v11 = (__int64)"ios_base::badbit set";
   }
   v12 = (__int64)sub_140001590(var_48);
-  sub_140002220((__int64)var_48 + 0x10, v11, v12, a4);
+  sub_140002220((__int64)var_48 + 0x10, v11, v12);
   sub_1400149cc((__int64)var_48 + 0x10,&byte_1400212b8);
 }
 
@@ -5829,7 +5392,6 @@ void sub_140006260(struct_120 *a1, _QWORD a2, _QWORD a3, unsigned __int16 a4)
   unsigned __int64 v18;
   unsigned __int64 v19;
   __int64 v20;
-  __int64 in_XMM3;
   unsigned __int64 v21;
   __int64 v22;
   void **v23;
@@ -5874,7 +5436,6 @@ void sub_140006260(struct_120 *a1, _QWORD a2, _QWORD a3, unsigned __int16 a4)
         v19 = (v2 >> 1) + v2;
         v20 = (__int64)max(v18, v19);
         v17 = sub_140013208(v20 * 2 + 2);
-        in_XMM3 = 0;
         goto LABEL_14000634a;
       }
       v5 = v6 * 2 + 2;
@@ -5893,19 +5454,18 @@ void sub_140006260(struct_120 *a1, _QWORD a2, _QWORD a3, unsigned __int16 a4)
   }
   v17 = (void *)(v21 + 39 & 0xffffffffffffffe0ULL);
   *(_QWORD *)((__int64)v17 - 8) = v21;
-  in_XMM3 = 0;
 LABEL_14000634a:
   a1->f_10 = v1 + 1;
   a1->f_18 = v6;
   if (v2 < 8) {
     v22 = (__int64)v1 * 2;
-    sub_140014aa0(v17, a1, v22, in_XMM3);
+    sub_140014aa0(v17, a1, v22);
     *(int *)(v22 + (__int64)v17) = a4;
   }
   else {
     v23 = (void **)a1->f_0;
     v24 = (__int64)v1 * 2;
-    sub_140014aa0(v17, v23, v24, in_XMM3);
+    sub_140014aa0(v17, v23, v24);
     *(int *)(v24 + (__int64)v17) = a4;
     if (v2 * 2 + 2 < 4096) {
       v25 = v23;
@@ -5943,7 +5503,7 @@ void sub_140006450(void)
   __int64 v1;
   int v2;
   __int64 v3;
-  __int64 time;
+  __int64 v4;
   __int64 v5;
   unsigned __int64 v6;
   void **v7;
@@ -5954,6 +5514,7 @@ void sub_140006450(void)
   _BYTE var_178 [376];
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
+  // it gives the function at 0x1400068c0 as many arguments as the text before them asks for, the way printf counts them
   // when an exception passes through it, what it destroys is not written
   *(__int64 *)((__int64)var_178 + 0x160) = qword_140023020 ^ (__int64)var_178;
   *(__int64 *)((__int64)var_178 + 0x28) = 0;
@@ -5967,8 +5528,8 @@ void sub_140006450(void)
     if (v2 >= 1) {
       v3 = sub_140006620();
       if ((unsigned __int8)v3 != 0) {
-        time = _time64((__int64 *)0x0);
-        *(__int64 *)((__int64)var_178 + 0x20) = time;
+        v4 = _time64((__int64 *)0x0);
+        *(__int64 *)((__int64)var_178 + 0x20) = v4;
         *(__int64 *)((__int64)var_178 + 0x68) = 0;
         *(__int64 *)((__int64)var_178 + 0x70) = 0;
         *(__int64 *)((__int64)var_178 + 0x78) = 0;
@@ -5981,8 +5542,8 @@ void sub_140006450(void)
         *(__int64 *)((__int64)var_178 + 0x60) = 7;
         for (v5 = -1; *(_WORD *)(v5 * 2 + (__int64)var_178 + 146) != 0; v5++) {
         }
-        sub_140005120((void **)((__int64)var_178 + 0x48),(__int64)var_178 + 0x90, v5 + 1, 0.0);
-        sub_1400068c0(&byte_14001c480,*(_QWORD *)((__int64)var_178 + 0x60) > 7 ? *(__int64 *)((__int64)var_178 + 0x48) : (__int64)var_178 + 0x48, 0, 0,*(__int64 *)((__int64)var_178 + 0x20));
+        sub_140005120((void **)((__int64)var_178 + 0x48),(__int64)var_178 + 0x90, v5 + 1);
+        sub_1400068c0(&byte_14001c480,*(_QWORD *)((__int64)var_178 + 0x60) > 7 ? *(__int64 *)((__int64)var_178 + 0x48) : (__int64)var_178 + 0x48);
         v6 = *(_QWORD *)((__int64)var_178 + 0x60);
         if (v6 >= 8) {
           v7 = (void **)*(void **)((__int64)var_178 + 0x48);
@@ -6189,15 +5750,15 @@ LABEL_140006b6e:
 
 // function at 0x6cc0, read from the machine it runs on
 
-__int64 sub_140006cc0(_WORD *a1, unsigned __int16 *a2, _QWORD length)
+__int64 sub_140006cc0(_WORD *a1, unsigned __int16 *a2, _QWORD a3)
 {
 
-  return (unsigned int)wcsncmp(a1, a2, length);
+  return (unsigned int)wcsncmp(a1, a2, a3);
 }
 
 // function at 0x6cd0, read from the machine it runs on
 
-__int64 sub_140006cd0(_QWORD a1, struct_128 *a2, void *a3, double a4)
+__int64 sub_140006cd0(_QWORD a1, struct_128 *a2, void *a3)
 {
   typedef struct {
     unsigned __int8 unknown_0[32];
@@ -6240,11 +5801,11 @@ __int64 sub_140006cd0(_QWORD a1, struct_128 *a2, void *a3, double a4)
 
   // when an exception passes through it, what it destroys is not written
   frame.f_60 = qword_140023020 ^ (__int64)&frame;
-  sub_140007fc0((void **)&frame.f_20, a1, a3, a4);
+  sub_140007fc0((void **)&frame.f_20, a1);
   if ((unsigned __int64)a2->f_18 >= 8) {
     a2 = a2->f_0;
   }
-  sub_140006ec0((void **)&frame.f_20, a2, 0, 0.0);
+  sub_140006ec0((void **)&frame.f_20, a2);
   frame.f_40 = 0;
   frame.f_50 = 0;
   frame.f_58 = 0;
@@ -6283,7 +5844,7 @@ __int64 sub_140006cd0(_QWORD a1, struct_128 *a2, void *a3, double a4)
         v7[-1] = v12;
       }
       frame.f_40 = (__int64)v7;
-      sub_140014aa0(v7,(struct_129 *)(v2 > 7 ? (__int64)v3 : (__int64)&frame + 0x20), v1 * 2 + 2, 0);
+      sub_140014aa0(v7,(void *)(v2 > 7 ? (__int64)v3 : (__int64)&frame + 0x20), v1 * 2 + 2);
       v15 = v1 | 7;
       frame.f_58 = v15 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeLL : (__int64)v15;
       goto LABEL_140006dda;
@@ -6327,7 +5888,7 @@ LABEL_140006e2f:
     // never ran
     if (a3 != (void *)0x0) {
       if ((__int64)a3 != (__int64)&frame + 0x20) {
-        sub_140005120(a3,(unsigned __int64)frame.f_38 > 7 ? frame.f_20 : (__int64)&frame + 0x20, frame.f_30, 0.0);
+        sub_140005120(a3,(unsigned __int64)frame.f_38 > 7 ? frame.f_20 : (__int64)&frame + 0x20, frame.f_30);
       }
     }
     v13 = 1;
@@ -6355,7 +5916,7 @@ LABEL_140006e2f:
 
 // function at 0x6ec0, read from the machine it runs on
 
-__int64 sub_140006ec0(struct_140 *a1, unsigned __int16 *a2, _QWORD a3, double a4)
+__int64 sub_140006ec0(struct_140 *a1, unsigned __int16 *a2)
 {
   __int64 v1;
   unsigned __int64 v2;
@@ -6375,7 +5936,7 @@ __int64 sub_140006ec0(struct_140 *a1, unsigned __int16 *a2, _QWORD a3, double a4
   var_68[6] = (void *)0x0;
   for (v1 = -1; a2[v1 + 1] != 0; v1++) {
   }
-  sub_140005120((void *)((__int64)var_68 + 0x20), a2, v1 + 1, a4);
+  sub_140005120((void *)((__int64)var_68 + 0x20), a2, v1 + 1);
   v2 = (unsigned __int64)var_68[7];
   v3 = var_68[4];
   if ((unsigned __int64)var_68[6] >= 2 && *(_WORD *)((v2 > 7 ? (__int64)v3 : (__int64)var_68 + 0x20) + 2) == 58) {
@@ -6425,19 +5986,19 @@ __int64 sub_140006ec0(struct_140 *a1, unsigned __int16 *a2, _QWORD a3, double a4
         }
       }
     }
-    return (__int64)sub_140004be0(a1, a2, 0, 0.0);
+    return (__int64)sub_140004be0(a1, a2);
   }
   v10 = -1;
   while (a2[v10 + 1] != 0) {
     // never ran
     v10++;
   }
-  return (__int64)sub_140005120(a1, a2, v10 + 1, 0.0);
+  return (__int64)sub_140005120(a1, a2, v10 + 1);
 }
 
 // function at 0x7210, read from the machine it runs on
 
-struct_133 * sub_140007210(struct_133 *a1, _QWORD a2, _QWORD a3, double a4)
+struct_133 * sub_140007210(struct_133 *a1, _QWORD a2)
 {
   typedef struct {
     unsigned __int8 unknown_0[32];
@@ -6487,7 +6048,7 @@ struct_133 * sub_140007210(struct_133 *a1, _QWORD a2, _QWORD a3, double a4)
   // when an exception passes through it, what it destroys is not written
   frame.f_90 = qword_140023020 ^ (__int64)&frame;
   frame.f_48 = a1;
-  sub_140007fc0((void *)&frame.f_50, a2, a3, a4);
+  sub_140007fc0((void *)&frame.f_50, a2);
   while (frame.f_60 != 0) {
     v1 = (unsigned __int64)frame.f_60;
     v2 = (void *)frame.f_50;
@@ -6537,7 +6098,7 @@ LABEL_1400072a5:
       frame.f_88 = 7;
       *(_WORD *)((__int64)&frame + 0x70) = 0;
       v11 = (unsigned __int64)v9 + 1;
-      sub_140005120((void *)&frame.f_70, v3 > 7 ? (__int64)v2 : (__int64)&frame + 0x50,(__int64)min(v1, v11), 0.0);
+      sub_140005120((void *)&frame.f_70, v3 > 7 ? (__int64)v2 : (__int64)&frame + 0x50,(__int64)min(v1, v11));
       v12 = (unsigned __int64)frame.f_80;
       v13 = (unsigned __int64)frame.f_88;
       if (v12 < v13) {
@@ -6718,7 +6279,7 @@ LABEL_1400075b1:
       frame.f_58 = 0;
       frame.f_68 = 0;
       frame.f_70 = 7;
-      sub_140005120((void **)&frame.f_58,&byte_14001c5d0, 5, 0.0);
+      sub_140005120((void **)&frame.f_58,&byte_14001c5d0, 5);
       v12 = (unsigned __int64)frame.f_50;
       if (v12 >= 8) {
         v13 = (void **)frame.f_38;
@@ -6768,7 +6329,7 @@ LABEL_1400075b1:
       // never ran
       frame.f_48 = v18 + 3;
       v20 = (_BYTE *)((v19 > 7 ? frame.f_38 : (__int64)&frame + 0x38) + v18 * 2);
-      sub_140014aa0(v20,&byte_14001c5e0, 6, 0);
+      sub_140014aa0(v20,&byte_14001c5e0, 6);
       *(_WORD *)(v20 + 6) = 0;
     }
   }
@@ -6804,6 +6365,7 @@ __int64 sub_140007740(_QWORD a1, struct_140 *a2)
   void **v7;
   LocalFrame frame;
 
+  // it gives the function at 0x140006830 as many arguments as the text before them asks for, the way printf counts them
   // when an exception passes through it, what it destroys is not written
   frame.f_40 = qword_140023020 ^ (__int64)&frame;
   a2->f_10 = 0;
@@ -6824,7 +6386,7 @@ __int64 sub_140007740(_QWORD a1, struct_140 *a2)
     v3 = sub_14000f170((void **)&frame.f_20, 0);
     if ((unsigned __int8)v3 != 0) {
       if ((__int64)a2 != (__int64)&frame + 0x20) {
-        sub_140005120(a2,(unsigned __int64)frame.f_38 > 7 ? frame.f_20 : (__int64)&frame + 0x20, frame.f_30, 0.0);
+        sub_140005120(a2,(unsigned __int64)frame.f_38 > 7 ? frame.f_20 : (__int64)&frame + 0x20, frame.f_30);
       }
       v4 = 1;
       goto LABEL_1400077fc;
@@ -6856,7 +6418,7 @@ LABEL_1400077fc:
 
 // function at 0x7a50, read from the machine it runs on
 
-__int64 sub_140007a50(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
+__int64 sub_140007a50(struct_140 *a1, _QWORD a2)
 {
   typedef struct {
     unsigned __int8 unknown_0[32];
@@ -6886,7 +6448,7 @@ __int64 sub_140007a50(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
   void **v13;
   struct_140 *v14;
   __int64 v15;
-  __int64 process;
+  __int64 v16;
   __int64 v17;
   struct_140 *v18;
   LocalFrame frame;
@@ -6894,12 +6456,12 @@ __int64 sub_140007a50(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
   // when an exception passes through it, what it destroys is not written
   frame.f_58 = qword_140023020 ^ (__int64)&frame;
   frame.f_30 = 0;
-  sub_140005120(a1,&byte_14001c678, 12, a4);
+  sub_140005120(a1,&byte_14001c678, 12);
   frame.f_38 = 0;
   frame.f_48 = 0;
   frame.f_50 = 7;
   *(_WORD *)((__int64)&frame + 0x38) = 0;
-  sub_140005120((void *)&frame.f_38,&byte_14001c5e0, 3, 0.0);
+  sub_140005120((void *)&frame.f_38,&byte_14001c5e0, 3);
   frame.f_30 = 1;
   v1 = (void *)frame.f_38;
   v2 = (unsigned __int64)frame.f_50;
@@ -6935,7 +6497,7 @@ __int64 sub_140007a50(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
     else {
       v10 = (_BYTE *)a1->f_0;
     }
-    sub_140014aa0((void *)(v10 + v8 * 2),(void *)(v2 > 7 ? (__int64)v1 : (__int64)&frame + 0x38), v4 * 2, 0);
+    sub_140014aa0(v10 + v8 * 2,(void *)(v2 > 7 ? (__int64)v1 : (__int64)&frame + 0x38), v4 * 2);
     *(_WORD *)(v10 + (v4 + v8) * 2) = 0;
   }
   v11 = (unsigned __int64)frame.f_50;
@@ -6964,10 +6526,10 @@ __int64 sub_140007a50(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
   v15 = sub_140007740(v14, a2);
   if ((unsigned __int8)v15 == 0) {
     frame.f_30 = 0;
-    process = GetCurrentProcess();
-    v17 = IsWow64Process(process,(int *)&frame.f_30);
+    v16 = GetCurrentProcess();
+    v17 = IsWow64Process(v16,(int *)&frame.f_30);
     if ((int)v17 != 0 && frame.f_30 != 0) {
-      sub_140005120(a1,&byte_14001c698, 16, 0.0);
+      sub_140005120(a1,&byte_14001c698, 16);
       if ((unsigned __int64)a1->f_18 < 8) {
         v18 = a1;
       }
@@ -6980,7 +6542,7 @@ __int64 sub_140007a50(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
         return (unsigned __int64)v15 & 0xffffffffffffff00ULL | (unsigned __int64)1;
       }
     }
-    sub_140005120(a1,&byte_14001c6c0, 11, 0.0);
+    sub_140005120(a1,&byte_14001c6c0, 11);
     if ((unsigned __int64)a1->f_18 >= 8) {
       a1 = (struct_140 *)a1->f_0;
     }
@@ -6991,7 +6553,7 @@ __int64 sub_140007a50(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
 
 // function at 0x7c80, read from the machine it runs on
 
-struct_140 * sub_140007c80(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
+struct_140 * sub_140007c80(struct_140 *a1)
 {
   typedef struct {
     unsigned __int8 unknown_0[32];
@@ -7040,7 +6602,7 @@ struct_140 * sub_140007c80(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
   a1->f_10 = 0;
   a1->f_18 = 7;
   *(_WORD *)a1 = 0;
-  sub_140005120(a1,&byte_14001be70, 37, a4);
+  sub_140005120(a1,&byte_14001be70, 37);
   frame.f_30 = 1;
   v1 = (unsigned __int64)a1->f_10;
   v2 = (unsigned __int64)a1->f_18;
@@ -7058,7 +6620,7 @@ struct_140 * sub_140007c80(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
       v3 = (struct_140 *)a1->f_0;
     }
     v4 = (_BYTE *)((__int64)v3 + v1 * 2);
-    sub_140014aa0(v4,&byte_14001c6e0, 40, 0);
+    sub_140014aa0(v4,&byte_14001c6e0, 40);
     *(_WORD *)(v4 + 40) = 0;
   }
   v5 = (unsigned __int64)a1->f_10;
@@ -7077,7 +6639,7 @@ struct_140 * sub_140007c80(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
       v7 = (struct_140 *)a1->f_0;
     }
     v8 = (_BYTE *)((__int64)v7 + v5 * 2);
-    sub_140014aa0(v8,&byte_14001c710, 12, 0);
+    sub_140014aa0(v8,&byte_14001c710, 12);
     *(_WORD *)(v8 + 12) = 0;
   }
   v9 = (unsigned __int64)a1->f_10;
@@ -7096,7 +6658,7 @@ struct_140 * sub_140007c80(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
       v11 = (_BYTE *)a1->f_0;
     }
     v12 = v11 + v9 * 2;
-    sub_140014aa0(v12,&byte_14001c5e0, 6, 0);
+    sub_140014aa0(v12,&byte_14001c5e0, 6);
     *(_WORD *)(v12 + 6) = 0;
   }
   sub_140007490((void **)&frame.f_40);
@@ -7116,7 +6678,7 @@ struct_140 * sub_140007c80(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
       v15 = (struct_140 *)a1->f_0;
     }
     v16 = (_BYTE *)((__int64)v15 + v13 * 2);
-    sub_140014aa0(v16,&byte_14001c720, 10, 0);
+    sub_140014aa0(v16,&byte_14001c720, 10);
     *(_WORD *)(v16 + 10) = 0;
   }
   v17 = frame.f_40;
@@ -7139,7 +6701,7 @@ struct_140 * sub_140007c80(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
     else {
       v22 = (_BYTE *)a1->f_0;
     }
-    sub_140014aa0((void *)(v22 + v19 * 2),(void **)(v18 > 7 ? (__int64)v17 : (__int64)&frame + 0x40), v21 * 2, 0);
+    sub_140014aa0(v22 + v19 * 2,(void *)(v18 > 7 ? (__int64)v17 : (__int64)&frame + 0x40), v21 * 2);
     *(_WORD *)(v22 + (v21 + v19) * 2) = 0;
   }
   if (v18 < 8) {
@@ -7162,7 +6724,7 @@ struct_140 * sub_140007c80(struct_140 *a1, _QWORD a2, _QWORD a3, double a4)
 
 // function at 0x7fc0, read from the machine it runs on
 
-struct_40 * sub_140007fc0(struct_40 *a1, struct_141 *a2, _QWORD a3, double a4)
+struct_40 * sub_140007fc0(struct_40 *a1, struct_141 *a2)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
@@ -7198,7 +6760,6 @@ struct_40 * sub_140007fc0(struct_40 *a1, struct_141 *a2, _QWORD a3, double a4)
         else {
           v7 = v1 | 7;
           v6 = sub_140013208((v7 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeLL : (__int64)v7) * 2 + 2);
-          a4 = 0.0;
         }
       }
       else {
@@ -7217,10 +6778,9 @@ struct_40 * sub_140007fc0(struct_40 *a1, struct_141 *a2, _QWORD a3, double a4)
         v12 = (unsigned __int64)v11 + 39;
         v6 = (__int64 *)(v12 & 0xffffffffffffffe0ULL);
         v6[-1] = v11;
-        a4 = 0.0;
       }
       a1->f_0 = (void *)v6;
-      sub_140014aa0(v6, a2, v1 * 2 + 2,*(__int64 *)&a4);
+      sub_140014aa0(v6, a2, v1 * 2 + 2);
       a1->f_10 = v1;
       a1->f_18 = v3;
       return a1;
@@ -7257,7 +6817,7 @@ __int64 sub_14000d8f0(_QWORD a1, void *a2)
   unsigned int v3;
   __int64 v4;
   void *v5;
-  __int64 length;
+  __int64 v6;
   unsigned __int8 v7;
   __int64 v8;
   unsigned __int64 v9;
@@ -7299,42 +6859,42 @@ __int64 sub_14000d8f0(_QWORD a1, void *a2)
       frame.f_40 = (unsigned __int64)v3 * 2;
       *(_WORD *)((v1 > 7 ? frame.f_30 : (__int64)&frame + 0x30) + (unsigned __int64)v3 * 4) = 0;
     }
-    length = GetModuleFileNameW(a1,(unsigned __int64)frame.f_48 > 7 ? frame.f_30 : (__int64)&frame + 0x30,(unsigned __int64)(unsigned int)frame.f_40);
-    v3 = (unsigned int)length;
+    v6 = GetModuleFileNameW(a1,(unsigned __int64)frame.f_48 > 7 ? frame.f_30 : (__int64)&frame + 0x30,(unsigned __int64)(unsigned int)frame.f_40);
+    v3 = (unsigned int)v6;
     v2 = (unsigned __int64)frame.f_40;
     if (v3 != v2) {
       break;
     }
     v1 = frame.f_48;
   }
-  if ((int)length == 0) {
+  if ((int)v6 == 0) {
     v7 = 0;
   }
   else {
-    if ((unsigned int)length < v2) {
-      v8 = (unsigned int)length;
+    if ((unsigned int)v6 < v2) {
+      v8 = (unsigned int)v6;
       frame.f_40 = v8;
       *(_WORD *)(((unsigned __int64)frame.f_48 > 7 ? frame.f_30 : (__int64)&frame + 0x30) + v8 * 2) = 0;
     }
     else {
       // never ran
       v9 = (unsigned __int64)frame.f_48;
-      if (v9 - v2 < (unsigned int)length - v2) {
-        v10 = (unsigned int)length - (__int64)v2;
+      if (v9 - v2 < (unsigned int)v6 - v2) {
+        v10 = (unsigned int)v6 - (__int64)v2;
         frame.f_20 = 0;
         sub_14000ff70((void *)&frame.f_30, v10, v2, v10,(unsigned __int16)*(__int64 *)((__int64)&frame + 0x20));
       }
       else {
-        v11 = (unsigned int)length;
+        v11 = (unsigned int)v6;
         frame.f_40 = v11;
         v12 = (void *)frame.f_30;
         v13 = (v9 > 7 ? (__int64)v12 : (__int64)&frame + 0x30) + (__int64)v2 * 2;
         memset(v13, 0,(v11 - v2) * 2);
-        *(_WORD *)((v9 > 7 ? (__int64)v12 : (__int64)&frame + 0x30) + (unsigned __int64)(unsigned int)length * 2) = 0;
+        *(_WORD *)((v9 > 7 ? (__int64)v12 : (__int64)&frame + 0x30) + (unsigned __int64)(unsigned int)v6 * 2) = 0;
       }
     }
     if ((__int64)a2 != (__int64)&frame + 0x30) {
-      sub_140005120(a2,(unsigned __int64)frame.f_48 > 7 ? frame.f_30 : (__int64)&frame + 0x30, frame.f_40, 0.0);
+      sub_140005120(a2,(unsigned __int64)frame.f_48 > 7 ? frame.f_30 : (__int64)&frame + 0x30, frame.f_40);
     }
     v7 = 1;
   }
@@ -7365,8 +6925,10 @@ __int64 sub_14000dd40(struct_140 *a1)
 {
   typedef struct {
     unsigned __int8 unknown_0[32];
-    __int64 f_20;
-    __int64 f_28;
+    unsigned __int16 f_20;
+    unsigned __int8 unknown_22[2];
+    int f_24;
+    unsigned __int8 unknown_28[8];
     __int64 f_30;
     unsigned __int8 unknown_38[8];
     __int64 f_40;
@@ -7375,22 +6937,23 @@ __int64 sub_14000dd40(struct_140 *a1)
     unsigned __int8 unknown_58[16];
   } LocalFrame;
   __int64 v1;
-  __int64 process;
+  __int64 v2;
   __int64 v3;
   unsigned __int8 v4;
   __int64 v5;
   unsigned __int8 v6;
-  __int64 module;
-  __int64 error_code;
-  __int64 procedure_address;
-  __int64 process2;
+  __int64 v7;
+  __int64 v8;
+  __int64 v9;
+  __int64 v10;
   __int64 v11;
-  __int64 error_code2;
+  __int64 v12;
   unsigned __int64 v13;
   void **v14;
   void **v15;
   LocalFrame frame;
 
+  // it gives the function at 0x1400068c0 as many arguments as the text before them asks for, the way printf counts them
   // when an exception passes through it, what it destroys is not written
   frame.f_50 = qword_140023020 ^ (__int64)&frame;
   frame.f_30 = 0;
@@ -7404,45 +6967,45 @@ __int64 sub_14000dd40(struct_140 *a1)
       if ((__int64)a1 == (__int64)&frame + 0x30) {
         goto LABEL_14000deba;
       }
-      sub_140005120(a1,(unsigned __int64)frame.f_48 > 7 ? frame.f_30 : (__int64)&frame + 0x30, frame.f_40, 0.0);
+      sub_140005120(a1,(unsigned __int64)frame.f_48 > 7 ? frame.f_30 : (__int64)&frame + 0x30, frame.f_40);
       goto LABEL_14000deba;
     }
   }
-  *(int *)((__int64)&frame + 0x24) = 0;
-  process = GetCurrentProcess();
-  v3 = IsWow64Process(process,(int *)((__int64)&frame + 0x24));
+  frame.f_24 = 0;
+  v2 = GetCurrentProcess();
+  v3 = IsWow64Process(v2,(int *)&frame.f_24);
   if ((int)v3 == 0) {
     v4 = (unsigned __int8)v3;
   }
   else {
-    v4 = *(int *)((__int64)&frame + 0x24) != 0;
+    v4 = frame.f_24 != 0;
   }
   v5 = sub_140007740(v4 == 0 ? (__int64)&byte_14001c948 : (__int64)&byte_14001c8d8, a1);
   if ((unsigned __int8)v5 == 0) {
     v6 = 0;
     goto LABEL_14000debc;
   }
-  sub_140006ec0(a1,&byte_14001c968, 0, 0.0);
-  module = LoadLibraryExW(&byte_14001cdc0, 0, 2048);
-  if (module == 0) {
+  sub_140006ec0(a1,&byte_14001c968);
+  v7 = LoadLibraryExW(&byte_14001cdc0, 0, 2048);
+  if (v7 == 0) {
     // never ran
-    error_code = GetLastError();
-    sub_1400068c0(&byte_14001cde0,(unsigned __int64)(unsigned int)error_code, 0, 0, frame.f_20, frame.f_28);
+    v8 = GetLastError();
+    sub_1400068c0(&byte_14001cde0,(unsigned __int64)(unsigned int)v8);
   }
   else {
-    procedure_address = GetProcAddress(module,"IsWow64Process2");
-    if (procedure_address != 0) {
-      process2 = GetCurrentProcess();
-      v11 = (*(code *)procedure_address)(process2,(__int64 *)&frame.f_28,(void *)&frame.f_20);
+    v9 = GetProcAddress(v7,"IsWow64Process2");
+    if (v9 != 0) {
+      v10 = GetCurrentProcess();
+      v11 = (*(code *)v9)(v10,(__int64)&frame + 0x28,(_WORD *)&frame.f_20);
       if ((int)v11 == 0) {
         // never ran
-        error_code2 = GetLastError();
-        sub_1400068c0(&byte_14001ce40,(unsigned __int64)(unsigned int)error_code2, 0, 0, frame.f_20, frame.f_28);
+        v12 = GetLastError();
+        sub_1400068c0(&byte_14001ce40,(unsigned __int64)(unsigned int)v12);
       }
       else {
         // never ran
-        if ((unsigned __int16)frame.f_20 != 34404) {
-          sub_140006ec0(a1,&byte_14001c5e0, 0, 0.0);
+        if (frame.f_20 != 34404) {
+          sub_140006ec0(a1,&byte_14001c5e0);
         }
       }
     }
@@ -7476,8 +7039,264 @@ LABEL_14000debc:
 // a way not written: it depends on a register nobody gives it
 // UNRECOVERED
 // function at 0xe6a0, read from the machine it runs on
-// a way not written: it depends on what nobody knows
-// UNRECOVERED
+
+void sub_14000e6a0(struct_149 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+{
+  typedef struct {
+    unsigned __int8 unknown_0[32];
+    __int64 f_20;
+    unsigned __int8 unknown_28[8];
+    __int64 f_30;
+    __int64 f_38;
+    __int64 f_40;
+    __int64 f_48;
+    unsigned __int8 unknown_50[8];
+    __int64 f_58;
+    __int64 f_60;
+    __int64 f_68;
+    __int64 f_70;
+    __int64 f_78;
+    __int64 f_80;
+    __int64 f_88;
+    unsigned __int8 unknown_90[8];
+    __int64 f_98;
+    __int64 f_a0;
+    __int64 f_a8;
+    unsigned __int8 unknown_b0[40];
+  } LocalFrame;
+  void *v1;
+  __int64 v2;
+  unsigned __int64 v3;
+  unsigned __int64 v4;
+  void **v5;
+  unsigned __int64 v6;
+  unsigned __int64 v7;
+  unsigned __int64 v8;
+  unsigned __int64 v9;
+  __int64 v10;
+  unsigned __int64 v11;
+  unsigned __int64 v12;
+  __int64 v13;
+  unsigned __int64 v14;
+  unsigned __int64 v15;
+  __int64 v16;
+  void *v17;
+  unsigned __int64 v18;
+  unsigned __int64 v19;
+  __int64 v20;
+  unsigned __int64 v21;
+  unsigned __int64 v22;
+  __int64 v23;
+  __int64 v24;
+  unsigned __int64 v25;
+  unsigned __int8 *v26;
+  unsigned __int16 *v27;
+  __int64 v28;
+  __int64 v29;
+  struct_150 *v30;
+  __int64 v31;
+  __int64 v32;
+  unsigned __int64 v33;
+  void **v34;
+  void **v35;
+  unsigned __int64 v36;
+  void **v37;
+  void **v38;
+  unsigned __int64 v39;
+  void **v40;
+  LocalFrame frame;
+
+  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
+  // how many arguments the function at 0x14000df20 takes could not be read: it is given what the registers hold
+  // when an exception passes through it, what it destroys is not written
+  v1 = (void *)&frame.f_48;
+  frame.f_a8 = qword_140023020 ^ (__int64)&frame;
+  frame.f_38 = (__int64)a1;
+  frame.f_88 = 0;
+  frame.f_98 = 0;
+  frame.f_a0 = 7;
+  *(_WORD *)((__int64)&frame + 0x88) = 0;
+  sub_14000df20((void **)&frame.f_30,(void *)&frame.f_88,(void **)&frame.f_38, a4);
+  v2 = frame.f_30;
+  for (v3 = 0xffffffffffffffffULL; *(_WORD *)((v2 == -0x7fffffff ? (__int64)&byte_14001ca58 : (__int64)&byte_14001ca68) + v3 * 2 + 2) != 0; v3++) {
+  }
+  v4 = (unsigned __int64)frame.f_98;
+  if (0x7ffffffffffffffeULL - v4 < v3 + 1) {
+    // never ran
+    sub_1400014b0();
+  }
+  v5 = (void **)frame.f_88;
+  frame.f_30 = (unsigned __int64)frame.f_a0 > 7 ? (__int64)v5 : (__int64)&frame + 0x88;
+  *(__int64 *)v1 = 0;
+  frame.f_58 = 0;
+  frame.f_60 = 0;
+  v6 = v3 + v4;
+  v7 = v6 + 1;
+  frame.f_40 = v7;
+  if (v6 + 1 >= 8) {
+    v8 = v7 | 7;
+    if ((v3 + v4 + 1 | 7) < 0x7ffffffffffffffeULL) {
+      v9 = v3 + v4 + 1 | 7;
+      v10 = (__int64)max(v8, 10);
+      v11 = max(v9, 10) + 1;
+      if (v11 >= 0x8000000000000000ULL) {
+        goto LABEL_14000ea26;
+      }
+      v12 = v3 + v4 + 1 | 7;
+      v13 = v10 * 2;
+      v14 = max(v12, 10) * 2;
+      if (v14 + 2 < 4096) {
+        v15 = v3 + v4 + 1 | 7;
+        v16 = (__int64)max(v15, 10) * 2;
+        if (v16 == -2) {
+          v17 = (void *)0x0;
+          goto LABEL_14000e810;
+        }
+        v18 = v3 + v4;
+        v19 = v18 + 1 | 7;
+        v20 = (__int64)max(v19, 10) * 2;
+        v17 = sub_140013208(v20 + 2);
+        v7 = v18 + 1;
+        goto LABEL_14000e810;
+      }
+      v21 = v13 + 2;
+    }
+    else {
+      v21 = 0xfffffffffffffffeULL;
+      v10 = 0x7ffffffffffffffeLL;
+    }
+    if (v21 >= v21 + 39) {
+      goto LABEL_14000ea26;
+    }
+    v22 = sub_140013208(v21 + 39);
+    if (v22 == 0) {
+      // never ran
+      v23 = v3 + 1;
+      goto LABEL_14000e998;
+    }
+    v17 = (void *)(v22 + 39 & 0xffffffffffffffe0ULL);
+    *(_QWORD *)((__int64)v17 - 8) = v22;
+    v7 = v3 + v4 + 1;
+LABEL_14000e810:
+    *(void **)v1 = (void *)v17;
+    goto LABEL_14000e814;
+LABEL_14000ea26:
+    sub_140001410();
+  }
+  v17 = v1;
+  v10 = 7;
+LABEL_14000e814:
+  frame.f_58 = v7;
+  frame.f_60 = v10;
+  sub_140014aa0(v17,(void *)(v2 == -0x7fffffff ? (__int64)&byte_14001ca58 : (__int64)&byte_14001ca68), v3 * 2 + 2);
+  sub_140014aa0((void *)(v3 * 2 + (__int64)v17 + 2),(void *)frame.f_30, v4 * 2);
+  *(_WORD *)((__int64)v17 + frame.f_40 * 2) = 0;
+  v24 = frame.f_58;
+  v25 = (unsigned __int64)frame.f_60;
+  if (v25 == v24) {
+    // never ran
+    frame.f_20 = 1;
+    v26 = sub_140005740(v1, 1, v25,&byte_14001ca50, 1LL);
+  }
+  else {
+    frame.f_58 = v24 + 1;
+    v27 = (_WORD *)((v25 > 7 ? (__int64)*(void **)v1 : (__int64)v1) + v24 * 2);
+    *v27 = 92;
+    v27[1] = 0;
+    v26 = (_BYTE *)v1;
+  }
+  frame.f_68 = 0;
+  frame.f_78 = 0;
+  frame.f_80 = 0;
+  v28 = *(__int64 *)(v26 + 8);
+  frame.f_68 = *(__int64 *)v26;
+  frame.f_70 = v28;
+  v29 = *(__int64 *)(v26 + 24);
+  frame.f_78 = *(__int64 *)(v26 + 16);
+  frame.f_80 = v29;
+  *(__int64 *)(v26 + 16) = 0;
+  *(__int64 *)(v26 + 24) = 7;
+  *(_WORD *)v26 = 0;
+  v30 = sub_140004be0((void *)&frame.f_68, frame.f_38);
+  a1->f_0 = 0;
+  a1->f_10 = 0;
+  a1->f_18 = 0;
+  v31 = v30->f_8;
+  a1->f_0 = v30->f_0;
+  a1->f_8 = v31;
+  v32 = v30->f_18;
+  a1->f_10 = v30->f_10;
+  a1->f_18 = v32;
+  v30->f_10 = 0;
+  v30->f_18 = 7;
+  *(_WORD *)v30 = 0;
+  v33 = (unsigned __int64)frame.f_80;
+  if (v33 >= 8) {
+    // never ran
+    v34 = (void **)frame.f_68;
+    if (v33 * 2 + 2 < 4096) {
+      v35 = v34;
+    }
+    else {
+      v35 = (void **)v34[-1];
+      if ((unsigned __int64)v34 - (unsigned __int64)v35 - 8 >= 32) {
+        _invalid_parameter_noinfo_noreturn();
+        __debugbreak();
+        v35 = (void **)0x0;
+      }
+    }
+    sub_140013200(v35);
+  }
+  frame.f_78 = 0;
+  frame.f_80 = 7;
+  *(_WORD *)((__int64)&frame + 0x68) = 0;
+  v36 = (unsigned __int64)frame.f_60;
+  if (v36 < 8) {
+    v23 = 0;
+    goto LABEL_14000e9a4;
+  }
+  v37 = (void **)*(void **)v1;
+  if (v36 * 2 + 2 < 4096) {
+    // never ran
+    v38 = v37;
+    v23 = 0;
+    goto LABEL_14000e99f;
+  }
+  v38 = (void **)v37[-1];
+  if ((unsigned __int64)v37 - (unsigned __int64)v38 - 8 < 32) {
+    v23 = 0;
+    goto LABEL_14000e99f;
+  }
+  v23 = 0;
+LABEL_14000e998:
+  _invalid_parameter_noinfo_noreturn();
+  __debugbreak();
+  v38 = (void **)0x0;
+LABEL_14000e99f:
+  sub_140013200(v38);
+LABEL_14000e9a4:
+  frame.f_58 = v23;
+  frame.f_60 = 7;
+  *(_WORD *)v1 = (unsigned __int16)v23;
+  v39 = (unsigned __int64)frame.f_a0;
+  if (v39 < 8) {
+    return;
+  }
+  if (v39 * 2 + 2 < 4096) {
+    v40 = v5;
+  }
+  else {
+    // never ran
+    v40 = (void **)v5[-1];
+    if ((unsigned __int64)v5 - (unsigned __int64)v40 - 8 >= 32) {
+      _invalid_parameter_noinfo_noreturn();
+      __debugbreak();
+    }
+  }
+  sub_140013200(v40);
+  return;
+}
+
 // function at 0xea40, read from the machine it runs on
 
 __int64 sub_14000ea40(struct_152 *a1, _QWORD a2, _QWORD a3, __int64 a4)
@@ -7486,9 +7305,10 @@ __int64 sub_14000ea40(struct_152 *a1, _QWORD a2, _QWORD a3, __int64 a4)
     unsigned __int8 unknown_0[32];
     __int64 f_20;
     __int64 f_28;
-    __int64 f_30;
-    __int64 f_38;
-    __int64 f_40;
+    int *f_30;
+    unsigned __int8 unknown_38[8];
+    int f_40;
+    unsigned __int8 unknown_44[4];
     __int64 f_48;
     __int64 f_50;
     __int64 f_58;
@@ -7532,6 +7352,7 @@ __int64 sub_14000ea40(struct_152 *a1, _QWORD a2, _QWORD a3, __int64 a4)
   void **v24;
   LocalFrame frame;
 
+  // it gives the function at 0x140006830 as many arguments as the text before them asks for, the way printf counts them
   // how many arguments the function at 0x14000df20 takes could not be read: it is given what the registers hold
   // when an exception passes through it, what it destroys is not written
   frame.f_b8 = qword_140023020 ^ (__int64)&frame;
@@ -7553,7 +7374,7 @@ __int64 sub_14000ea40(struct_152 *a1, _QWORD a2, _QWORD a3, __int64 a4)
     v2 = sub_14000f040(&byte_14001ca80,(void **)&frame.f_98);
     if ((unsigned __int8)v2 != 0) {
       if ((__int64)a1 != (__int64)&frame + 0x98) {
-        sub_140005120(a1,(unsigned __int64)frame.f_b0 > 7 ? frame.f_98 : (__int64)&frame + 0x98, frame.f_a8, 0.0);
+        sub_140005120(a1,(unsigned __int64)frame.f_b0 > 7 ? frame.f_98 : (__int64)&frame + 0x98, frame.f_a8);
       }
       v3 = 1;
       goto LABEL_14000ed43;
@@ -7570,11 +7391,11 @@ __int64 sub_14000ea40(struct_152 *a1, _QWORD a2, _QWORD a3, __int64 a4)
   v4 = RegOpenKeyExW(frame.f_58,(unsigned __int64)frame.f_90 > 7 ? frame.f_78 : (__int64)&frame + 0x78, 0, 0x20219,(__int64 *)&frame.f_48);
   if ((int)v4 == 0) {
     // never ran
-    *(int *)((__int64)&frame + 0x40) = 0;
-    frame.f_30 = (__int64)&frame + 0x40;
+    frame.f_40 = 0;
+    frame.f_30 = (int *)&frame.f_40;
     frame.f_28 = 0;
     frame.f_20 = 0;
-    v5 = RegGetValueW(frame.f_48, 0, frame.f_50, 2, 0LL, 0LL,(void *)&frame.f_40);
+    v5 = RegGetValueW(frame.f_48, 0, frame.f_50, 2, 0LL, 0LL,(int *)&frame.f_40);
     if ((int)v5 == 0) {
       v6 = (unsigned int)frame.f_40;
       if (v6 == 0) {
@@ -7618,15 +7439,15 @@ __int64 sub_14000ea40(struct_152 *a1, _QWORD a2, _QWORD a3, __int64 a4)
           frame.f_68 = (__int64)v14;
           v9 = (_BYTE *)((__int64)v8 + (unsigned __int64)v10);
         }
-        frame.f_30 = (__int64)&frame + 0x40;
+        frame.f_30 = (int *)&frame.f_40;
         frame.f_28 = (__int64)v8;
         frame.f_20 = 0;
-        v15 = RegGetValueW(frame.f_48, 0, frame.f_50, 2, 0LL, v8,(void *)&frame.f_40);
+        v15 = RegGetValueW(frame.f_48, 0, frame.f_50, 2, 0LL, v8,(int *)&frame.f_40);
         if ((int)v15 == 0) {
           v16 = -1;
           while (true) {
             if (*(_WORD *)((__int64)v8 + v16 * 2 + 2) == 0) {
-              sub_140005120(a1, v8, v16 + 1, 0.0);
+              sub_140005120(a1, v8, v16 + 1);
               RegCloseKey(frame.f_48);
               v3 = 1;
               break;
@@ -7635,7 +7456,7 @@ __int64 sub_14000ea40(struct_152 *a1, _QWORD a2, _QWORD a3, __int64 a4)
           }
         }
         else {
-          sub_140006830(&byte_14001cc10,(unsigned __int64)(unsigned int)v15, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50, frame.f_58);
+          sub_140006830(&byte_14001cc10,(unsigned __int64)(unsigned int)v15);
           RegCloseKey(frame.f_48);
           v3 = 0;
         }
@@ -7662,11 +7483,11 @@ LABEL_14000eccd:
     else {
       v7 = (int)v5;
     }
-    sub_140006830(&byte_14001cb60,(unsigned __int64)v7, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50, frame.f_58);
+    sub_140006830(&byte_14001cb60,(unsigned __int64)v7);
     RegCloseKey(frame.f_48);
   }
   else {
-    sub_140006830(&byte_14001cad0,(unsigned __int64)(unsigned int)v4, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50, frame.f_58);
+    sub_140006830(&byte_14001cad0,(unsigned __int64)(unsigned int)v4);
   }
   v3 = 0;
 LABEL_14000ecef:
@@ -7734,8 +7555,8 @@ struct_140 * sub_14000edc0(struct_140 *a1)
     unsigned __int8 unknown_1a8[16];
   } LocalFrame;
   unsigned __int16 *v1;
-  __int64 module;
-  __int64 procedure_address;
+  __int64 v2;
+  __int64 v3;
   __int64 v4;
   unsigned int v5;
   unsigned int v6;
@@ -7763,15 +7584,15 @@ struct_140 * sub_14000edc0(struct_140 *a1)
   frame.f_20 = 1;
   sub_1400151f0((int *)&frame.f_54, 0, 272);
   frame.f_50 = 276;
-  module = LoadLibraryA("ntdll.dll");
-  if (module == 0) {
+  v2 = LoadLibraryA("ntdll.dll");
+  if (v2 == 0) {
     return a1;
   }
-  procedure_address = GetProcAddress(module,"RtlGetVersion");
-  if (procedure_address == 0) {
+  v3 = GetProcAddress(v2,"RtlGetVersion");
+  if (v3 == 0) {
     return a1;
   }
-  v4 = (*(code *)procedure_address)((__int64)&frame + 0x50, 0, 0, 0,*(__int64 *)((__int64)&frame + 0x20), frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
+  v4 = (*(code *)v3)((__int64)&frame + 0x50, 0, 0, 0,*(__int64 *)((__int64)&frame + 0x20), frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
   if ((int)v4 != 0) {
     return a1;
   }
@@ -7787,20 +7608,20 @@ struct_140 * sub_14000edc0(struct_140 *a1)
   if (v5 == 6) {
     // never ran
     if ((int)max(v6, v7) == 1) {
-      sub_140004be0(a1,&byte_14001ccc0, 0, 0.0);
+      sub_140004be0(a1,&byte_14001ccc0);
       return a1;
     }
     if ((int)max(v6, v7) == 2) {
-      sub_140004be0(a1,&byte_14001ccd0, 0, 0.0);
+      sub_140004be0(a1,&byte_14001ccd0);
       return a1;
     }
-    sub_140004be0(a1,&byte_14001cce0, 0, 0.0);
+    sub_140004be0(a1,&byte_14001cce0);
     return a1;
   }
   if (v5 < 10) {
     return a1;
   }
-  sub_140004be0(a1,&byte_14001ccf0, 0, 0.0);
+  sub_140004be0(a1,&byte_14001ccf0);
   if ((int)v5 < 0) {
     v8 = v1;
     v9 = -v5;
@@ -7835,10 +7656,10 @@ struct_140 * sub_14000edc0(struct_140 *a1)
   frame.f_48 = 7;
   *(_WORD *)((__int64)&frame + 0x30) = 0;
   if (v12 != v1) {
-    sub_140005120((void **)&frame.f_30, v12,(__int64)v1 - (__int64)v12 >> 1, 0.0);
+    sub_140005120((void **)&frame.f_30, v12,(__int64)v1 - (__int64)v12 >> 1);
   }
   frame.f_20 = 15;
-  sub_140004c70(a1,(void **)&frame.f_30, 0, 0.0);
+  sub_140004c70(a1,(void **)&frame.f_30);
   v14 = (unsigned __int64)frame.f_48;
   if (v14 < 8) {
     return a1;
@@ -7866,17 +7687,18 @@ struct_140 * sub_14000edc0(struct_140 *a1)
 __int64 sub_14000f040(_QWORD a1, struct_154 *a2)
 {
   void *v1;
-  __int64 length;
-  __int64 error_code;
-  __int64 error_code2;
+  __int64 v2;
+  __int64 v3;
+  __int64 v4;
   unsigned int v5;
   unsigned __int64 v6;
   unsigned __int16 *v7;
-  __int64 length2;
-  __int64 error_code3;
+  __int64 v8;
+  __int64 v9;
   unsigned int v10;
   __int64 v11;
 
+  // it gives the function at 0x140006950 as many arguments as the text before them asks for, the way printf counts them
   a2->f_10 = 0;
   if ((unsigned __int64)a2->f_18 < 8) {
     v1 = (void *)a2;
@@ -7886,42 +7708,42 @@ __int64 sub_14000f040(_QWORD a1, struct_154 *a2)
     v1 = (void *)a2->f_0;
   }
   *(_WORD *)v1 = 0;
-  length = GetEnvironmentVariableW(a1, 0, 0);
-  if ((int)length == 0) {
-    error_code = GetLastError();
-    if ((int)error_code == 203) {
-      return (unsigned __int64)error_code & 0xffffffffffffff00ULL | (unsigned __int64)0;
+  v2 = GetEnvironmentVariableW(a1, 0, 0);
+  if ((int)v2 == 0) {
+    v3 = GetLastError();
+    if ((int)v3 == 203) {
+      return (unsigned __int64)v3 & 0xffffffffffffff00ULL | (unsigned __int64)0;
     }
-    error_code2 = GetLastError();
-    if ((int)error_code2 < 1) {
+    v4 = GetLastError();
+    if ((int)v4 < 1) {
       // never ran
-      v5 = (int)error_code2;
+      v5 = (int)v4;
     }
     else {
       // never ran
-      v5 = (unsigned int)(unsigned __int16)error_code2 | 0x80070000U;
+      v5 = (unsigned int)(unsigned __int16)v4 | 0x80070000U;
     }
     sub_140006950(&byte_14001cd00, a1,(unsigned __int64)v5);
     return 0;
   }
-  v6 = (unsigned int)length;
+  v6 = (unsigned int)v2;
   v7 = sub_1400134cc(__umulh(2, v6) != 0 ? -1 : (__int64)v6 * 2);
-  length2 = GetEnvironmentVariableW(a1, v7, v6);
-  if ((int)length2 == 0) {
+  v8 = GetEnvironmentVariableW(a1, v7, v6);
+  if ((int)v8 == 0) {
     // never ran
-    error_code3 = GetLastError();
-    if ((int)error_code3 < 1) {
-      v10 = (int)error_code3;
+    v9 = GetLastError();
+    if ((int)v9 < 1) {
+      v10 = (int)v9;
     }
     else {
-      v10 = (unsigned int)(unsigned __int16)error_code3 | 0x80070000U;
+      v10 = (unsigned int)(unsigned __int16)v9 | 0x80070000U;
     }
     sub_140006950(&byte_14001cd00, a1,(unsigned __int64)v10);
     return 0;
   }
   for (v11 = -1; v7[v11 + 1] != 0; v11++) {
   }
-  sub_140005120(a2, v7, v11 + 1, 0.0);
+  sub_140005120(a2, v7, v11 + 1);
   sub_140013200(v7);
   return 1;
 }
@@ -7949,7 +7771,7 @@ __int64 sub_14000f170(struct_40 *a1, unsigned __int8 a2)
   unsigned __int64 v17;
   __int64 v18;
   struct_40 *v19;
-  __int64 length;
+  __int64 v20;
   unsigned __int64 v21;
   unsigned __int64 v22;
   unsigned __int16 *v23;
@@ -7983,6 +7805,7 @@ __int64 sub_14000f170(struct_40 *a1, unsigned __int8 a2)
   void **v51;
   _BYTE var_2D8 [728];
 
+  // it gives the function at 0x140006950 as many arguments as the text before them asks for, the way printf counts them
   // an index of an array of the stack could be below it by its type: there the machine keeps its own, it is taken not to be
   // when an exception passes through it, what it destroys is not written
   v1 = (void **)((__int64)var_2D8 + 0x30);
@@ -8009,7 +7832,7 @@ __int64 sub_14000f170(struct_40 *a1, unsigned __int8 a2)
       // never ran
       v7 = (struct_40 *)a1->f_0;
     }
-    v8 = GetFileAttributesExW(v7, 0,(__int64 *)((__int64)var_2D8 + 0x50));
+    v8 = GetFileAttributesExW(v7, 0,(__int64)var_2D8 + 0x50);
     if ((int)v8 != 0) {
       return (unsigned __int64)v8 & 0xffffffffffffff00ULL | (unsigned __int64)1;
     }
@@ -8029,7 +7852,7 @@ LABEL_14000f1f3:
       if ((unsigned int)v3 < 260) {
         for (v10 = -1; *(_WORD *)(v10 * 2 + (__int64)var_2D8 + 162) != 0; v10++) {
         }
-        sub_140005120(v1,(__int64)var_2D8 + 0xa0, v10 + 1, 0.0);
+        sub_140005120(v1,(__int64)var_2D8 + 0xa0, v10 + 1);
         v11 = *(__int64 *)((__int64)var_2D8 + 0x48);
         v12 = (void **)(unsigned __int64)(unsigned int)v3;
         goto LABEL_14000f581;
@@ -8062,9 +7885,9 @@ LABEL_14000f1f3:
         // never ran
         v19 = (struct_40 *)a1->f_0;
       }
-      length = GetFullPathNameW(v19,(unsigned __int64)(unsigned int)v3, v17 > 7 ? v18 : (__int64)v1, 0);
-      v12 = (void **)(unsigned __int64)(unsigned int)length;
-      if ((int)length == 0) {
+      v20 = GetFullPathNameW(v19,(unsigned __int64)(unsigned int)v3, v17 > 7 ? v18 : (__int64)v1, 0);
+      v12 = (void **)(unsigned __int64)(unsigned int)v20;
+      if ((int)v20 == 0) {
         // never ran
         if (a2 != 0) {
           goto LABEL_14000f34e;
@@ -8072,7 +7895,7 @@ LABEL_14000f1f3:
         if ((unsigned __int64)a1->f_18 >= 8) {
           a1 = (struct_40 *)a1->f_0;
         }
-        sub_140006950(&byte_14001cd70, a1, 0, 0,*(__int64 *)((__int64)var_2D8 + 0x20),*(__int64 *)((__int64)var_2D8 + 0x28));
+        sub_140006950(&byte_14001cd70, a1);
         goto LABEL_14000f34e;
       }
 LABEL_14000f39d:
@@ -8112,23 +7935,24 @@ LABEL_14000f39d:
         *(__int64 *)((__int64)var_2D8 + 0x40) = v35;
         v36 = v35 * 2;
         v37 = (void *)((__int64)v34 + v33 * 2);
-        sub_140014aa0(v34, v37, v36 + 2, 0);
+        sub_140014aa0(v34, v37, v36 + 2);
         v31 = (__int64 *)&qword_140023558;
         v28 = 0;
+        v21 = 0;
         v12 = (void **)((__int64)v12 - qword_140023548);
       }
       else {
         v31 = (__int64 *)&qword_140023518;
       }
 LABEL_14000f44e:
-      sub_14000fcc0(v1, v28, v31, 0.0);
+      sub_14000fcc0(v1, v28, v31, v21);
       sub_14000fc30(v1, v31[2] + (__int64)v12, 0);
       v11 = *(_QWORD *)((__int64)var_2D8 + 0x48);
       if (v11 >= 8) {
         v38 = *(_QWORD *)((__int64)var_2D8 + 0x40);
         if (v38 < 8) {
           v39 = (void **)*v1;
-          sub_140014aa0(v1, v39, v38 * 2 + 2, 0);
+          sub_140014aa0(v1, v39, v38 * 2 + 2);
           if (*(_QWORD *)((__int64)var_2D8 + 0x48) * 2 + 2 < 4096) {
             // never ran
             v40 = v39;
@@ -8155,7 +7979,7 @@ LABEL_14000f44e:
         }
         v44 = v38 | 7;
         v12 = sub_1400052c0(v1,(v44 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeLL : (__int64)v44) + 1);
-        sub_140014aa0(v12,*v1,*(__int64 *)((__int64)var_2D8 + 0x40) * 2 + 2, 0);
+        sub_140014aa0(v12,*v1,*(__int64 *)((__int64)var_2D8 + 0x40) * 2 + 2);
         v45 = (void **)*v1;
         if (*(_QWORD *)((__int64)var_2D8 + 0x48) * 2 + 2 < 4096) {
           // never ran
@@ -8182,7 +8006,7 @@ LABEL_14000f590:
       v47 = GetFileAttributesExW(v42, 0,(__int64)var_2D8 + 0x78);
       if ((int)v47 != 0) {
         if (a1 != (struct_40 *)v1) {
-          sub_140005120(a1,*(_QWORD *)((__int64)var_2D8 + 0x48) > 7 ? (__int64)*v1 : (__int64)v1,*(__int64 *)((__int64)var_2D8 + 0x40), 0.0);
+          sub_140005120(a1,*(_QWORD *)((__int64)var_2D8 + 0x48) > 7 ? (__int64)*v1 : (__int64)v1,*(__int64 *)((__int64)var_2D8 + 0x40));
         }
         v48 = 1;
         goto LABEL_14000f351;
@@ -8213,7 +8037,7 @@ LABEL_14000f351:
       if ((unsigned __int64)a1->f_18 >= 8) {
         a1 = (struct_40 *)a1->f_0;
       }
-      sub_140006950(&byte_14001cd70, a1, 0, 0,*(__int64 *)((__int64)var_2D8 + 0x20),*(__int64 *)((__int64)var_2D8 + 0x28),*v1,*(__int64 *)((__int64)var_2D8 + 0x38),*(__int64 *)((__int64)var_2D8 + 0x40),*(__int64 *)((__int64)var_2D8 + 0x48),*(__int64 *)((__int64)var_2D8 + 0x50),*(__int64 *)((__int64)var_2D8 + 0x58));
+      sub_140006950(&byte_14001cd70, a1);
       v3 = 0;
     }
   }
@@ -8261,7 +8085,7 @@ void sub_14000fc30(_BYTE *a1, unsigned __int64 a2, __int64 a3)
 
 // function at 0xfcc0, read from the machine it runs on
 
-struct_147 * sub_14000fcc0(struct_147 *a1, _QWORD a2, struct_157 *a3, double a4)
+struct_147 * sub_14000fcc0(struct_147 *a1, _QWORD a2, struct_157 *a3, _QWORD a4)
 {
   struct_157 *v1;
   unsigned __int64 v2;
@@ -8304,16 +8128,16 @@ struct_147 * sub_14000fcc0(struct_147 *a1, _QWORD a2, struct_157 *a3, double a4)
   }
   v6 = v4;
 LABEL_14000fd48:
-  sub_140014aa0((void *)(v4 * 2 + (__int64)v5), v5, v3 * 2 + 2, a4);
+  sub_140014aa0((void *)(v4 * 2 + (__int64)v5), v5, v3 * 2 + 2);
   v7 = v6 * 2;
-  sub_140014aa0(v5, v1, v7, 0);
-  sub_140014aa0((void *)(v7 + (__int64)v5),(void *)((__int64)v1 + (v6 + v4) * 2),(v4 - v6) * 2, 0);
+  sub_140014aa0(v5, v1, v7);
+  sub_140014aa0((void *)(v7 + (__int64)v5),(void *)((__int64)v1 + (v6 + v4) * 2),(v4 - v6) * 2);
   return a1;
 }
 
 // function at 0xfdd0, read from the machine it runs on
 
-struct_147 * sub_14000fdd0(struct_147 *a1, unsigned __int64 a2, _QWORD a3, double a4, void *a5, __int64 a6)
+struct_147 * sub_14000fdd0(struct_147 *a1, unsigned __int64 a2, _QWORD a3, _QWORD a4, void *a5, __int64 a6)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
@@ -8378,7 +8202,6 @@ struct_147 * sub_14000fdd0(struct_147 *a1, unsigned __int64 a2, _QWORD a3, doubl
         v19 = (v2 >> 1) + v2;
         v20 = (__int64)max(v18, v19);
         v17 = sub_140013208(v20 * 2 + 2);
-        a4 = 0.0;
         goto LABEL_14000fead;
       }
       v5 = v6 * 2 + 2;
@@ -8397,21 +8220,20 @@ struct_147 * sub_14000fdd0(struct_147 *a1, unsigned __int64 a2, _QWORD a3, doubl
   }
   v17 = (__int64 *)(v21 + 39 & 0xffffffffffffffe0ULL);
   v17[-1] = v21;
-  a4 = 0.0;
 LABEL_14000fead:
   a1->f_10 = v1 + a2;
   a1->f_18 = v6;
   if (v2 < 8) {
     // never ran
     v22 = a6 * 2;
-    sub_140014aa0(v17, a5, v22,*(__int64 *)&a4);
-    sub_140014aa0((void *)(v22 + (__int64)v17), a1, v1 * 2 + 2, 0);
+    sub_140014aa0(v17, a5, v22);
+    sub_140014aa0((void *)(v22 + (__int64)v17), a1, v1 * 2 + 2);
   }
   else {
     v23 = (void **)a1->f_0;
     v24 = a6 * 2;
-    sub_140014aa0(v17, a5, v24,*(__int64 *)&a4);
-    sub_140014aa0((void *)(v24 + (__int64)v17), v23, v1 * 2 + 2, 0);
+    sub_140014aa0(v17, a5, v24);
+    sub_140014aa0((void *)(v24 + (__int64)v17), v23, v1 * 2 + 2);
     if (v2 * 2 + 2 < 4096) {
       v25 = v23;
     }
@@ -8457,7 +8279,6 @@ void sub_14000ff70(struct_156 *a1, unsigned __int64 a2, _QWORD a3, __int64 a4, u
   unsigned __int64 v18;
   unsigned __int64 v19;
   __int64 v20;
-  __int64 in_XMM3;
   unsigned __int64 v21;
   void *v22;
   void **v23;
@@ -8501,7 +8322,6 @@ void sub_14000ff70(struct_156 *a1, unsigned __int64 a2, _QWORD a3, __int64 a4, u
         v19 = (v2 >> 1) + v2;
         v20 = (__int64)max(v18, v19);
         v17 = sub_140013208(v20 * 2 + 2);
-        in_XMM3 = 0;
         goto LABEL_140010058;
       }
       v5 = v6 * 2 + 2;
@@ -8520,13 +8340,12 @@ void sub_14000ff70(struct_156 *a1, unsigned __int64 a2, _QWORD a3, __int64 a4, u
   }
   v17 = (void *)(v21 + 39 & 0xffffffffffffffe0ULL);
   *(_QWORD *)((__int64)v17 - 8) = v21;
-  in_XMM3 = 0;
 LABEL_140010058:
   a1->f_18 = v6;
   a1->f_10 = v1 + a2;
   v22 = (void *)(v1 * 2 + (__int64)v17);
   if (v2 < 8) {
-    sub_140014aa0(v17, a1, v1 * 2, in_XMM3);
+    sub_140014aa0(v17, a1, v1 * 2);
     if (a4 != 0) {
       __stosw(v22, a5, a4);
     }
@@ -8535,7 +8354,7 @@ LABEL_140010058:
   else {
     // never ran
     v23 = (void **)a1->f_0;
-    sub_140014aa0(v17, v23, v1 * 2, in_XMM3);
+    sub_140014aa0(v17, v23, v1 * 2);
     if (a4 != 0) {
       __stosw(v22, a5, a4);
     }
@@ -8717,13 +8536,14 @@ static void part1_FUN_140010c10(unsigned __int64 a1, struct_159 *a2)
 }
 
 
-__int64 sub_140010c10(struct_140 *a1, struct_140 *a2, struct_47 *a3, __int64 a4)
+__int64 sub_140010c10(struct_140 *a1, struct_140 *a2, struct_47 *a3)
 {
   typedef struct {
     unsigned __int8 unknown_0[32];
     __int64 f_20;
     __int64 f_28;
-    __int64 f_30;
+    int f_30;
+    unsigned __int8 unknown_34[4];
     __int64 f_38;
     __int64 f_40;
     __int64 f_48;
@@ -8751,109 +8571,99 @@ __int64 sub_140010c10(struct_140 *a1, struct_140 *a2, struct_47 *a3, __int64 a4)
     unsigned __int8 unknown_100[56];
   } LocalFrame;
   unsigned __int8 v1;
-  struct_47 *v2;
-  __int64 in_XMM3;
-  __int64 v3;
+  __int64 v2;
+  unsigned __int8 v3;
   unsigned __int8 v4;
-  unsigned __int8 v5;
-  unsigned __int64 v6;
-  struct_159 *v7;
+  unsigned __int64 v5;
+  struct_159 *v6;
+  __int64 v7;
   __int64 v8;
   __int64 v9;
-  __int64 v10;
-  unsigned __int8 v11;
-  struct_140 *v12;
+  unsigned __int8 v10;
+  struct_140 *v11;
+  unsigned __int64 v12;
   unsigned __int64 v13;
-  unsigned __int64 v14;
-  struct_159 *v15;
+  struct_159 *v14;
+  unsigned __int64 v15;
   unsigned __int64 v16;
   unsigned __int64 v17;
-  unsigned __int64 v18;
-  __int64 *v19;
+  __int64 *v18;
+  unsigned __int64 v19;
   unsigned __int64 v20;
   unsigned __int64 v21;
   unsigned __int64 v22;
-  unsigned __int64 v23;
-  __int64 v24;
-  unsigned __int8 v25;
+  __int64 v23;
+  unsigned __int8 v24;
+  unsigned __int64 v25;
   unsigned __int64 v26;
-  unsigned __int64 v27;
-  struct_159 *v28;
+  struct_159 *v27;
+  __int64 v28;
   __int64 v29;
-  __int64 v30;
-  unsigned __int64 v31;
+  unsigned __int64 v30;
+  struct_159 *v31;
   struct_159 *v32;
-  struct_159 *v33;
-  unsigned __int64 v34;
-  __int64 v35;
-  unsigned __int64 v36;
-  __int64 v37;
-  unsigned __int64 v38;
+  unsigned __int64 v33;
+  __int64 v34;
+  unsigned __int64 v35;
+  __int64 v36;
+  unsigned __int64 v37;
+  __int64 v38;
   __int64 v39;
   __int64 v40;
-  __int64 v41;
-  struct_159 *v42;
-  unsigned __int64 v43;
+  struct_159 *v41;
+  unsigned __int64 v42;
+  void **v43;
   void **v44;
-  void **v45;
-  unsigned __int64 v46;
-  struct_159 *v47;
-  unsigned __int64 v48;
-  struct_159 *v49;
-  __int64 v50;
+  unsigned __int64 v45;
+  struct_159 *v46;
+  unsigned __int64 v47;
+  struct_159 *v48;
+  unsigned __int64 v49;
+  struct_159 *v50;
   unsigned __int64 v51;
-  struct_159 *v52;
-  unsigned __int64 v53;
-  void **v54;
-  void **v55;
-  unsigned __int64 v56;
-  struct_159 *v57;
-  __int64 v58;
-  struct_140 *v59;
+  void **v52;
+  void **v53;
+  unsigned __int64 v54;
+  struct_159 *v55;
+  __int64 v56;
+  struct_140 *v57;
   LocalFrame frame;
 
+  // it gives the function at 0x140006830 as many arguments as the text before them asks for, the way printf counts them
+  // it gives the function at 0x1400068c0 as many arguments as the text before them asks for, the way printf counts them
+  // it gives the function at 0x140006950 as many arguments as the text before them asks for, the way printf counts them
   // when an exception passes through it, what it destroys is not written
   frame.f_f8 = qword_140023020 ^ (__int64)&frame;
-  *(int *)((__int64)&frame + 0x30) = 0;
+  frame.f_30 = 0;
   if (a1->f_10 == 0) {
     v1 = 0;
-    v2 = a3;
   }
   else {
     frame.f_38 = 0;
     frame.f_48 = 0;
     frame.f_50 = 7;
     *(_WORD *)((__int64)&frame + 0x38) = 0;
-    sub_140005120((void **)&frame.f_38,&byte_14001bb58, 11,*(double *)&in_XMM3);
-    *(int *)((__int64)&frame + 0x30) = 1;
-    v3 = sub_140006cd0(a1,(void **)&frame.f_38, a3, 0.0);
-    if ((unsigned __int8)v3 != 0) {
+    sub_140005120((void **)&frame.f_38,&byte_14001bb58, 11);
+    frame.f_30 = 1;
+    v2 = sub_140006cd0(a1,(void **)&frame.f_38, a3);
+    if ((unsigned __int8)v2 != 0) {
+      v3 = 1;
       v4 = 1;
-      v2 = (struct_47 *)0x0;
-      in_XMM3 = 0;
-      a4 = 0;
-      v5 = 1;
       goto LABEL_140010caf;
     }
     v1 = 1;
-    v2 = (struct_47 *)0x0;
-    in_XMM3 = 0;
-    a4 = 0;
   }
-  v4 = (unsigned __int8)(v1 & 1) != 0;
-  v5 = 0;
+  v3 = (unsigned __int8)(v1 & 1) != 0;
+  v4 = 0;
 LABEL_140010caf:
-  if (v4 != 0) {
-    v6 = (unsigned __int64)frame.f_50;
-    if (v6 >= 8) {
-      v7 = (struct_159 *)frame.f_38;
-      part1_FUN_140010c10(v6, v7);
-      v2 = (struct_47 *)0x0;
-      in_XMM3 = 0;
-      a4 = 0;
+  if (v3 != 0) {
+    v5 = (unsigned __int64)frame.f_50;
+    if (v5 >= 8) {
+      v6 = (struct_159 *)frame.f_38;
+      part1_FUN_140010c10(v5, v6);
     }
   }
-  if (v5 == 0) {
+  if (v4 == 0) {
     frame.f_58 = 0;
     frame.f_68 = 0;
     frame.f_70 = 7;
@@ -8862,184 +8672,185 @@ LABEL_140010caf:
     frame.f_a8 = 0;
     frame.f_b0 = 7;
     *(_WORD *)((__int64)&frame + 0x98) = 0;
-    v8 = sub_140007a50((void **)&frame.f_98, a2, v2,*(double *)&in_XMM3);
-    if ((unsigned __int8)v8 == 0) {
-      v9 = sub_14000ea40((void **)&frame.f_58, 0, 0, 0);
-      if ((unsigned __int8)v9 == 0) {
-        v10 = sub_14000dd40((void **)&frame.f_58);
-        if ((unsigned __int8)v10 == 0) {
+    v7 = sub_140007a50((void **)&frame.f_98, a2);
+    if ((unsigned __int8)v7 == 0) {
+      v8 = sub_14000ea40((void **)&frame.f_58, 0, 0, 0);
+      if ((unsigned __int8)v8 == 0) {
+        v9 = sub_14000dd40((void **)&frame.f_58);
+        if ((unsigned __int8)v9 == 0) {
           // never ran
-          sub_140006950(&byte_14001d230, 0, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50);
-          v11 = 0;
+          sub_140006950(&byte_14001d230, 0, 0, 0, frame.f_20, frame.f_28,*(__int64 *)((__int64)&frame + 0x30), frame.f_38, frame.f_40, frame.f_48, frame.f_50);
+          v10 = 0;
           goto LABEL_1400111f1;
         }
       }
-      sub_1400068c0(&byte_14001d1b0,(unsigned __int64)frame.f_70 > 7 ? frame.f_58 : (__int64)&frame + 0x58, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
+      sub_1400068c0(&byte_14001d1b0,(unsigned __int64)frame.f_70 > 7 ? frame.f_58 : (__int64)&frame + 0x58);
       if ((__int64)a2 != (__int64)&frame + 0x58) {
-        sub_140005120(a2,(unsigned __int64)frame.f_70 > 7 ? frame.f_58 : (__int64)&frame + 0x58, frame.f_68, 0.0);
+        sub_140005120(a2,(unsigned __int64)frame.f_70 > 7 ? frame.f_58 : (__int64)&frame + 0x58, frame.f_68);
       }
     }
     else {
       if ((unsigned __int64)a2->f_18 < 8) {
-        v12 = a2;
+        v11 = a2;
       }
       else {
         // never ran
-        v12 = (struct_140 *)a2->f_0;
+        v11 = (struct_140 *)a2->f_0;
       }
-      sub_1400068c0(&byte_14001d140,(unsigned __int64)frame.f_b0 > 7 ? frame.f_98 : (__int64)&frame + 0x98, v12, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
+      sub_1400068c0(&byte_14001d140,(unsigned __int64)frame.f_b0 > 7 ? frame.f_98 : (__int64)&frame + 0x98, v11);
     }
-    sub_140007fc0((void **)&frame.f_78, a2, 0, 0.0);
-    sub_140006ec0((void **)&frame.f_78,&byte_14001d2c8, 0, 0.0);
-    sub_140006ec0((void **)&frame.f_78,&byte_14001d2d8, 0, 0.0);
+    sub_140007fc0((void **)&frame.f_78, a2);
+    sub_140006ec0((void **)&frame.f_78,&byte_14001d2c8);
+    sub_140006ec0((void **)&frame.f_78,&byte_14001d2d8);
     frame.f_38 = 0;
     frame.f_48 = 0;
     frame.f_50 = 0;
-    v13 = (unsigned __int64)frame.f_88;
-    v14 = (unsigned __int64)frame.f_90;
-    v15 = (struct_159 *)frame.f_78;
-    if (v13 >= 8) {
-      v16 = v13 | 7;
-      if ((v16 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeULL : v16) + 1 < 0x8000000000000000ULL) {
-        v17 = v13 | 7;
-        if ((v17 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeULL : v17) * 2 + 2 < 4096) {
-          v18 = v13 | 7;
-          if ((v18 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeLL : (__int64)v18) * 2 == -2) {
-            v19 = (__int64 *)0x0;
+    v12 = (unsigned __int64)frame.f_88;
+    v13 = (unsigned __int64)frame.f_90;
+    v14 = (struct_159 *)frame.f_78;
+    if (v12 >= 8) {
+      v15 = v12 | 7;
+      if ((v15 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeULL : v15) + 1 < 0x8000000000000000ULL) {
+        v16 = v12 | 7;
+        if ((v16 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeULL : v16) * 2 + 2 < 4096) {
+          v17 = v12 | 7;
+          if ((v17 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeLL : (__int64)v17) * 2 == -2) {
+            v18 = (__int64 *)0x0;
           }
           else {
-            v20 = v13 | 7;
-            v19 = sub_140013208((v20 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeLL : (__int64)v20) * 2 + 2);
+            v19 = v12 | 7;
+            v18 = sub_140013208((v19 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeLL : (__int64)v19) * 2 + 2);
           }
         }
         else {
-          v21 = v13 | 7;
-          v22 = (v21 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeULL : v21) * 2;
-          if (v22 + 41 < v22 + 2) {
+          v20 = v12 | 7;
+          v21 = (v20 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeULL : v20) * 2;
+          if (v21 + 41 < v21 + 2) {
             goto LABEL_140011291;
           }
-          v23 = v13 | 7;
-          v24 = sub_140013208((v23 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeLL : (__int64)v23) * 2 + 41);
-          if (v24 == 0) {
+          v22 = v12 | 7;
+          v23 = sub_140013208((v22 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeLL : (__int64)v22) * 2 + 41);
+          if (v23 == 0) {
             // never ran
-            v25 = (unsigned __int8)((v13 | 7) > 0x7ffffffffffffffdULL ? -2 : (int)v13 | 7);
+            v24 = (unsigned __int8)((v12 | 7) > 0x7ffffffffffffffdULL ? -2 : (int)v12 | 7);
             goto LABEL_140010f83;
           }
-          v26 = (unsigned __int64)v24 + 39;
-          v19 = (__int64 *)(v26 & 0xffffffffffffffe0ULL);
-          v19[-1] = v24;
+          v25 = (unsigned __int64)v23 + 39;
+          v18 = (__int64 *)(v25 & 0xffffffffffffffe0ULL);
+          v18[-1] = v23;
         }
-        frame.f_38 = (__int64)v19;
-        sub_140014aa0(v19,(struct_159 *)(v14 > 7 ? (__int64)v15 : (__int64)&frame + 0x78), v13 * 2 + 2, 0);
-        v27 = v13 | 7;
-        frame.f_50 = v27 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeLL : (__int64)v27;
+        frame.f_38 = (__int64)v18;
+        sub_140014aa0(v18,(void *)(v13 > 7 ? (__int64)v14 : (__int64)&frame + 0x78), v12 * 2 + 2);
+        v26 = v12 | 7;
+        frame.f_50 = v26 > 0x7ffffffffffffffdULL ? 0x7ffffffffffffffeLL : (__int64)v26;
         goto LABEL_140010f36;
       }
 LABEL_140011291:
       sub_140001410();
     }
-    v28 = (struct_159 *)(v14 > 7 ? (__int64)v15 : (__int64)&frame + 0x78);
-    v29 = (__int64)v28->f_8;
-    frame.f_38 = (__int64)v28->f_0;
-    frame.f_40 = v29;
+    v27 = (struct_159 *)(v13 > 7 ? (__int64)v14 : (__int64)&frame + 0x78);
+    v28 = (__int64)v27->f_8;
+    frame.f_38 = (__int64)v27->f_0;
+    frame.f_40 = v28;
     frame.f_50 = 7;
 LABEL_140010f36:
-    frame.f_48 = v13;
-    v30 = sub_14000f170((void **)&frame.f_38, 1);
-    v31 = (unsigned __int64)frame.f_50;
-    if (v31 < 8) {
-      v25 = (unsigned __int8)v30;
+    frame.f_48 = v12;
+    v29 = sub_14000f170((void **)&frame.f_38, 1);
+    v30 = (unsigned __int64)frame.f_50;
+    if (v30 < 8) {
+      v24 = (unsigned __int8)v29;
       goto LABEL_140010f8f;
     }
-    v32 = (struct_159 *)frame.f_38;
-    if (v31 * 2 + 2 < 4096) {
-      v33 = v32;
-      v25 = (unsigned __int8)v30;
+    v31 = (struct_159 *)frame.f_38;
+    if (v30 * 2 + 2 < 4096) {
+      v32 = v31;
+      v24 = (unsigned __int8)v29;
       goto LABEL_140010f8a;
     }
-    v33 = *(void **)((__int64)v32 - 8);
-    if ((unsigned __int64)v32 - (unsigned __int64)v33 - 8 < 32) {
-      v25 = (unsigned __int8)v30;
+    v32 = *(void **)((__int64)v31 - 8);
+    if ((unsigned __int64)v31 - (unsigned __int64)v32 - 8 < 32) {
+      v24 = (unsigned __int8)v29;
       goto LABEL_140010f8a;
     }
-    v25 = (unsigned __int8)v30;
+    v24 = (unsigned __int8)v29;
 LABEL_140010f83:
     _invalid_parameter_noinfo_noreturn();
     __debugbreak();
-    v33 = (struct_159 *)0x0;
+    v32 = (struct_159 *)0x0;
 LABEL_140010f8a:
-    sub_140013200(v33);
-    v31 = 0;
+    sub_140013200(v32);
+    v30 = 0;
 LABEL_140010f8f:
-    if (v25 == 0) {
+    if (v24 == 0) {
       if (frame.f_68 == 0) {
         // never ran
-        sub_14000ea40((void **)&frame.f_58, v31, 0, 0);
+        sub_14000ea40((void **)&frame.f_58, v30, 0, 0);
         if (frame.f_68 == 0) {
           sub_14000dd40((void **)&frame.f_58);
         }
-        v31 = 0;
+        v30 = 0;
       }
-      sub_14000e6a0((void **)&frame.f_b8, v31, 0, 0);
-      v34 = (unsigned __int64)frame.f_d0;
-      v35 = frame.f_b8;
-      v36 = (unsigned __int64)frame.f_70;
-      v37 = frame.f_58;
-      v38 = (unsigned __int64)frame.f_b0;
-      v39 = frame.f_98;
+      sub_14000e6a0((void **)&frame.f_b8, v30, 0, 0);
+      v33 = (unsigned __int64)frame.f_d0;
+      v34 = frame.f_b8;
+      v35 = (unsigned __int64)frame.f_70;
+      v36 = frame.f_58;
+      v37 = (unsigned __int64)frame.f_b0;
+      v38 = frame.f_98;
       if ((unsigned __int64)a1->f_18 >= 8) {
         a1 = (struct_140 *)a1->f_0;
       }
-      v40 = v34 > 7 ? v35 : (__int64)&frame + 0xb8;
-      frame.f_28 = v40;
-      v41 = v36 > 7 ? v37 : (__int64)&frame + 0x58;
-      frame.f_20 = v41;
-      sub_140006830(&byte_14001d2e0,&byte_14001bb58, a1, v38 > 7 ? v39 : (__int64)&frame + 0x98, v41, v40, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50);
+      v39 = v33 > 7 ? v34 : (__int64)&frame + 0xb8;
+      frame.f_28 = v39;
+      v40 = v35 > 7 ? v36 : (__int64)&frame + 0x58;
+      frame.f_20 = v40;
+      sub_140006830(&byte_14001d2e0,&byte_14001bb58, a1, v37 > 7 ? v38 : (__int64)&frame + 0x98, v40, v39);
       frame.f_38 = 0;
       frame.f_48 = 0;
       frame.f_50 = 7;
       *(_WORD *)((__int64)&frame + 0x38) = 0;
       sub_14000d8f0(0,(void **)&frame.f_38);
-      v42 = sub_140007c80((void **)&frame.f_d8, 0, 0, 0.0);
-      if ((unsigned __int64)v42->f_18 >= 8) {
-        v42 = v42->f_0;
+      v41 = sub_140007c80((void **)&frame.f_d8);
+      if ((unsigned __int64)v41->f_18 >= 8) {
+        v41 = v41->f_0;
       }
       frame.f_28 = (__int64)&byte_14001c1b0;
-      frame.f_20 = (__int64)v42;
-      sub_140006950(&byte_14001d440,(unsigned __int64)frame.f_50 > 7 ? frame.f_38 : (__int64)&frame + 0x38,&byte_14001c5e0,&byte_14001c1b0, v42,&byte_14001c1b0, frame.f_30);
-      v43 = (unsigned __int64)frame.f_f0;
-      if (v43 >= 8) {
-        v44 = frame.f_d8;
-        if (v43 * 2 + 2 < 4096) {
-          v45 = v44;
+      frame.f_20 = (__int64)v41;
+      sub_140006950(&byte_14001d440,(unsigned __int64)frame.f_50 > 7 ? frame.f_38 : (__int64)&frame + 0x38,&byte_14001c5e0,&byte_14001c1b0, v41,&byte_14001c1b0);
+      v42 = (unsigned __int64)frame.f_f0;
+      if (v42 >= 8) {
+        v43 = frame.f_d8;
+        if (v42 * 2 + 2 < 4096) {
+          v44 = v43;
         }
         else {
           // never ran
-          v45 = (void **)v44[-1];
-          if ((unsigned __int64)v44 - (unsigned __int64)v45 - 8 >= 32) {
+          v44 = (void **)v43[-1];
+          if ((unsigned __int64)v43 - (unsigned __int64)v44 - 8 >= 32) {
             _invalid_parameter_noinfo_noreturn();
             __debugbreak();
-            v45 = (void **)0x0;
+            v44 = (void **)0x0;
           }
         }
-        sub_140013200(v45);
+        sub_140013200(v44);
       }
-      v46 = (unsigned __int64)frame.f_50;
-      if (v46 >= 8) {
-        v47 = (struct_159 *)frame.f_38;
-        part1_FUN_140010c10(v46, v47);
+      v45 = (unsigned __int64)frame.f_50;
+      if (v45 >= 8) {
+        v46 = (struct_159 *)frame.f_38;
+        part1_FUN_140010c10(v45, v46);
       }
       frame.f_48 = 0;
       frame.f_50 = 7;
       *(_WORD *)((__int64)&frame + 0x38) = 0;
-      v48 = (unsigned __int64)frame.f_d0;
-      if (v48 >= 8) {
-        v49 = (struct_159 *)frame.f_b8;
-        part1_FUN_140010c10(v48, v49);
+      v47 = (unsigned __int64)frame.f_d0;
+      if (v47 >= 8) {
+        v48 = (struct_159 *)frame.f_b8;
+        part1_FUN_140010c10(v47, v48);
       }
-      v11 = 0;
+      v10 = 0;
     }
     else {
+      // never ran
       frame.f_b8 = frame.f_78;
       frame.f_c0 = frame.f_80;
       frame.f_c8 = frame.f_88;
@@ -9047,64 +8858,63 @@ LABEL_140010f8f:
       frame.f_88 = 0;
       frame.f_90 = 7;
       *(_WORD *)((__int64)&frame + 0x78) = 0;
-      v50 = sub_140010310((void **)&frame.f_b8, a3);
-      v11 = (unsigned __int8)v50;
+      v10 = sub_140010310((void **)&frame.f_b8, a3);
     }
-    v51 = (unsigned __int64)frame.f_90;
-    if (v51 >= 8) {
-      v52 = (struct_159 *)frame.f_78;
-      part1_FUN_140010c10(v51, v52);
+    v49 = (unsigned __int64)frame.f_90;
+    if (v49 >= 8) {
+      v50 = (struct_159 *)frame.f_78;
+      part1_FUN_140010c10(v49, v50);
     }
     frame.f_88 = 0;
     frame.f_90 = 7;
     *(_WORD *)((__int64)&frame + 0x78) = 0;
 LABEL_1400111f1:
-    v53 = (unsigned __int64)frame.f_b0;
-    if (v53 >= 8) {
-      v54 = (void **)frame.f_98;
-      if (v53 * 2 + 2 < 4096) {
-        v55 = v54;
+    v51 = (unsigned __int64)frame.f_b0;
+    if (v51 >= 8) {
+      v52 = (void **)frame.f_98;
+      if (v51 * 2 + 2 < 4096) {
+        v53 = v52;
       }
       else {
         // never ran
-        v55 = (void **)v54[-1];
-        if ((unsigned __int64)v54 - (unsigned __int64)v55 - 8 >= 32) {
+        v53 = (void **)v52[-1];
+        if ((unsigned __int64)v52 - (unsigned __int64)v53 - 8 >= 32) {
           _invalid_parameter_noinfo_noreturn();
           __debugbreak();
-          v55 = (void **)0x0;
+          v53 = (void **)0x0;
         }
       }
-      sub_140013200(v55);
+      sub_140013200(v53);
     }
     frame.f_a8 = 0;
     frame.f_b0 = 7;
     *(_WORD *)((__int64)&frame + 0x98) = 0;
-    v56 = (unsigned __int64)frame.f_70;
-    if (v56 >= 8) {
-      v57 = (struct_159 *)frame.f_58;
-      part1_FUN_140010c10(v56, v57);
+    v54 = (unsigned __int64)frame.f_70;
+    if (v54 >= 8) {
+      v55 = (struct_159 *)frame.f_58;
+      part1_FUN_140010c10(v54, v55);
     }
-    return v11;
+    return v10;
   }
   if ((unsigned __int64)a3->f_18 >= 8) {
     // never ran
     a3 = a3->f_0;
   }
-  sub_1400068c0(&byte_14001d068, a3, v2, a4, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50, frame.f_58);
+  sub_1400068c0(&byte_14001d068, a3);
   if (a2 == a1) {
-    v58 = 0;
+    v56 = 0;
   }
   else {
     if ((unsigned __int64)a1->f_18 < 8) {
-      v59 = a1;
+      v57 = a1;
     }
     else {
       // never ran
-      v59 = (struct_140 *)a1->f_0;
+      v57 = (struct_140 *)a1->f_0;
     }
-    v58 = (__int64)sub_140005120(a2, v59, a1->f_10, 0.0);
+    v56 = (__int64)sub_140005120(a2, v57, a1->f_10);
   }
-  return (unsigned __int64)v58 & 0xffffffffffffff00ULL | (unsigned __int64)1;
+  return (unsigned __int64)v56 & 0xffffffffffffff00ULL | (unsigned __int64)1;
 }
 
 // function at 0x112d0, read from the machine it runs on
@@ -9124,19 +8934,21 @@ __int64 sub_1400112d0(struct_156 *a1)
   } LocalFrame;
   __int64 v1;
   void *v2;
-  __int64 length;
+  __int64 v3;
   int v4;
   struct_156 *v5;
-  __int64 length2;
+  __int64 v6;
   __int64 v7;
   unsigned __int64 v8;
   struct_156 *v9;
-  int comparison;
-  int comparison2;
+  int v10;
+  int v11;
   unsigned __int8 v12;
   struct_156 *v13;
   LocalFrame frame;
 
+  // it gives the function at 0x1400068c0 as many arguments as the text before them asks for, the way printf counts them
+  // it gives the function at 0x140006950 as many arguments as the text before them asks for, the way printf counts them
   // when an exception passes through it, what it destroys is not written
   frame.f_50 = qword_140023020 ^ (__int64)&frame;
   for (v1 = -1; byte_1400230d1[v1] != 0; v1++) {
@@ -9152,10 +8964,10 @@ __int64 sub_1400112d0(struct_156 *a1)
   *(_WORD *)v2 = 0;
   *(int *)((__int64)&frame + 0x28) = 0;
   frame.f_20 = 0;
-  length = MultiByteToWideChar(65001, 0,&byte_1400230d0,(unsigned __int64)((unsigned int)v1 + 1), 0LL, frame.f_28);
-  v4 = (int)length;
+  v3 = MultiByteToWideChar(65001, 0,&byte_1400230d0,(unsigned __int64)((unsigned int)v1 + 1), 0LL, frame.f_28);
+  v4 = (int)v3;
   if (v4 != 0) {
-    sub_14000fc30(a1,(__int64)(int)length, 0);
+    sub_14000fc30(a1,(__int64)(int)v3, 0);
     if ((unsigned __int64)a1->f_18 < 8) {
       v5 = a1;
     }
@@ -9165,27 +8977,27 @@ __int64 sub_1400112d0(struct_156 *a1)
     }
     *(int *)((__int64)&frame + 0x28) = (int)a1->f_10;
     frame.f_20 = (__int64)v5;
-    length2 = MultiByteToWideChar(65001, 0,&byte_1400230d0,(unsigned __int64)((unsigned int)v1 + 1), v5, frame.f_28);
-    if ((int)length2 != 0) {
+    v6 = MultiByteToWideChar(65001, 0,&byte_1400230d0,(unsigned __int64)((unsigned int)v1 + 1), v5, frame.f_28);
+    if ((int)v6 != 0) {
       frame.f_30 = 0;
       frame.f_40 = 0;
       frame.f_48 = 15;
       *(_BYTE *)((__int64)&frame + 0x30) = 0;
       for (v7 = -1; byte_1400230d1[v7] != 0; v7++) {
       }
-      sub_140005330((void **)&frame.f_30,&byte_1400230d0, v7 + 1, 0.0);
+      sub_140005330((void **)&frame.f_30,&byte_1400230d0, v7 + 1);
       v8 = (unsigned __int64)frame.f_48;
       v9 = (struct_156 *)frame.f_30;
       if ((unsigned __int64)frame.f_40 >= 64) {
         // never ran
-        comparison = memcmp((void *)(v8 > 15 ? (__int64)v9 : (__int64)&frame + 0x30),"c3ab8ff13720e8ad9047dd39466b3c89", 32);
-        if (comparison == 0) {
-          comparison2 = memcmp((void *)((v8 > 15 ? (__int64)v9 : (__int64)&frame + 0x30) + 32),"74e592c2fa383d4a3960714caef0c4f2", 32);
-          if (comparison2 == 0) {
+        v10 = memcmp((void *)(v8 > 15 ? (__int64)v9 : (__int64)&frame + 0x30),"c3ab8ff13720e8ad9047dd39466b3c89", 32);
+        if (v10 == 0) {
+          v11 = memcmp((void *)((v8 > 15 ? (__int64)v9 : (__int64)&frame + 0x30) + 32),"74e592c2fa383d4a3960714caef0c4f2", 32);
+          if (v11 == 0) {
             if ((unsigned __int64)a1->f_18 >= 8) {
               a1 = (struct_156 *)a1->f_0;
             }
-            sub_140006950(&byte_14001d6f0, a1, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
+            sub_140006950(&byte_14001d6f0, a1);
             v12 = 0;
             goto LABEL_14001149d;
           }
@@ -9195,7 +9007,7 @@ __int64 sub_1400112d0(struct_156 *a1)
         // never ran
         a1 = (struct_156 *)a1->f_0;
       }
-      sub_1400068c0(&byte_14001d7a0, a1, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
+      sub_1400068c0(&byte_14001d7a0, a1);
       v12 = 1;
 LABEL_14001149d:
       if (v8 >= 16) {
@@ -9280,92 +9092,93 @@ __int64 sub_1400115e0(unsigned int a1, _QWORD a2)
   unsigned __int64 v4;
   void *v5;
   unsigned __int64 v6;
-  __int64 v7;
-  unsigned __int64 v8;
-  void *v9;
-  unsigned __int64 v10;
-  unsigned __int8 *v11;
-  __int64 v12;
-  unsigned __int16 *v13;
-  unsigned __int8 v14;
-  unsigned __int8 *v15;
-  unsigned __int16 *v16;
-  void *v17;
-  unsigned __int16 *v18;
-  struct_133 *v19;
-  unsigned __int64 v20;
+  unsigned __int64 v7;
+  void *v8;
+  unsigned __int64 v9;
+  unsigned __int8 *v10;
+  __int64 v11;
+  unsigned __int16 *v12;
+  unsigned __int8 v13;
+  unsigned __int8 *v14;
+  unsigned __int16 *v15;
+  void *v16;
+  unsigned __int16 *v17;
+  struct_133 *v18;
+  unsigned __int64 v19;
+  struct_133 *v20;
   struct_133 *v21;
-  struct_133 *v22;
+  __int64 v22;
   __int64 v23;
-  __int64 v24;
-  unsigned __int64 v25;
+  unsigned __int64 v24;
+  void **v25;
   void **v26;
-  void **v27;
-  struct_133 *v28;
-  unsigned __int64 v29;
+  struct_133 *v27;
+  unsigned __int64 v28;
+  struct_133 *v29;
   struct_133 *v30;
-  struct_133 *v31;
+  __int64 v31;
   __int64 v32;
-  __int64 v33;
-  unsigned __int64 v34;
+  unsigned __int64 v33;
+  void **v34;
   void **v35;
-  void **v36;
-  __int64 v37;
-  unsigned int v38;
+  __int64 v36;
+  unsigned int v37;
+  __int64 v38;
   __int64 v39;
   __int64 v40;
-  __int64 procedure_address;
-  __int64 procedure_address2;
-  __int64 v43;
-  unsigned __int64 v44;
+  __int64 v41;
+  __int64 v42;
+  unsigned __int64 v43;
+  __int64 v44;
   __int64 v45;
   __int64 v46;
   __int64 v47;
-  __int64 procedure_address3;
+  void *v48;
   void *v49;
-  void *v50;
-  struct_163 *v51;
-  __int64 v52;
-  unsigned __int8 v53;
+  struct_163 *v50;
+  __int64 v51;
+  unsigned __int8 v52;
+  __int64 v53;
   __int64 v54;
   __int64 v55;
-  __int64 procedure_address4;
-  unsigned __int64 v57;
+  unsigned __int64 v56;
+  __int64 v57;
   __int64 v58;
   __int64 v59;
   __int64 v60;
   __int64 v61;
-  __int64 procedure_address5;
+  void *v62;
   void *v63;
-  void *v64;
-  __int64 v65;
-  unsigned __int8 v66;
+  __int64 v64;
+  unsigned __int8 v65;
+  __int64 v66;
   __int64 v67;
-  __int64 v68;
-  unsigned __int64 v69;
+  unsigned __int64 v68;
+  void **v69;
   void **v70;
-  void **v71;
-  unsigned __int64 v72;
+  unsigned __int64 v71;
+  void **v72;
   void **v73;
-  void **v74;
-  unsigned __int64 v75;
+  unsigned __int64 v74;
+  void **v75;
   void **v76;
-  void **v77;
-  __int64 v78;
-  unsigned __int64 v79;
+  __int64 v77;
+  unsigned __int64 v78;
+  void **v79;
   void **v80;
-  void **v81;
-  unsigned __int64 v82;
+  unsigned __int64 v81;
+  struct_133 *v82;
   struct_133 *v83;
-  struct_133 *v84;
-  unsigned __int64 v85;
+  unsigned __int64 v84;
+  struct_133 *v85;
   struct_133 *v86;
-  struct_133 *v87;
-  unsigned __int64 v88;
+  unsigned __int64 v87;
+  void **v88;
   void **v89;
-  void **v90;
   LocalFrame frame;
 
+  // it gives the function at 0x1400068c0 as many arguments as the text before them asks for, the way printf counts them
+  // it gives the function at 0x140006950 as many arguments as the text before them asks for, the way printf counts them
   // when an exception passes through it, what it destroys is not written
   frame.f_180 = qword_140023020 ^ (__int64)&frame;
   frame.f_48 = a2;
@@ -9397,147 +9210,146 @@ LABEL_1400116d0:
         while (true) {
           v5 = (void *)frame.f_100;
           v6 = (unsigned __int64)frame.f_118;
-          v7 = v6 > 7 ? (__int64)v5 : (__int64)&frame + 0x100;
-          v8 = (unsigned __int64)frame.f_110;
-          if (v4 >= v8) {
+          v7 = (unsigned __int64)frame.f_110;
+          if (v4 >= v7) {
             break;
           }
-          v9 = (void *)frame.f_100;
-          v10 = (unsigned __int64)frame.f_118;
-          v11 = (_BYTE *)(v10 > 7 ? (__int64)v9 : (__int64)&frame + 0x100);
-          v12 = frame.f_110 - (__int64)v4;
-          v13 = (_WORD *)(v11 + v4 * 2);
-          v14 = v12 == 0;
-          while (v14 == 0) {
-            if (*v13 == 47) {
+          v8 = (void *)frame.f_100;
+          v9 = (unsigned __int64)frame.f_118;
+          v10 = (_BYTE *)(v9 > 7 ? (__int64)v8 : (__int64)&frame + 0x100);
+          v11 = frame.f_110 - (__int64)v4;
+          v12 = (_WORD *)(v10 + v4 * 2);
+          v13 = v11 == 0;
+          while (v13 == 0) {
+            if (*v12 == 47) {
               // never ran
-              if ((__int64)v13 - (v10 > 7 ? (__int64)v9 : (__int64)&frame + 0x100) >> 1 == -1) {
+              if ((__int64)v12 - (v9 > 7 ? (__int64)v8 : (__int64)&frame + 0x100) >> 1 == -1) {
                 goto LABEL_140011728;
               }
-              v15 = (_BYTE *)(v10 > 7 ? (__int64)v9 : (__int64)&frame + 0x100);
-              v16 = (_WORD *)(v15 + ((__int64)v13 - (__int64)v15 >> 1) * 2);
-              *v16 = 92;
-              v4 = (__int64)v13 - (__int64)v11 >> 1;
+              v14 = (_BYTE *)(v9 > 7 ? (__int64)v8 : (__int64)&frame + 0x100);
+              v15 = (_WORD *)(v14 + ((__int64)v12 - (__int64)v14 >> 1) * 2);
+              *v15 = 92;
+              v4 = (__int64)v12 - (__int64)v10 >> 1;
               goto LABEL_1400116d0;
             }
-            v12--;
-            v13++;
-            v14 = v12 == 0;
+            v11--;
+            v12++;
+            v13 = v11 == 0;
           }
           goto LABEL_140011728;
         }
 LABEL_140011728:
-        v17 = (void *)(v6 > 7 ? (__int64)v5 : (__int64)&frame + 0x100);
-        if (v8 != 0) {
-          v18 = (_WORD *)v17;
+        v16 = (void *)(v6 > 7 ? (__int64)v5 : (__int64)&frame + 0x100);
+        if (v7 != 0) {
+          v17 = (_WORD *)v16;
           while (true) {
-            if (*v18 == 92) {
+            if (*v17 == 92) {
               goto LABEL_140011827;
             }
-            if (v8 == 1) {
+            if (v7 == 1) {
               break;
             }
-            v8--;
-            v18++;
+            v7--;
+            v17++;
           }
         }
-        v18 = (_WORD *)-1;
+        v17 = (_WORD *)-1;
 LABEL_14001175b:
-        v19 = sub_140007210((void **)&frame.f_140,(void **)&frame.f_70, v7, 0.0);
-        if ((__int64)v19 != (__int64)&frame + 0x50) {
-          v20 = (unsigned __int64)frame.f_68;
-          if (v20 >= 8) {
+        v18 = sub_140007210((void **)&frame.f_140,(void **)&frame.f_70);
+        if ((__int64)v18 != (__int64)&frame + 0x50) {
+          v19 = (unsigned __int64)frame.f_68;
+          if (v19 >= 8) {
             // never ran
-            v21 = (struct_133 *)frame.f_50;
-            if (v20 * 2 + 2 < 4096) {
-              v22 = v21;
+            v20 = (struct_133 *)frame.f_50;
+            if (v19 * 2 + 2 < 4096) {
+              v21 = v20;
             }
             else {
-              v22 = *(void **)((__int64)v21 - 8);
-              if ((unsigned __int64)v21 - (unsigned __int64)v22 - 8 >= 32) {
+              v21 = *(void **)((__int64)v20 - 8);
+              if ((unsigned __int64)v20 - (unsigned __int64)v21 - 8 >= 32) {
                 goto LABEL_140011820;
               }
             }
-            sub_140013200(v22);
+            sub_140013200(v21);
           }
           frame.f_60 = 0;
           frame.f_68 = 7;
           *(_WORD *)((__int64)&frame + 0x50) = 0;
-          v23 = (__int64)v19->f_8;
-          frame.f_50 = (__int64)v19->f_0[0];
-          frame.f_58 = v23;
-          v24 = v19->f_18;
-          frame.f_60 = v19->f_10;
-          frame.f_68 = v24;
-          v19->f_10 = 0;
-          v19->f_18 = 7;
-          *(_WORD *)v19 = 0;
+          v22 = (__int64)v18->f_8;
+          frame.f_50 = (__int64)v18->f_0[0];
+          frame.f_58 = v22;
+          v23 = v18->f_18;
+          frame.f_60 = v18->f_10;
+          frame.f_68 = v23;
+          v18->f_10 = 0;
+          v18->f_18 = 7;
+          *(_WORD *)v18 = 0;
         }
-        v25 = (unsigned __int64)frame.f_158;
-        if (v25 >= 8) {
+        v24 = (unsigned __int64)frame.f_158;
+        if (v24 >= 8) {
           // never ran
-          v26 = (void **)frame.f_140;
-          if (v25 * 2 + 2 < 4096) {
-            v27 = v26;
+          v25 = (void **)frame.f_140;
+          if (v24 * 2 + 2 < 4096) {
+            v26 = v25;
           }
           else {
-            v27 = (void **)v26[-1];
-            if ((unsigned __int64)v26 - (unsigned __int64)v27 - 8 >= 32) {
+            v26 = (void **)v25[-1];
+            if ((unsigned __int64)v25 - (unsigned __int64)v26 - 8 >= 32) {
               goto LABEL_140011820;
             }
           }
-          sub_140013200(v27);
+          sub_140013200(v26);
         }
-        sub_140006ec0((void **)&frame.f_50,(unsigned __int64)frame.f_118 > 7 ? frame.f_100 : (__int64)&frame + 0x100, 0, 0.0);
+        sub_140006ec0((void **)&frame.f_50,(unsigned __int64)frame.f_118 > 7 ? frame.f_100 : (__int64)&frame + 0x100);
         if (qword_140023068 == 0) {
           goto LABEL_14001192f;
         }
         sub_1400068c0(&byte_14001da20, 0, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
 LABEL_14001186b:
-        v28 = sub_140007210((void **)&frame.f_160,(void **)&frame.f_50, 0, 0.0);
-        if ((__int64)v28 != (__int64)&frame + 0x120) {
-          v29 = (unsigned __int64)frame.f_138;
-          if (v29 >= 8) {
+        v27 = sub_140007210((void **)&frame.f_160,(void **)&frame.f_50);
+        if ((__int64)v27 != (__int64)&frame + 0x120) {
+          v28 = (unsigned __int64)frame.f_138;
+          if (v28 >= 8) {
             // never ran
-            v30 = (struct_133 *)frame.f_120;
-            if (v29 * 2 + 2 < 4096) {
-              v31 = v30;
+            v29 = (struct_133 *)frame.f_120;
+            if (v28 * 2 + 2 < 4096) {
+              v30 = v29;
             }
             else {
-              v31 = *(void **)((__int64)v30 - 8);
-              if ((unsigned __int64)v30 - (unsigned __int64)v31 - 8 >= 32) {
+              v30 = *(void **)((__int64)v29 - 8);
+              if ((unsigned __int64)v29 - (unsigned __int64)v30 - 8 >= 32) {
                 goto LABEL_140011928;
               }
             }
-            sub_140013200(v31);
+            sub_140013200(v30);
           }
           frame.f_130 = 0;
           frame.f_138 = 7;
           *(_WORD *)((__int64)&frame + 0x120) = 0;
-          v32 = (__int64)v28->f_8;
-          frame.f_120 = (__int64)v28->f_0[0];
-          frame.f_128 = v32;
-          v33 = v28->f_18;
-          frame.f_130 = v28->f_10;
-          frame.f_138 = v33;
-          v28->f_10 = 0;
-          v28->f_18 = 7;
-          *(_WORD *)v28 = 0;
+          v31 = (__int64)v27->f_8;
+          frame.f_120 = (__int64)v27->f_0[0];
+          frame.f_128 = v31;
+          v32 = v27->f_18;
+          frame.f_130 = v27->f_10;
+          frame.f_138 = v32;
+          v27->f_10 = 0;
+          v27->f_18 = 7;
+          *(_WORD *)v27 = 0;
         }
-        v34 = (unsigned __int64)frame.f_178;
-        if (v34 >= 8) {
+        v33 = (unsigned __int64)frame.f_178;
+        if (v33 >= 8) {
           // never ran
-          v35 = frame.f_160;
-          if (v34 * 2 + 2 < 4096) {
-            v36 = v35;
+          v34 = frame.f_160;
+          if (v33 * 2 + 2 < 4096) {
+            v35 = v34;
           }
           else {
-            v36 = (void **)v35[-1];
-            if ((unsigned __int64)v35 - (unsigned __int64)v36 - 8 >= 32) {
+            v35 = (void **)v34[-1];
+            if ((unsigned __int64)v34 - (unsigned __int64)v35 - 8 >= 32) {
               goto LABEL_140011928;
             }
           }
-          sub_140013200(v36);
+          sub_140013200(v35);
         }
         frame.f_90 = 0;
         *(__int64 *)((__int64)&frame + 0x98) = 0;
@@ -9553,248 +9365,248 @@ LABEL_14001186b:
         frame.f_f0 = 7;
         *(_WORD *)((__int64)&frame + 0xd8) = 0;
         frame.f_f8 = 0;
-        v37 = sub_140010c10((void **)&frame.f_120,(void **)&frame.f_b8,(void **)&frame.f_d8, 0);
-        if ((unsigned __int8)v37 == 0) {
-          v38 = 0x80008083U;
+        v36 = sub_140010c10((void **)&frame.f_120,(void **)&frame.f_b8,(void **)&frame.f_d8);
+        if ((unsigned __int8)v36 == 0) {
+          v37 = 0x80008083U;
         }
         else {
           // never ran
-          v39 = sub_14000daf0((void **)&frame.f_d8,(__int64 *)&frame.f_90, 0, 0.0);
-          if ((unsigned __int8)v39 != 0) {
+          v38 = sub_14000daf0((void **)&frame.f_d8,(__int64 *)&frame.f_90);
+          if ((unsigned __int8)v38 != 0) {
             frame.f_fc = 0;
-            v38 = 0;
+            v37 = 0;
             goto LABEL_140011a34;
           }
-          sub_140006950(&byte_14001bb70,&byte_14001bb58,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
+          sub_140006950(&byte_14001bb70,&byte_14001bb58,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8);
           sub_140006950(&byte_14001bbe0, 0, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
-          sub_140006950(&byte_14001bcd0,&byte_14001bc70, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
-          v38 = 0x80008082U;
+          sub_140006950(&byte_14001bcd0,&byte_14001bc70);
+          v37 = 0x80008082U;
         }
-        frame.f_fc = v38;
+        frame.f_fc = v37;
 LABEL_140011a34:
-        if (v38 == 0) {
-          v40 = frame.f_90;
+        if (v37 == 0) {
+          v39 = frame.f_90;
           if (qword_140023068 == 0) {
-            procedure_address = GetProcAddress(v40,"hostfxr_main_startupinfo");
-            if (procedure_address == 0) {
-              sub_1400068c0(&byte_14001c870,"hostfxr_main_startupinfo", 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
-              if ((__int64)v18 == -1) {
-                sub_1400068c0(&byte_14001dd68,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
+            v40 = GetProcAddress(v39,"hostfxr_main_startupinfo");
+            if (v40 == 0) {
+              sub_1400068c0(&byte_14001c870,"hostfxr_main_startupinfo");
+              if ((__int64)v17 == -1) {
+                sub_1400068c0(&byte_14001dd68,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8);
                 sub_140006bb0();
-                procedure_address2 = GetProcAddress(frame.f_90,"hostfxr_main");
-                if (procedure_address2 == 0) {
+                v41 = GetProcAddress(frame.f_90,"hostfxr_main");
+                if (v41 == 0) {
                   // never ran
-                  sub_1400068c0(&byte_14001c870,"hostfxr_main", 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
-                  sub_140006950(&byte_14001ddb0,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
-                  v38 = 0x80008084U;
+                  sub_1400068c0(&byte_14001c870,"hostfxr_main");
+                  sub_140006950(&byte_14001ddb0,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8);
+                  v37 = 0x80008084U;
                 }
                 else {
-                  v43 = (*(code *)procedure_address2)((unsigned __int64)a1, a2, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
-                  v38 = (int)v43;
+                  v42 = (*(code *)v41)((unsigned __int64)a1, a2, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
+                  v37 = (int)v42;
                 }
               }
               else {
-                sub_140006950(&byte_14001dce0,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
-                v38 = 0x80008084U;
+                sub_140006950(&byte_14001dce0,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8);
+                v37 = 0x80008084U;
               }
             }
             else {
-              v44 = (unsigned __int64)frame.f_88;
-              v45 = frame.f_70;
+              v43 = (unsigned __int64)frame.f_88;
+              v44 = frame.f_70;
               if (frame.f_c8 == 0) {
+                v45 = 0;
+              }
+              else {
+                // never ran
+                v45 = (unsigned __int64)frame.f_d0 > 7 ? frame.f_b8 : (__int64)&frame + 0xb8;
+              }
+              if (frame.f_60 == 0) {
                 v46 = 0;
               }
               else {
                 // never ran
-                v46 = (unsigned __int64)frame.f_d0 > 7 ? frame.f_b8 : (__int64)&frame + 0xb8;
+                v46 = (unsigned __int64)frame.f_68 > 7 ? frame.f_50 : (__int64)&frame + 0x50;
               }
-              if (frame.f_60 == 0) {
-                v47 = 0;
-              }
-              else {
+              sub_1400068c0(&byte_14001dc70,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8);
+              sub_1400068c0(&byte_14001db48,(unsigned __int64)frame.f_88 > 7 ? frame.f_70 : (__int64)&frame + 0x70);
+              sub_1400068c0(&byte_14001db68,(unsigned __int64)frame.f_d0 > 7 ? frame.f_b8 : (__int64)&frame + 0xb8);
+              sub_1400068c0(&byte_14001db90,(unsigned __int64)frame.f_68 > 7 ? frame.f_50 : (__int64)&frame + 0x50);
+              v47 = GetProcAddress(frame.f_90,"hostfxr_set_error_writer");
+              if (v47 == 0) {
                 // never ran
-                v47 = (unsigned __int64)frame.f_68 > 7 ? frame.f_50 : (__int64)&frame + 0x50;
-              }
-              sub_1400068c0(&byte_14001dc70,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
-              sub_1400068c0(&byte_14001db48,(unsigned __int64)frame.f_88 > 7 ? frame.f_70 : (__int64)&frame + 0x70, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
-              sub_1400068c0(&byte_14001db68,(unsigned __int64)frame.f_d0 > 7 ? frame.f_b8 : (__int64)&frame + 0xb8, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
-              sub_1400068c0(&byte_14001db90,(unsigned __int64)frame.f_68 > 7 ? frame.f_50 : (__int64)&frame + 0x50, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
-              procedure_address3 = GetProcAddress(frame.f_90,"hostfxr_set_error_writer");
-              if (procedure_address3 == 0) {
-                // never ran
-                sub_1400068c0(&byte_14001c870,"hostfxr_set_error_writer", 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
+                sub_1400068c0(&byte_14001c870,"hostfxr_set_error_writer");
               }
               EnterCriticalSection(&byte_140024498);
               fflush((*(void **)&qword_1400244c0));
-              v49 = __acrt_iob_func(2);
+              v48 = __acrt_iob_func(2);
+              fflush(v48);
+              v49 = __acrt_iob_func(1);
               fflush(v49);
-              v50 = __acrt_iob_func(1);
-              fflush(v50);
               LeaveCriticalSection(&byte_140024498);
-              frame.f_140 = procedure_address3;
+              frame.f_140 = v47;
               frame.f_148 = 0;
-              v51 = *(void **)__readgsqword(88);
-              v52 = (__int64)v51->f_8;
-              if (v52 == 0) {
-                v53 = 0;
+              v50 = *(void **)__readgsqword(88);
+              v51 = (__int64)v50->f_8;
+              if (v51 == 0) {
+                v52 = 0;
               }
               else {
                 // never ran
-                if (procedure_address3 == 0) {
-                  v53 = 0;
+                if (v47 == 0) {
+                  v52 = 0;
                 }
                 else {
-                  (*(code *)procedure_address3)(v52, 0, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
+                  (*(code *)v47)(v51, 0, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
                   frame.f_148 = 1;
-                  v53 = 1;
+                  v52 = 1;
                 }
               }
-              frame.f_20 = v47;
-              v54 = frame.f_48;
-              v55 = (*(code *)procedure_address)((unsigned __int64)(unsigned int)frame.f_40, v54, v44 > 7 ? v45 : (__int64)&frame + 0x70, v46, v47, frame.f_28, frame.f_30, frame.f_38, frame.f_40, v54);
-              if (v51->f_8 != (void *)0x0) {
+              frame.f_20 = v46;
+              v53 = frame.f_48;
+              v54 = (*(code *)v40)((unsigned __int64)(unsigned int)frame.f_40, v53, v43 > 7 ? v44 : (__int64)&frame + 0x70, v45, v46, frame.f_28, frame.f_30, frame.f_38, frame.f_40, v53);
+              if (v50->f_8 != (void *)0x0) {
                 // never ran
-                if ((int)v55 == -0x7fff7f6a) {
-                  if (procedure_address3 == 0) {
-                    sub_140011520(0, 0, 0, 0.0);
+                if ((int)v54 == -0x7fff7f6a) {
+                  if (v47 == 0) {
+                    sub_140011520();
                   }
                 }
               }
-              if (v53 == 0) {
+              if (v52 == 0) {
                 // never ran
-                v38 = (int)v55;
+                v37 = (int)v54;
               }
               else {
                 // never ran
-                if (procedure_address3 != 0) {
-                  (*(code *)procedure_address3)(0, 0, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
+                if (v47 != 0) {
+                  (*(code *)v47)(0, 0, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
                 }
-                v38 = (int)v55;
+                v37 = (int)v54;
               }
             }
           }
           else {
             // never ran
-            procedure_address4 = GetProcAddress(v40,"hostfxr_main_bundle_startupinfo");
-            if (procedure_address4 == 0) {
-              sub_1400068c0(&byte_14001c870,"hostfxr_main_bundle_startupinfo", 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
-              sub_140006950(&byte_14001dbf0,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
-              sub_140011520(0, 0, 0, 0.0);
-              v38 = 0x80008096U;
+            v55 = GetProcAddress(v39,"hostfxr_main_bundle_startupinfo");
+            if (v55 == 0) {
+              sub_1400068c0(&byte_14001c870,"hostfxr_main_bundle_startupinfo");
+              sub_140006950(&byte_14001dbf0,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8);
+              sub_140011520();
+              v37 = 0x80008096U;
             }
             else {
-              v57 = (unsigned __int64)frame.f_88;
-              v58 = frame.f_70;
+              v56 = (unsigned __int64)frame.f_88;
+              v57 = frame.f_70;
               if (frame.f_c8 == 0) {
+                v58 = 0;
+              }
+              else {
+                v58 = (unsigned __int64)frame.f_d0 > 7 ? frame.f_b8 : (__int64)&frame + 0xb8;
+              }
+              if (frame.f_60 == 0) {
                 v59 = 0;
               }
               else {
-                v59 = (unsigned __int64)frame.f_d0 > 7 ? frame.f_b8 : (__int64)&frame + 0xb8;
+                v59 = (unsigned __int64)frame.f_68 > 7 ? frame.f_50 : (__int64)&frame + 0x50;
               }
-              if (frame.f_60 == 0) {
-                v60 = 0;
-              }
-              else {
-                v60 = (unsigned __int64)frame.f_68 > 7 ? frame.f_50 : (__int64)&frame + 0x50;
-              }
-              v61 = qword_140023068;
-              sub_1400068c0(&byte_14001dad0,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
-              sub_1400068c0(&byte_14001db48,(unsigned __int64)frame.f_88 > 7 ? frame.f_70 : (__int64)&frame + 0x70, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
-              sub_1400068c0(&byte_14001db68,(unsigned __int64)frame.f_d0 > 7 ? frame.f_b8 : (__int64)&frame + 0xb8, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
-              sub_1400068c0(&byte_14001db90,(unsigned __int64)frame.f_68 > 7 ? frame.f_50 : (__int64)&frame + 0x50, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
-              sub_1400068c0(&byte_14001dbb0, v61, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
-              procedure_address5 = GetProcAddress(frame.f_90,"hostfxr_set_error_writer");
-              if (procedure_address5 == 0) {
-                sub_1400068c0(&byte_14001c870,"hostfxr_set_error_writer", 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
+              v60 = qword_140023068;
+              sub_1400068c0(&byte_14001dad0,(unsigned __int64)frame.f_f0 > 7 ? frame.f_d8 : (__int64)&frame + 0xd8);
+              sub_1400068c0(&byte_14001db48,(unsigned __int64)frame.f_88 > 7 ? frame.f_70 : (__int64)&frame + 0x70);
+              sub_1400068c0(&byte_14001db68,(unsigned __int64)frame.f_d0 > 7 ? frame.f_b8 : (__int64)&frame + 0xb8);
+              sub_1400068c0(&byte_14001db90,(unsigned __int64)frame.f_68 > 7 ? frame.f_50 : (__int64)&frame + 0x50);
+              sub_1400068c0(&byte_14001dbb0, v60);
+              v61 = GetProcAddress(frame.f_90,"hostfxr_set_error_writer");
+              if (v61 == 0) {
+                sub_1400068c0(&byte_14001c870,"hostfxr_set_error_writer");
               }
               EnterCriticalSection(&byte_140024498);
               fflush((*(void **)&qword_1400244c0));
-              v63 = __acrt_iob_func(2);
+              v62 = __acrt_iob_func(2);
+              fflush(v62);
+              v63 = __acrt_iob_func(1);
               fflush(v63);
-              v64 = __acrt_iob_func(1);
-              fflush(v64);
               LeaveCriticalSection(&byte_140024498);
-              frame.f_140 = procedure_address5;
+              frame.f_140 = v61;
               frame.f_148 = 0;
-              v65 = *(__int64 *)((__int64)*(void **)__readgsqword(88) + 8);
-              if (v65 == 0) {
-                v66 = 0;
+              v64 = *(__int64 *)((__int64)*(void **)__readgsqword(88) + 8);
+              if (v64 == 0) {
+                v65 = 0;
               }
-              else if (procedure_address5 == 0) {
-                v66 = 0;
+              else if (v61 == 0) {
+                v65 = 0;
               }
               else {
-                (*(code *)procedure_address5)(v65, 8, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
+                (*(code *)v61)(v64, 8, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
                 frame.f_148 = 1;
-                v66 = 1;
+                v65 = 1;
               }
-              frame.f_28 = v61;
-              frame.f_20 = v60;
-              v67 = frame.f_48;
-              v68 = (*(code *)procedure_address4)((unsigned __int64)(unsigned int)frame.f_40, v67, v57 > 7 ? v58 : (__int64)&frame + 0x70, v59, v60, v61, frame.f_30, frame.f_38, frame.f_40, v67);
-              if (v66 != 0 && procedure_address5 != 0) {
-                (*(code *)procedure_address5)(0, 0, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
+              frame.f_28 = v60;
+              frame.f_20 = v59;
+              v66 = frame.f_48;
+              v67 = (*(code *)v55)((unsigned __int64)(unsigned int)frame.f_40, v66, v56 > 7 ? v57 : (__int64)&frame + 0x70, v58, v59, v60, frame.f_30, frame.f_38, frame.f_40, v66);
+              if (v65 != 0 && v61 != 0) {
+                (*(code *)v61)(0, 0, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
               }
-              v38 = (int)v68;
+              v37 = (int)v67;
             }
           }
         }
-        v69 = (unsigned __int64)frame.f_f0;
-        if (v69 >= 8) {
+        v68 = (unsigned __int64)frame.f_f0;
+        if (v68 >= 8) {
           // never ran
-          v70 = (void **)frame.f_d8;
-          if (v69 * 2 + 2 < 4096) {
-            v71 = v70;
+          v69 = (void **)frame.f_d8;
+          if (v68 * 2 + 2 < 4096) {
+            v70 = v69;
           }
           else {
-            v71 = (void **)v70[-1];
-            if ((unsigned __int64)v70 - (unsigned __int64)v71 - 8 >= 32) {
+            v70 = (void **)v69[-1];
+            if ((unsigned __int64)v69 - (unsigned __int64)v70 - 8 >= 32) {
               goto LABEL_140011fc1;
             }
           }
-          sub_140013200(v71);
+          sub_140013200(v70);
         }
         frame.f_e8 = 0;
         frame.f_f0 = 7;
         *(_WORD *)((__int64)&frame + 0xd8) = 0;
-        v72 = (unsigned __int64)frame.f_d0;
-        if (v72 >= 8) {
-          v73 = (void **)frame.f_b8;
-          if (v72 * 2 + 2 < 4096) {
-            v74 = v73;
+        v71 = (unsigned __int64)frame.f_d0;
+        if (v71 >= 8) {
+          v72 = (void **)frame.f_b8;
+          if (v71 * 2 + 2 < 4096) {
+            v73 = v72;
           }
           else {
             // never ran
-            v74 = (void **)v73[-1];
-            if ((unsigned __int64)v73 - (unsigned __int64)v74 - 8 >= 32) {
+            v73 = (void **)v72[-1];
+            if ((unsigned __int64)v72 - (unsigned __int64)v73 - 8 >= 32) {
               goto LABEL_140011fc1;
             }
           }
-          sub_140013200(v74);
+          sub_140013200(v73);
         }
         frame.f_c8 = 0;
         frame.f_d0 = 7;
         *(_WORD *)((__int64)&frame + 0xb8) = 0;
-        v75 = (unsigned __int64)frame.f_b0;
-        if (v75 < 8) {
+        v74 = (unsigned __int64)frame.f_b0;
+        if (v74 < 8) {
           goto LABEL_140011fcd;
         }
-        v76 = (void **)*(void **)((__int64)&frame + 0x98);
-        if (v75 * 2 + 2 < 4096) {
+        v75 = (void **)*(void **)((__int64)&frame + 0x98);
+        if (v74 * 2 + 2 < 4096) {
           // never ran
-          v77 = v76;
+          v76 = v75;
           goto LABEL_140011fc8;
         }
-        v77 = (void **)v76[-1];
-        if ((unsigned __int64)v76 - (unsigned __int64)v77 - 8 < 32) {
+        v76 = (void **)v75[-1];
+        if ((unsigned __int64)v75 - (unsigned __int64)v76 - 8 < 32) {
           goto LABEL_140011fc8;
         }
 LABEL_140011fc1:
         _invalid_parameter_noinfo_noreturn();
         __debugbreak();
-        v77 = (void **)0x0;
+        v76 = (void **)0x0;
 LABEL_140011fc8:
-        sub_140013200(v77);
+        sub_140013200(v76);
 LABEL_140011fcd:
         frame.f_a8 = 0;
         frame.f_b0 = 7;
@@ -9804,80 +9616,79 @@ LABEL_140011928:
         _invalid_parameter_noinfo_noreturn();
         __debugbreak();
 LABEL_14001192f:
-        v78 = sub_14000f170((void **)&frame.f_50, 0);
-        if ((unsigned __int8)v78 != 0) {
+        v77 = sub_14000f170((void **)&frame.f_50, 0);
+        if ((unsigned __int8)v77 != 0) {
           goto LABEL_14001186b;
         }
-        sub_140006950(&byte_14001da60,(unsigned __int64)frame.f_68 > 7 ? frame.f_50 : (__int64)&frame + 0x50, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
-        v38 = 0x8000809aU;
+        sub_140006950(&byte_14001da60,(unsigned __int64)frame.f_68 > 7 ? frame.f_50 : (__int64)&frame + 0x50);
+        v37 = 0x8000809aU;
         goto LABEL_140011fde;
 LABEL_140011820:
-        v17 = (void *)_invalid_parameter_noinfo_noreturn();
+        v16 = (void *)_invalid_parameter_noinfo_noreturn();
         __debugbreak();
-        v7 = 0;
 LABEL_140011827:
-        v18 = (_WORD *)((__int64)v18 - (__int64)v17 >> 1);
+        v17 = (_WORD *)((__int64)v17 - (__int64)v16 >> 1);
         goto LABEL_14001175b;
       }
       sub_140006950(&byte_14001d970, 0, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48);
-      v38 = 0x80008095U;
+      v37 = 0x80008095U;
 LABEL_140011fde:
-      v79 = (unsigned __int64)frame.f_118;
-      if (v79 >= 8) {
+      v78 = (unsigned __int64)frame.f_118;
+      if (v78 >= 8) {
         // never ran
-        v80 = (void **)frame.f_100;
-        if (v79 * 2 + 2 < 4096) {
-          v81 = v80;
+        v79 = (void **)frame.f_100;
+        if (v78 * 2 + 2 < 4096) {
+          v80 = v79;
         }
         else {
-          v81 = (void **)v80[-1];
-          if ((unsigned __int64)v80 - (unsigned __int64)v81 - 8 >= 32) {
+          v80 = (void **)v79[-1];
+          if ((unsigned __int64)v79 - (unsigned __int64)v80 - 8 >= 32) {
             _invalid_parameter_noinfo_noreturn();
             __debugbreak();
-            v81 = (void **)0x0;
+            v80 = (void **)0x0;
           }
         }
-        sub_140013200(v81);
+        sub_140013200(v80);
       }
       frame.f_110 = 0;
       frame.f_118 = 7;
       *(_WORD *)((__int64)&frame + 0x100) = 0;
-      v82 = (unsigned __int64)frame.f_138;
-      if (v82 >= 8) {
-        v83 = (struct_133 *)frame.f_120;
-        if (v82 * 2 + 2 < 4096) {
-          v84 = v83;
+      v81 = (unsigned __int64)frame.f_138;
+      if (v81 >= 8) {
+        v82 = (struct_133 *)frame.f_120;
+        if (v81 * 2 + 2 < 4096) {
+          v83 = v82;
         }
         else {
           // never ran
-          v84 = *(void **)((__int64)v83 - 8);
-          if ((unsigned __int64)v83 - (unsigned __int64)v84 - 8 >= 32) {
+          v83 = *(void **)((__int64)v82 - 8);
+          if ((unsigned __int64)v82 - (unsigned __int64)v83 - 8 >= 32) {
             _invalid_parameter_noinfo_noreturn();
             __debugbreak();
-            v84 = (struct_133 *)0x0;
+            v83 = (struct_133 *)0x0;
           }
         }
-        sub_140013200(v84);
+        sub_140013200(v83);
       }
       frame.f_130 = 0;
       frame.f_138 = 7;
       *(_WORD *)((__int64)&frame + 0x120) = 0;
-      v85 = (unsigned __int64)frame.f_68;
-      if (v85 >= 8) {
-        v86 = (struct_133 *)frame.f_50;
-        if (v85 * 2 + 2 < 4096) {
-          v87 = v86;
+      v84 = (unsigned __int64)frame.f_68;
+      if (v84 >= 8) {
+        v85 = (struct_133 *)frame.f_50;
+        if (v84 * 2 + 2 < 4096) {
+          v86 = v85;
         }
         else {
           // never ran
-          v87 = *(void **)((__int64)v86 - 8);
-          if ((unsigned __int64)v86 - (unsigned __int64)v87 - 8 >= 32) {
+          v86 = *(void **)((__int64)v85 - 8);
+          if ((unsigned __int64)v85 - (unsigned __int64)v86 - 8 >= 32) {
             _invalid_parameter_noinfo_noreturn();
             __debugbreak();
-            v87 = (struct_133 *)0x0;
+            v86 = (struct_133 *)0x0;
           }
         }
-        sub_140013200(v87);
+        sub_140013200(v86);
       }
       frame.f_60 = 0;
       frame.f_68 = 7;
@@ -9885,51 +9696,52 @@ LABEL_140011fde:
       goto LABEL_140012102;
     }
   }
-  sub_140006950(&byte_14001d8f0,(unsigned __int64)frame.f_88 > 7 ? frame.f_70 : (__int64)&frame + 0x70, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50, frame.f_58);
-  v38 = 0x80008085U;
+  sub_140006950(&byte_14001d8f0,(unsigned __int64)frame.f_88 > 7 ? frame.f_70 : (__int64)&frame + 0x70);
+  v37 = 0x80008085U;
 LABEL_140012102:
-  v88 = (unsigned __int64)frame.f_88;
-  if (v88 < 8) {
-    return v38;
+  v87 = (unsigned __int64)frame.f_88;
+  if (v87 < 8) {
+    return v37;
   }
-  v89 = (void **)frame.f_70;
-  if (v88 * 2 + 2 < 4096) {
-    v90 = v89;
+  v88 = (void **)frame.f_70;
+  if (v87 * 2 + 2 < 4096) {
+    v89 = v88;
   }
   else {
     // never ran
-    v90 = (void **)v89[-1];
-    if ((unsigned __int64)v89 - (unsigned __int64)v90 - 8 >= 32) {
+    v89 = (void **)v88[-1];
+    if ((unsigned __int64)v88 - (unsigned __int64)v89 - 8 >= 32) {
       _invalid_parameter_noinfo_noreturn();
       __debugbreak();
-      v90 = (void **)0x0;
+      v89 = (void **)0x0;
     }
   }
-  sub_140013200(v90);
-  return v38;
+  sub_140013200(v89);
+  return v37;
 }
 
 // function at 0x12180, read from the machine it runs on
 
-__int64 sub_140012180(int count, struct_133 *a2)
+__int64 sub_140012180(int a1, struct_133 *a2)
 {
-  int index;
+  int v1;
   __int64 v2;
   void *v3;
   void *v4;
 
+  // it gives the function at 0x1400068c0 as many arguments as the text before them asks for, the way printf counts them
   sub_140006450();
   if (dword_1400244c8 != 0) {
     // never ran
     sub_1400068c0(&byte_14001deb0,&byte_14001de98,&byte_14001c1b0,&byte_14001de40);
-    for (index = 0; index < count; index++) {
-      sub_1400068c0(&byte_14001df20, a2->f_0[(__int64)index]);
+    for (v1 = 0; v1 < a1; v1++) {
+      sub_1400068c0(&byte_14001df20, a2->f_0[(__int64)v1]);
     }
     sub_1400068c0(&byte_14001df28);
   }
   sub_140006830(&byte_14001c3d0);
   *(__int64 *)((__int64)*(void **)__readgsqword(88) + 8) = (__int64)sub_140002340;
-  v2 = sub_1400115e0(count, a2);
+  v2 = sub_1400115e0(a1, a2);
   EnterCriticalSection(&byte_140024498);
   fflush((*(void **)&qword_1400244c0));
   v3 = __acrt_iob_func(2);
@@ -9960,12 +9772,12 @@ __int64 sub_1400122a7(_QWORD a1, _QWORD a2)
 
 // function at 0x122b0, read from the machine it runs on
 
-__int64 sub_1400122b0(struct_57 *a1, unsigned __int8 *a2, unsigned __int64 count, _QWORD a4, struct_166 *a5)
+__int64 sub_1400122b0(struct_57 *a1, unsigned __int8 *a2, unsigned __int64 a3, _QWORD a4, struct_166 *a5)
 {
   int v1;
   unsigned __int8 v2;
   unsigned int v3;
-  __int64 length;
+  __int64 v4;
   int *v5;
   unsigned __int8 v6;
   int v7;
@@ -9973,12 +9785,12 @@ __int64 sub_1400122b0(struct_57 *a1, unsigned __int8 *a2, unsigned __int64 count
   int v9;
   unsigned __int8 *v10;
   int v11;
-  int index;
+  int v12;
   char v13;
   unsigned __int8 v14;
-  __int64 length2;
+  __int64 v15;
 
-  if (count != 0) {
+  if (a3 != 0) {
     if (*a2 != 0) {
       if (a5->f_8 == 0) {
         v1 = a5->f_4;
@@ -9990,13 +9802,13 @@ __int64 sub_1400122b0(struct_57 *a1, unsigned __int8 *a2, unsigned __int64 count
               v3 = 1;
             }
             else {
-              if (count == 1) {
+              if (a3 == 1) {
                 return 0xfffffffeLL;
               }
               v3 = 2;
             }
-            length = MultiByteToWideChar((unsigned __int64)(unsigned int)a5->f_0, 9, a2,(unsigned __int64)v3, a1, 1LL);
-            if ((int)length == 0) {
+            v4 = MultiByteToWideChar((unsigned __int64)(unsigned int)a5->f_0, 9, a2,(unsigned __int64)v3, a1, 1LL);
+            if ((int)v4 == 0) {
               v5 = _errno();
               *v5 = 42;
               return 0xffffffffLL;
@@ -10027,7 +9839,7 @@ __int64 sub_1400122b0(struct_57 *a1, unsigned __int8 *a2, unsigned __int64 count
             v9 = v7 + 1;
             v10 = a2 + 1;
             v11 = v8;
-            for (index = 1; index < count; index++) {
+            for (v12 = 1; v12 < a3; v12++) {
               v13 = (char)*v10;
               if ((unsigned __int8)((unsigned __int8)v13 & 0x40) != 0 || v13 > -1) {
                 v5 = _errno();
@@ -10035,7 +9847,7 @@ __int64 sub_1400122b0(struct_57 *a1, unsigned __int8 *a2, unsigned __int64 count
                 return 0xffffffffLL;
               }
               v14 = *v10;
-              if (v9 - index == 1) {
+              if (v9 - v12 == 1) {
                 // never ran
                 if (((unsigned int)(unsigned __int8)(v14 & 0x3f) | (unsigned int)v11 << 6) - 0xd800 < 2048) {
                   v5 = _errno();
@@ -10043,7 +9855,7 @@ __int64 sub_1400122b0(struct_57 *a1, unsigned __int8 *a2, unsigned __int64 count
                   return 0xffffffffLL;
                 }
                 a1->f_0 = (unsigned __int16)((unsigned int)(unsigned __int8)(v14 & 0x3f) | v11 << 6);
-                return (unsigned __int64)((unsigned int)index + 1);
+                return (unsigned __int64)((unsigned int)v12 + 1);
               }
               v10++;
               v11 = (unsigned int)(unsigned __int8)(v14 & 0x3f) | v11 << 6;
@@ -10051,8 +9863,8 @@ __int64 sub_1400122b0(struct_57 *a1, unsigned __int8 *a2, unsigned __int64 count
             return 0xfffffffeLL;
           }
         }
-        length2 = MultiByteToWideChar((unsigned __int64)(unsigned int)a5->f_0, 9, a2, 1, a1, 1LL);
-        if ((int)length2 != 0) {
+        v15 = MultiByteToWideChar((unsigned __int64)(unsigned int)a5->f_0, 9, a2, 1, a1, 1LL);
+        if ((int)v15 != 0) {
           return 1;
         }
         v5 = _errno();
@@ -10141,7 +9953,7 @@ struct_172 * sub_14001281c(struct_172 *a1, unsigned __int8 a2)
   if (v1 == (void *)0x0) {
     return a1;
   }
-  sub_140014aa0(v1,&byte_140019838, 2, 0);
+  sub_140014aa0(v1,&byte_140019838, 2);
   return a1;
 }
 
@@ -10173,7 +9985,7 @@ void sub_1400128a4(void **a1, unsigned __int8 *a2)
   if (v3 == (void *)0x0) {
     return;
   }
-  memmove(v3, a2,(__int64)v2 - (__int64)a2 + 1, 0);
+  memmove(v3, a2,(__int64)v2 - (__int64)a2 + 1);
   return;
 }
 
@@ -10210,7 +10022,7 @@ struct_172 * sub_1400129bc(unsigned __int8 a1)
     sub_140012be8(v1);
     v1->f_20 = 63;
     v2 = v1->f_28;
-    if ((__int64)v2 != (__int64)&byte_14001983c) {
+    if ((__int64)v2 != (__int64)&unk_14001983c) {
       if (v2 != (void *)0x0) {
         sub_140012295(v2);
       }
@@ -10218,7 +10030,7 @@ struct_172 * sub_1400129bc(unsigned __int8 a1)
       v3 = sub_140017bf3(2);
       v1->f_28 = v3;
       if (v3 != (void *)0x0) {
-        sub_140014aa0(v3,&byte_14001983c, 2, 0);
+        sub_140014aa0(v3,&unk_14001983c, 2);
       }
     }
     off_140023aa8 = v1;
@@ -10236,10 +10048,10 @@ struct_172 * sub_1400129bc(unsigned __int8 a1)
 
 void sub_140012b30(__int64 a1, __int64 a2)
 {
-  __int64 locale;
+  __int64 v1;
 
-  locale = setlocale(0, 0);
-  sub_1400128a4(a1 + 72, locale == 0 ? (__int64)&byte_14001bd23 : locale);
+  v1 = setlocale(0, 0);
+  sub_1400128a4(a1 + 72, v1 == 0 ? (__int64)&byte_14001bd23 : v1);
   if (a2 != 0) {
     a2 = setlocale(0, a2);
   }
@@ -10395,7 +10207,7 @@ struct_179 * sub_140012e90(struct_179 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
   __int64 v15;
   struct_180 *v16;
   unsigned __int16 *v17;
-  __int64 copy;
+  __int64 v18;
 
   v1 = ___lc_codepage_func(a1, a2, a3, a4);
   a1->f_0 = (int)v1;
@@ -10455,8 +10267,8 @@ struct_179 * sub_140012e90(struct_179 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
   if (v17 == (_WORD *)0x0) {
     return a1;
   }
-  copy = (__int64)_wcsdup(v17);
-  a1->f_18 = (void *)copy;
+  v18 = (__int64)_wcsdup(v17);
+  a1->f_18 = (void *)v18;
   return a1;
 }
 
@@ -10713,10 +10525,10 @@ void sub_14001347c(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 
 // function at 0x134cc, read from the machine it runs on
 
-__int64 sub_1400134cc(_QWORD size)
+__int64 sub_1400134cc(_QWORD a1)
 {
 
-  return sub_140013208(size);
+  return sub_140013208(a1);
 }
 
 // function at 0x134e0, read from the machine it runs on
@@ -10914,8 +10726,8 @@ __int64 sub_140013db8(void)
 void sub_140013e2c(void)
 {
   unsigned __int64 v1;
-  __int64 thread_id;
-  __int64 process_id;
+  __int64 v2;
+  __int64 v3;
   __int64 v4;
   _BYTE auStack_res8 [32];
 
@@ -10926,10 +10738,10 @@ void sub_140013e2c(void)
     *(__int64 *)((__int64)auStack_res8 + 8) = 0;
     GetSystemTimeAsFileTime((__int64 *)((__int64)auStack_res8 + 8));
     *(__int64 *)auStack_res8 = *(__int64 *)((__int64)auStack_res8 + 8);
-    thread_id = GetCurrentThreadId();
-    *(__int64 *)auStack_res8 ^= (unsigned __int64)(unsigned int)thread_id;
-    process_id = GetCurrentProcessId();
-    *(__int64 *)auStack_res8 ^= (unsigned __int64)(unsigned int)process_id;
+    v2 = GetCurrentThreadId();
+    *(__int64 *)auStack_res8 ^= (unsigned __int64)(unsigned int)v2;
+    v3 = GetCurrentProcessId();
+    *(__int64 *)auStack_res8 ^= (unsigned __int64)(unsigned int)v3;
     QueryPerformanceCounter((void *)((__int64)auStack_res8 + 0x10));
     v4 = ((__int64)*(_DWORD *)((__int64)auStack_res8 + 0x10) << 32 ^ *(__int64 *)((__int64)auStack_res8 + 0x10) ^ *(__int64 *)auStack_res8 ^ (__int64)auStack_res8) & 0xffffffffffffULL;
     v1 = v4 == 0x2b992ddfa232LL ? 0x2b992ddfa233ULL : (unsigned __int64)v4;
@@ -11121,7 +10933,7 @@ static void part1_FUN_140014aa0(_BYTE *a1, unsigned __int8 *a2)
 }
 
 
-void sub_140014aa0(_BYTE *a1, unsigned __int8 *a2, unsigned __int64 a3, double a4)
+void sub_140014aa0(_BYTE *a1, unsigned __int8 *a2, unsigned __int64 a3)
 {
   __int64 v1;
   unsigned __int8 *v2;
@@ -11269,7 +11081,6 @@ void sub_140014aa0(_BYTE *a1, unsigned __int8 *a2, unsigned __int64 a3, double a
   unsigned __int8 v144;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // the parameters after the first 3 are for the way not written: what it reads there could not be told apart
   if (a3 >= 16) {
     if (a3 < 33) {
       v1 = *(__int64 *)(a2 + 8);
@@ -12350,10 +12161,10 @@ __int64 sub_1400177fc(unsigned int a1, _QWORD a2, int *a3, void *a4)
   unsigned int v2;
   __int64 v3;
   unsigned __int16 *v4;
-  __int64 error_code;
-  int comparison;
+  __int64 v5;
+  int v6;
   __int64 v7;
-  __int64 procedure_address;
+  __int64 v8;
 
   v1 = unk_140024448[a1];
   if (v1 == -1) {
@@ -12370,10 +12181,10 @@ __int64 sub_1400177fc(unsigned int a1, _QWORD a2, int *a3, void *a4)
       v3 = LoadLibraryExW(v4, 0, 2048);
       if (v3 == 0) {
         // never ran
-        error_code = GetLastError();
-        if ((int)error_code == 87) {
-          comparison = wcsncmp(v4,(_WORD *)&word_14001b8f0, 7);
-          if (comparison != 0) {
+        v5 = GetLastError();
+        if ((int)v5 == 87) {
+          v6 = wcsncmp(v4,(_WORD *)&word_14001b8f0, 7);
+          if (v6 != 0) {
             v3 = LoadLibraryExW(v4, 0, 0);
             if (v3 != 0) {
               goto LABEL_1400178e5;
@@ -12398,14 +12209,14 @@ LABEL_1400178d9:
     a3++;
     continue;
 LABEL_140017905:
-    procedure_address = GetProcAddress(v3, a2);
-    if (procedure_address == 0) {
+    v8 = GetProcAddress(v3, a2);
+    if (v8 == 0) {
       // never ran
       _InterlockedExchange64((__int64 *)&unk_140024448[a1],-1);
       return 0;
     }
-    _InterlockedExchange64((__int64 *)&unk_140024448[a1], procedure_address);
-    return procedure_address;
+    _InterlockedExchange64((__int64 *)&unk_140024448[a1], v8);
+    return v8;
   }
   _InterlockedExchange64((__int64 *)&unk_140024448[a1],-1);
   return 0;
@@ -12420,10 +12231,10 @@ __int64 sub_14001794c(_QWORD a1)
   unsigned int v3;
   __int64 v4;
   unsigned __int16 *v5;
-  __int64 error_code;
-  int comparison;
+  __int64 v6;
+  int v7;
   __int64 v8;
-  __int64 procedure_address;
+  __int64 v9;
 
   v1 = unk_140024448[0];
   if (v1 == -1) {
@@ -12445,11 +12256,11 @@ __int64 sub_14001794c(_QWORD a1)
         if (v4 != 0) {
           break;
         }
-        error_code = GetLastError();
-        if ((int)error_code == 87) {
+        v6 = GetLastError();
+        if ((int)v6 == 87) {
           // never ran
-          comparison = wcsncmp(v5,(_WORD *)&word_14001b8f0, 7);
-          if (comparison != 0) {
+          v7 = wcsncmp(v5,(_WORD *)&word_14001b8f0, 7);
+          if (v7 != 0) {
             v4 = LoadLibraryExW(v5, 0, 0);
             if (v4 != 0) {
               goto LABEL_1400178e5;
@@ -12473,19 +12284,19 @@ LABEL_1400178d9:
       v2++;
       continue;
 LABEL_140017905:
-      procedure_address = GetProcAddress(v4,&byte_14001b908);
-      if (procedure_address == 0) {
+      v9 = GetProcAddress(v4,&byte_14001b908);
+      if (v9 == 0) {
         // never ran
         _InterlockedExchange64((__int64 *)&unk_140024448,-1);
-        procedure_address = 0;
+        v9 = 0;
       }
       else {
-        _InterlockedExchange64((__int64 *)&unk_140024448, procedure_address);
+        _InterlockedExchange64((__int64 *)&unk_140024448, v9);
       }
-      if (procedure_address == 0) {
+      if (v9 == 0) {
         return TlsAlloc();
       }
-      return (*(code *)procedure_address)(a1);
+      return (*(code *)v9)(a1);
     }
     goto LABEL_1400178e5;
   }
@@ -12762,7 +12573,7 @@ struct_49 * sub_140001590(struct_49 *a1)
 
 // function at 0x15b0, read from the machine it runs on
 
-struct_52 * sub_1400015b0(struct_52 *a1, struct_51 *a2, struct_52 *a3, __int64 a4)
+struct_52 * sub_1400015b0(struct_52 *a1, struct_51 *a2, struct_52 *a3)
 {
   typedef struct {
     unsigned __int8 unknown_0[32];
@@ -12793,7 +12604,6 @@ struct_52 * sub_1400015b0(struct_52 *a1, struct_51 *a2, struct_52 *a3, __int64 a
   unsigned __int64 v6;
   __int64 *v7;
   unsigned __int64 v8;
-  __int64 in_XMM3;
   unsigned __int64 v9;
   unsigned __int64 v10;
   unsigned __int64 v11;
@@ -12848,7 +12658,6 @@ struct_52 * sub_1400015b0(struct_52 *a1, struct_51 *a2, struct_52 *a3, __int64 a
       else {
         v8 = v1 | 0xf;
         v7 = sub_140013208((__int64)min(v8, 0x7fffffffffffffffULL) + 1);
-        in_XMM3 = 0;
       }
     }
     else {
@@ -12864,12 +12673,10 @@ struct_52 * sub_1400015b0(struct_52 *a1, struct_51 *a2, struct_52 *a3, __int64 a
       }
       v7 = (__int64 *)(v12 + 39 & 0xffffffffffffffe0ULL);
       v7[-1] = v12;
-      in_XMM3 = 0;
     }
     frame.f_30 = (__int64)v7;
-    sub_140014aa0(v7, v2, v1 + 1, in_XMM3);
+    sub_140014aa0(v7, v2, v1 + 1);
     a3 = (struct_52 *)0x0;
-    a4 = 0;
   }
   frame.f_40 = v1;
   frame.f_48 = v4;
@@ -12882,7 +12689,6 @@ struct_52 * sub_1400015b0(struct_52 *a1, struct_51 *a2, struct_52 *a3, __int64 a
     if (v4 - v1 < 2) {
       frame.f_20 = 2;
       sub_140005900((void *)&frame.f_30, 2, a3,": ", 2LL);
-      a4 = 0;
     }
     else {
       frame.f_40 = v1 + 2;
@@ -12892,8 +12698,8 @@ struct_52 * sub_1400015b0(struct_52 *a1, struct_51 *a2, struct_52 *a3, __int64 a
     }
   }
   v15 = (struct_52 *)frame.f_68;
-  (*(code *)v15->f_0->f_10)(v15,(void *)&frame.f_60,(unsigned __int64)(unsigned int)frame.f_60, a4, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50, frame.f_58);
-  sub_140005490((void *)&frame.f_30,(unsigned __int64)frame.f_78 > 15 ? frame.f_60 : (__int64)&frame + 0x60, frame.f_70, 0.0);
+  (*(code *)v15->f_0->f_10)(v15,(void *)&frame.f_60,(unsigned __int64)(unsigned int)frame.f_60, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50, frame.f_58);
+  sub_140005490((void *)&frame.f_30,(unsigned __int64)frame.f_78 > 15 ? frame.f_60 : (__int64)&frame + 0x60, frame.f_70);
   v16 = (unsigned __int64)frame.f_78;
   if (v16 >= 16) {
     // never ran
@@ -12979,7 +12785,7 @@ void sub_140001a70(void)
 
 // function at 0x2220, read from the machine it runs on
 
-struct_52 * sub_140002220(struct_52 *a1, __int64 a2, struct_59 *a3, double a4)
+struct_52 * sub_140002220(struct_52 *a1, __int64 a2, struct_59 *a3)
 {
   typedef struct {
     unsigned __int8 unknown_0[32];
@@ -13000,7 +12806,6 @@ struct_52 * sub_140002220(struct_52 *a1, __int64 a2, struct_59 *a3, double a4)
   void **v6;
   LocalFrame frame;
 
-  // the function at 0x1400015b0 has an exception path that is not read: it is also given what was put in the stack for it
   // when an exception passes through it, what it destroys is not written
   frame.f_50 = qword_140023020 ^ (__int64)&frame;
   frame.f_20 = (__int64)a1;
@@ -13015,10 +12820,10 @@ struct_52 * sub_140002220(struct_52 *a1, __int64 a2, struct_59 *a3, double a4)
     // never ran
     v3++;
   }
-  sub_140005330((void *)&frame.f_30, a2, v3 + 1, a4);
+  sub_140005330((void *)&frame.f_30, a2, v3 + 1);
   frame.f_20 = v1;
   frame.f_28 = v2;
-  sub_1400015b0(a1,(void **)&frame.f_20,(void *)&frame.f_30, 0, v1);
+  sub_1400015b0(a1,(void **)&frame.f_20,(void *)&frame.f_30);
   v4 = (unsigned __int64)frame.f_48;
   if (v4 >= 16) {
     // never ran
@@ -13042,7 +12847,7 @@ struct_52 * sub_140002220(struct_52 *a1, __int64 a2, struct_59 *a3, double a4)
 
 // function at 0x5490, read from the machine it runs on
 
-struct_89 * sub_140005490(struct_89 *a1, void *a2, unsigned __int64 a3, double a4)
+struct_89 * sub_140005490(struct_89 *a1, void *a2, unsigned __int64 a3)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
@@ -13064,7 +12869,7 @@ struct_89 * sub_140005490(struct_89 *a1, void *a2, unsigned __int64 a3, double a
     v3 = a1->f_0;
   }
   v4 = v3 + v1;
-  sub_140014aa0(v4, a2, a3, a4);
+  sub_140014aa0(v4, a2, a3);
   v4[a3] = 0;
   return a1;
 }
@@ -13079,7 +12884,7 @@ void sub_140005720(void)
 
 // function at 0x5900, read from the machine it runs on
 
-struct_89 * sub_140005900(struct_89 *a1, unsigned __int64 a2, _QWORD a3, double a4, __int64 a5)
+struct_89 * sub_140005900(struct_89 *a1, unsigned __int64 a2, _QWORD a3, void *a4, __int64 a5)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
@@ -13103,7 +12908,6 @@ struct_89 * sub_140005900(struct_89 *a1, unsigned __int64 a2, _QWORD a3, double 
   __int64 v20;
   unsigned __int64 v21;
   unsigned __int8 *v22;
-  void *in_R9;
   void **v23;
   unsigned __int8 *v24;
   void **v25;
@@ -13136,7 +12940,6 @@ struct_89 * sub_140005900(struct_89 *a1, unsigned __int64 a2, _QWORD a3, double 
         v15 = (v3 >> 1) + v3;
         v16 = (__int64)max(v14, v15);
         v13 = sub_140013208(v16 + 1);
-        a4 = 0.0;
         goto LABEL_1400059ca;
       }
       v17 = v1 + a2 | 0xf;
@@ -13158,23 +12961,22 @@ LABEL_14000599a:
   }
   v13 = (void *)(v21 + 39 & 0xffffffffffffffe0ULL);
   *(_QWORD *)((__int64)v13 - 8) = v21;
-  a4 = 0.0;
 LABEL_1400059ca:
   a1->f_10 = v1 + a2;
   a1->f_18 = v6;
   if (v3 < 16) {
     // never ran
-    sub_140014aa0(v13, a1, v1,*(__int64 *)&a4);
+    sub_140014aa0(v13, a1, v1);
     v22 = (_BYTE *)((__int64)v13 + v1);
-    sub_140014aa0(v22, in_R9, a5, 0);
+    sub_140014aa0(v22, a4, a5);
     v22[a5] = 0;
   }
   else {
     // never ran
     v23 = (void **)a1->f_0;
-    sub_140014aa0(v13, v23, v1,*(__int64 *)&a4);
+    sub_140014aa0(v13, v23, v1);
     v24 = (_BYTE *)((__int64)v13 + v1);
-    sub_140014aa0(v24, in_R9, a5, 0);
+    sub_140014aa0(v24, a4, a5);
     v24[a5] = 0;
     if (v3 + 1 < 4096) {
       v25 = v23;
@@ -13248,7 +13050,7 @@ __int64 sub_140005fe0(_BYTE *a1)
           v8 = (__int64)"ios_base::badbit set";
         }
         v9 = (__int64)sub_140001590((__int64 *)&frame.f_10);
-        sub_140002220((__int64 *)&frame.f_20, v8, v9, 0.0);
+        sub_140002220((__int64 *)&frame.f_20, v8, v9);
         sub_1400149cc((__int64 *)&frame.f_20,&byte_1400212b8);
       }
     }
@@ -13357,7 +13159,7 @@ struct_17 * sub_1400061b0(struct_118 *a1)
   // an exception raised here is caught by this function, and what it does then is not written
   v11 = (__int64)sub_140001590(var_48);
   // an exception raised here is caught by this function, and what it does then is not written
-  sub_140002220((__int64)var_48 + 0x10, v10, v11, 0.0);
+  sub_140002220((__int64)var_48 + 0x10, v10, v11);
   // an exception raised here is caught by this function, and what it does then is not written
   sub_1400149cc((__int64)var_48 + 0x10,&byte_1400212b8);
 }
@@ -13370,11 +13172,11 @@ __int64 sub_140006620(void)
     unsigned __int8 unknown_0[32];
     __int64 f_20;
     __int64 f_28;
-    __int64 f_30;
+    unsigned __int8 unknown_30[8];
     __int64 f_38;
     __int64 f_40;
     __int64 f_48;
-    __int64 f_50;
+    unsigned __int8 unknown_50[8];
     __int64 f_58;
     __int64 f_60;
     __int64 f_68;
@@ -13383,19 +13185,19 @@ __int64 sub_140006620(void)
   __int64 v1;
   __int64 v2;
   unsigned __int8 v3;
-  void *file;
+  void *v4;
   __int64 v5;
   int v6;
   unsigned __int64 v7;
   void **v8;
   void **v9;
-  __int64 v10;
-  unsigned __int64 v11;
-  unsigned __int8 v12;
+  unsigned __int64 v10;
+  unsigned __int8 v11;
+  void **v12;
   void **v13;
-  void **v14;
   LocalFrame frame;
 
+  // it gives the function at 0x140006950 as many arguments as the text before them asks for, the way printf counts them
   // when an exception passes through it, what it destroys is not written
   frame.f_68 = qword_140023020 ^ (__int64)&frame;
   frame.f_48 = 0;
@@ -13413,13 +13215,13 @@ __int64 sub_140006620(void)
       v3 = 0;
     }
     else {
-      file = _wfopen((_WORD *)((unsigned __int64)frame.f_60 > 7 ? frame.f_48 : (__int64)&frame + 0x48),(_WORD *)&word_14001c4d8);
-      if (file == (void *)0x0) {
+      v4 = _wfopen((_WORD *)((unsigned __int64)frame.f_60 > 7 ? frame.f_48 : (__int64)&frame + 0x48),(_WORD *)&word_14001c4d8);
+      if (v4 == (void *)0x0) {
         v3 = 1;
       }
       else {
-        setvbuf(file,(char *)0x0, 4, 0);
-        qword_1400244c0 = (__int64)file;
+        setvbuf(v4,(char *)0x0, 4, 0);
+        qword_1400244c0 = (__int64)v4;
         v3 = 0;
       }
     }
@@ -13456,35 +13258,34 @@ __int64 sub_140006620(void)
     *(_WORD *)((__int64)&frame + 0x28) = 0;
     LeaveCriticalSection(&byte_140024498);
     if (v3 != 0) {
-      v10 = frame.f_48;
-      sub_140006950(&byte_14001c520,(unsigned __int64)frame.f_60 > 7 ? v10 : (__int64)&frame + 0x48, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, v10, frame.f_50, frame.f_58);
+      sub_140006950(&byte_14001c520,(unsigned __int64)frame.f_60 > 7 ? frame.f_48 : (__int64)&frame + 0x48);
     }
-    v11 = frame.f_60;
-    v12 = 1;
+    v10 = frame.f_60;
+    v11 = 1;
   }
   else {
-    v11 = 7;
-    v12 = 0;
+    v10 = 7;
+    v11 = 0;
   }
-  if (v11 < 8) {
-    return v12;
+  if (v10 < 8) {
+    return v11;
   }
-  v13 = (void **)frame.f_48;
-  if (v11 * 2 + 2 < 4096) {
+  v12 = (void **)frame.f_48;
+  if (v10 * 2 + 2 < 4096) {
     // never ran
-    v14 = v13;
+    v13 = v12;
   }
   else {
     // never ran
-    v14 = (void **)v13[-1];
-    if ((unsigned __int64)v13 - (unsigned __int64)v14 - 8 >= 32) {
+    v13 = (void **)v12[-1];
+    if ((unsigned __int64)v12 - (unsigned __int64)v13 - 8 >= 32) {
       _invalid_parameter_noinfo_noreturn();
       __debugbreak();
-      v14 = (void **)0x0;
+      v13 = (void **)0x0;
     }
   }
-  sub_140013200(v14);
-  return v12;
+  sub_140013200(v13);
+  return v11;
 }
 
 // function at 0x6bb0, read from the machine it runs on
@@ -13528,7 +13329,7 @@ __int64 sub_140006ca0(_WORD *a1, __int64 a2)
 
 // function at 0x8460, read from the machine it runs on
 
-struct_133 * sub_140008460(struct_133 *a1, _QWORD a2, _QWORD a3, double a4, unsigned __int64 a5, void *a6, unsigned __int64 a7)
+struct_133 * sub_140008460(struct_133 *a1, _QWORD a2, _QWORD a3, void *a4, unsigned __int64 a5, void *a6, unsigned __int64 a7)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
@@ -13542,7 +13343,6 @@ struct_133 * sub_140008460(struct_133 *a1, _QWORD a2, _QWORD a3, double a4, unsi
   unsigned __int64 v10;
   __int64 v11;
   __int64 v12;
-  void *in_R9;
 
   a1->f_0[0] = (struct_133 *)0x0;
   a1->f_10 = 0;
@@ -13566,7 +13366,6 @@ struct_133 * sub_140008460(struct_133 *a1, _QWORD a2, _QWORD a3, double a4, unsi
         }
         v8 = a5 + a7 | 7;
         v7 = sub_140013208((__int64)max(v8, 10) * 2 + 2);
-        a4 = 0.0;
         goto LABEL_140008540;
       }
       v9 = v4 * 2 + 2;
@@ -13585,7 +13384,6 @@ struct_133 * sub_140008460(struct_133 *a1, _QWORD a2, _QWORD a3, double a4, unsi
     }
     v7 = (void *)(v10 + 39 & 0xffffffffffffffe0ULL);
     *(_QWORD *)((__int64)v7 - 8) = v10;
-    a4 = 0.0;
 LABEL_140008540:
     a1->f_0[0] = (struct_133 *)v7;
     goto LABEL_140008543;
@@ -13599,25 +13397,24 @@ LABEL_140008543:
   v11 = (__int64)a5 * 2;
   v12 = (__int64)a5 + (__int64)a7;
   a1->f_10 = v12;
-  sub_140014aa0(v7, in_R9, v11,*(__int64 *)&a4);
-  sub_140014aa0((void *)(v11 + (__int64)v7), a6, a7 * 2, 0);
+  sub_140014aa0(v7, a4, v11);
+  sub_140014aa0((void *)(v11 + (__int64)v7), a6, a7 * 2);
   *(_WORD *)((__int64)v7 + v12 * 2) = 0;
   return a1;
 }
 
 // function at 0xdaf0, read from the machine it runs on
 
-__int64 sub_14000daf0(_QWORD a1, __int64 *a2, _QWORD a3, double a4)
+__int64 sub_14000daf0(_QWORD a1, __int64 *a2)
 {
   typedef struct {
-    unsigned __int8 unknown_0[32];
-    __int64 f_20;
+    unsigned __int8 unknown_0[40];
     __int64 f_28;
-    __int64 f_30;
+    unsigned __int8 unknown_30[8];
     __int64 f_38;
     __int64 f_40;
     __int64 f_48;
-    __int64 f_50;
+    unsigned __int8 unknown_50[8];
     __int64 f_58;
     __int64 f_60;
     __int64 f_68;
@@ -13629,28 +13426,25 @@ __int64 sub_14000daf0(_QWORD a1, __int64 *a2, _QWORD a3, double a4)
   unsigned __int16 v4;
   unsigned __int16 v5;
   __int64 v6;
-  __int64 module;
+  __int64 v7;
   __int64 v8;
   int v9;
-  unsigned __int64 v10;
-  __int64 v11;
-  unsigned __int8 v12;
-  __int64 v13;
-  unsigned __int64 v14;
-  struct_144 *v15;
-  struct_144 *v16;
-  __int64 error_code;
-  unsigned int v18;
-  unsigned __int64 v19;
-  __int64 v20;
-  unsigned __int64 v21;
-  struct_144 *v22;
-  struct_144 *v23;
+  unsigned __int8 v10;
+  unsigned __int64 v11;
+  void **v12;
+  void **v13;
+  __int64 v14;
+  unsigned int v15;
+  unsigned __int64 v16;
+  struct_144 *v17;
+  struct_144 *v18;
   LocalFrame frame;
 
+  // it gives the function at 0x1400068c0 as many arguments as the text before them asks for, the way printf counts them
+  // it gives the function at 0x140006950 as many arguments as the text before them asks for, the way printf counts them
   // when an exception passes through it, what it destroys is not written
   frame.f_68 = qword_140023020 ^ (__int64)&frame;
-  sub_140007fc0((void *)&frame.f_28, a1, a3, a4);
+  sub_140007fc0((void *)&frame.f_28, a1);
   v1 = (unsigned __int64)frame.f_38;
   if (v1 >= 2) {
     // never ran
@@ -13684,17 +13478,15 @@ LABEL_14000db8f:
   v3 = frame.f_40;
   v2 = (struct_144 *)frame.f_28;
 LABEL_14000dba6:
-  module = LoadLibraryExW(v3 > 7 ? (__int64)v2 : (__int64)&frame + 0x28, 0, 0x1100);
-  *a2 = module;
-  if (module != 0) {
+  v7 = LoadLibraryExW(v3 > 7 ? (__int64)v2 : (__int64)&frame + 0x28, 0, 0x1100);
+  *a2 = v7;
+  if (v7 != 0) {
     // never ran
-    v8 = GetModuleHandleExW(1,(unsigned __int64)frame.f_40 > 7 ? frame.f_28 : (__int64)&frame + 0x28,(__int64 *)&frame.f_20);
+    v8 = GetModuleHandleExW(1,(unsigned __int64)frame.f_40 > 7 ? frame.f_28 : (__int64)&frame + 0x28,(__int64)&frame + 0x20);
     v9 = (int)v8;
     if (v9 == 0) {
-      v10 = (unsigned __int64)frame.f_40;
-      v11 = frame.f_28;
-      sub_140006950(&byte_14001c7f0, v10 > 7 ? v11 : (__int64)&frame + 0x28,&byte_14001c7c0, 0, frame.f_20, v11, frame.f_30, frame.f_38, v10, frame.f_48, frame.f_50, frame.f_58);
-      v12 = 0;
+      sub_140006950(&byte_14001c7f0,(unsigned __int64)frame.f_40 > 7 ? frame.f_28 : (__int64)&frame + 0x28,&byte_14001c7c0);
+      v10 = 0;
       goto LABEL_14000dcd6;
     }
     if (dword_1400244c8 != 0) {
@@ -13703,77 +13495,75 @@ LABEL_14000dba6:
       frame.f_60 = 7;
       *(_WORD *)((__int64)&frame + 0x48) = 0;
       sub_14000d8f0(*a2,(void **)&frame.f_48);
-      v13 = frame.f_48;
-      sub_1400068c0(&byte_14001c838,(unsigned __int64)frame.f_60 > 7 ? v13 : (__int64)&frame + 0x48, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, v13, frame.f_50, frame.f_58);
-      v14 = (unsigned __int64)frame.f_60;
-      if (v14 >= 8) {
-        v15 = (struct_144 *)frame.f_48;
-        if (v14 * 2 + 2 < 4096) {
-          v16 = v15;
+      sub_1400068c0(&byte_14001c838,(unsigned __int64)frame.f_60 > 7 ? frame.f_48 : (__int64)&frame + 0x48);
+      v11 = (unsigned __int64)frame.f_60;
+      if (v11 >= 8) {
+        v12 = (void **)frame.f_48;
+        if (v11 * 2 + 2 < 4096) {
+          v13 = v12;
         }
         else {
-          v16 = *(void **)((__int64)v15 - 8);
-          if ((unsigned __int64)v15 - (unsigned __int64)v16 - 8 >= 32) {
+          v13 = (void **)v12[-1];
+          if ((unsigned __int64)v12 - (unsigned __int64)v13 - 8 >= 32) {
             _invalid_parameter_noinfo_noreturn();
             __debugbreak();
-            v16 = (struct_144 *)0x0;
+            v13 = (void **)0x0;
           }
         }
-        sub_140013200(v16);
+        sub_140013200(v13);
       }
     }
-    v12 = 1;
+    v10 = 1;
     goto LABEL_14000dcd6;
   }
 LABEL_14000dbc8:
-  error_code = GetLastError();
-  if ((int)error_code < 1) {
+  v14 = GetLastError();
+  if ((int)v14 < 1) {
     // never ran
-    v18 = (int)error_code;
+    v15 = (int)v14;
   }
   else {
     // never ran
-    v18 = (unsigned int)(unsigned __int16)error_code | 0x80070000U;
+    v15 = (unsigned int)(unsigned __int16)v14 | 0x80070000U;
   }
-  v19 = (unsigned __int64)frame.f_40;
-  v20 = frame.f_28;
-  sub_140006950(&byte_14001c760, v19 > 7 ? v20 : (__int64)&frame + 0x28,(unsigned __int64)v18, 0, frame.f_20, v20, frame.f_30, frame.f_38, v19, frame.f_48, frame.f_50, frame.f_58);
-  v12 = 0;
+  sub_140006950(&byte_14001c760,(unsigned __int64)frame.f_40 > 7 ? frame.f_28 : (__int64)&frame + 0x28,(unsigned __int64)v15);
+  v10 = 0;
 LABEL_14000dcd6:
-  v21 = (unsigned __int64)frame.f_40;
-  if (v21 < 8) {
-    return v12;
+  v16 = (unsigned __int64)frame.f_40;
+  if (v16 < 8) {
+    return v10;
   }
-  v22 = (struct_144 *)frame.f_28;
-  if (v21 * 2 + 2 < 4096) {
+  v17 = (struct_144 *)frame.f_28;
+  if (v16 * 2 + 2 < 4096) {
     // never ran
-    v23 = v22;
+    v18 = v17;
   }
   else {
     // never ran
-    v23 = *(void **)((__int64)v22 - 8);
-    if ((unsigned __int64)v22 - (unsigned __int64)v23 - 8 >= 32) {
+    v18 = *(void **)((__int64)v17 - 8);
+    if ((unsigned __int64)v17 - (unsigned __int64)v18 - 8 >= 32) {
       _invalid_parameter_noinfo_noreturn();
       __debugbreak();
-      v23 = (struct_144 *)0x0;
+      v18 = (struct_144 *)0x0;
     }
   }
-  sub_140013200(v23);
-  return v12;
+  sub_140013200(v18);
+  return v10;
 }
 
 // function at 0x11520, read from the machine it runs on
 
-void sub_140011520(_QWORD a1, _QWORD a2, _QWORD a3, double a4)
+void sub_140011520(void)
 {
   unsigned __int64 v1;
   void **v2;
   void **v3;
   void *var_58 [11];
 
+  // it gives the function at 0x140006950 as many arguments as the text before them asks for, the way printf counts them
   // when an exception passes through it, what it destroys is not written
   var_58[8] = (void *)(qword_140023020 ^ (__int64)var_58);
-  sub_140007c80(var_58 + 4, a2, a3, a4);
+  sub_140007c80(var_58 + 4);
   sub_140006950(&byte_14001d810);
   sub_140006950(&byte_14001c584);
   sub_140006950(&byte_14001d8b0,(unsigned __int64)var_58[7] > 7 ? (__int64)var_58[4] : (__int64)var_58 + 0x20,&byte_14001c1b0);
@@ -13981,12 +13771,12 @@ __int64 sub_140013414(unsigned __int8 a1, unsigned __int8 a2)
 
 __int64 sub_1400138c0(_QWORD a1)
 {
-  __int64 process;
+  __int64 v1;
 
   SetUnhandledExceptionFilter(0);
   UnhandledExceptionFilter(a1);
-  process = GetCurrentProcess();
-  return TerminateProcess(process, 0xc0000409LL);
+  v1 = GetCurrentProcess();
+  return TerminateProcess(v1, 0xc0000409LL);
 }
 
 // function at 0x13900, read from the machine it runs on
@@ -14039,11 +13829,11 @@ __int64 sub_1400139d4(struct_183 *a1)
   v7 = 0;
   while (true) {
     // never ran
-    v8 = RtlLookupFunctionEntry(v3, auStack_res8, 0, 0, v4, v5, v6);
+    v8 = RtlLookupFunctionEntry(v3, auStack_res8, 0, 0, v4, v5, v6, 0LL);
     if (v8 == 0) {
       break;
     }
-    v9 = RtlVirtualUnwind(0, auStack_res8[0], v3, v8, a1, v1, v2);
+    v9 = RtlVirtualUnwind(0, auStack_res8[0], v3, v8, a1, v1, v2, 0LL);
     if (v7 + 1 >= 2) {
       return v9;
     }
@@ -14124,27 +13914,27 @@ __int64 sub_140013c10(int a1)
 
 __int64 sub_140013d64(void)
 {
-  struct_186 *module;
+  struct_186 *v1;
   int v2;
 
-  module = (struct_186 *)GetModuleHandleW(0);
-  if (module != (struct_186 *)0x0) {
+  v1 = (struct_186 *)GetModuleHandleW(0);
+  if (v1 != (struct_186 *)0x0) {
     // never ran
-    if (module->f_0 == 23117) {
-      v2 = module->f_3c;
-      if (*(int *)(v2 + (__int64)module) == 17744) {
-        if (*(_WORD *)(v2 + (__int64)module + 24) == 523) {
-          if (*(_DWORD *)(v2 + (__int64)module + 132) >= 15) {
-            if (*(int *)(v2 + (__int64)module + 248) != 0) {
+    if (v1->f_0 == 23117) {
+      v2 = v1->f_3c;
+      if (*(int *)(v2 + (__int64)v1) == 17744) {
+        if (*(_WORD *)(v2 + (__int64)v1 + 24) == 523) {
+          if (*(_DWORD *)(v2 + (__int64)v1 + 132) >= 15) {
+            if (*(int *)(v2 + (__int64)v1 + 248) != 0) {
               return 513;
             }
           }
         }
-        module = (struct_186 *)0x200;
+        v1 = (struct_186 *)0x200;
       }
     }
   }
-  return (unsigned __int64)module & 0xffffffffffffff00ULL | (unsigned __int64)0;
+  return (unsigned __int64)v1 & 0xffffffffffffff00ULL | (unsigned __int64)0;
 }
 
 // function at 0x13dd0, read from the machine it runs on
@@ -14347,7 +14137,6 @@ struct_194 * sub_14001570c(void)
   }
   v1 = GetLastError();
   v2 = sub_1400179dc(dword_140023050);
-  SECOND_GIVEN();
   if ((__int64)v2 == -1) {
     v2 = (struct_194 *)0x0;
   }
@@ -14386,15 +14175,15 @@ LABEL_1400157a8:
 
 __int64 sub_1400157cc(void)
 {
-  __int64 error;
+  __int64 v1;
   __int64 v2;
 
   if (dword_140023050 == -1) {
     return 0;
   }
-  error = GetLastError();
+  v1 = GetLastError();
   v2 = sub_1400179dc(dword_140023050);
-  SetLastError((unsigned __int64)(unsigned int)error);
+  SetLastError((unsigned __int64)(unsigned int)v1);
   return v2 == -1 ? 0 : v2;
 }
 
@@ -14441,10 +14230,10 @@ __int64 sub_140017994(unsigned int a1)
   unsigned int v3;
   __int64 v4;
   unsigned __int16 *v5;
-  __int64 error_code;
-  int comparison;
+  __int64 v6;
+  int v7;
   __int64 v8;
-  __int64 procedure_address;
+  __int64 v9;
 
   v1 = unk_140024450;
   if (v1 == -1) {
@@ -14466,11 +14255,11 @@ __int64 sub_140017994(unsigned int a1)
         if (v4 != 0) {
           break;
         }
-        error_code = GetLastError();
-        if ((int)error_code == 87) {
+        v6 = GetLastError();
+        if ((int)v6 == 87) {
           // never ran
-          comparison = wcsncmp(v5,(_WORD *)&word_14001b8f0, 7);
-          if (comparison != 0) {
+          v7 = wcsncmp(v5,(_WORD *)&word_14001b8f0, 7);
+          if (v7 != 0) {
             v4 = LoadLibraryExW(v5, 0, 0);
             if (v4 != 0) {
               goto LABEL_1400178e5;
@@ -14494,19 +14283,19 @@ LABEL_1400178d9:
       v2++;
       continue;
 LABEL_140017905:
-      procedure_address = GetProcAddress(v4,&byte_14001b920);
-      if (procedure_address == 0) {
+      v9 = GetProcAddress(v4,&byte_14001b920);
+      if (v9 == 0) {
         // never ran
         _InterlockedExchange64((__int64 *)&unk_140024450,-1);
-        procedure_address = 0;
+        v9 = 0;
       }
       else {
-        _InterlockedExchange64((__int64 *)&unk_140024450, procedure_address);
+        _InterlockedExchange64((__int64 *)&unk_140024450, v9);
       }
-      if (procedure_address == 0) {
+      if (v9 == 0) {
         return TlsFree((unsigned __int64)a1);
       }
-      return (*(code *)procedure_address)((unsigned __int64)a1);
+      return (*(code *)v9)((unsigned __int64)a1);
     }
     goto LABEL_1400178e5;
   }
@@ -14525,10 +14314,10 @@ __int64 sub_1400179dc(unsigned int a1)
   unsigned int v3;
   __int64 v4;
   unsigned __int16 *v5;
-  __int64 error_code;
-  int comparison;
+  __int64 v6;
+  int v7;
   __int64 v8;
-  __int64 procedure_address;
+  __int64 v9;
 
   v1 = unk_140024458;
   if (v1 == -1) {
@@ -14550,11 +14339,11 @@ __int64 sub_1400179dc(unsigned int a1)
         if (v4 != 0) {
           break;
         }
-        error_code = GetLastError();
-        if ((int)error_code == 87) {
+        v6 = GetLastError();
+        if ((int)v6 == 87) {
           // never ran
-          comparison = wcsncmp(v5,(_WORD *)&word_14001b8f0, 7);
-          if (comparison != 0) {
+          v7 = wcsncmp(v5,(_WORD *)&word_14001b8f0, 7);
+          if (v7 != 0) {
             v4 = LoadLibraryExW(v5, 0, 0);
             if (v4 != 0) {
               goto LABEL_1400178e5;
@@ -14578,19 +14367,19 @@ LABEL_1400178d9:
       v2++;
       continue;
 LABEL_140017905:
-      procedure_address = GetProcAddress(v4,&byte_14001b930);
-      if (procedure_address == 0) {
+      v9 = GetProcAddress(v4,&byte_14001b930);
+      if (v9 == 0) {
         // never ran
         _InterlockedExchange64((__int64 *)&unk_140024458,-1);
-        procedure_address = 0;
+        v9 = 0;
       }
       else {
-        _InterlockedExchange64((__int64 *)&unk_140024458, procedure_address);
+        _InterlockedExchange64((__int64 *)&unk_140024458, v9);
       }
-      if (procedure_address == 0) {
+      if (v9 == 0) {
         return TlsGetValue((unsigned __int64)a1);
       }
-      return (*(code *)procedure_address)((unsigned __int64)a1);
+      return (*(code *)v9)((unsigned __int64)a1);
     }
     goto LABEL_1400178e5;
   }
@@ -14816,9 +14605,8 @@ __int64 sub_140018ca0(void)
   return v1;
 }
 
-// machine code of X.exe: 212 written of 224
+// machine code of X.exe: 213 written of 224
 //   not written: sub_df20: it depends on a register nobody gives it
-//   not written: sub_e6a0: it depends on what nobody knows
 //   not written: sub_135cc: it depends on what nobody knows
 //   not written: code at +0x1ba0 to +0x1ba5: it ran, and no function that is listed here reaches it
 //   not written: code at +0x1bb0 to +0x1bbf: it ran, and no function that is listed here reaches it

@@ -1,126 +1,8 @@
-#define CloseHandle CloseHandle_of_headers
-#define CreateFileA CreateFileA_of_headers
-#define CreateFileW CreateFileW_of_headers
-#define DecodePointer DecodePointer_of_headers
-#define DeleteCriticalSection DeleteCriticalSection_of_headers
-#define EncodePointer EncodePointer_of_headers
-#define EnterCriticalSection EnterCriticalSection_of_headers
-#define ExitProcess ExitProcess_of_headers
-#define FlushFileBuffers FlushFileBuffers_of_headers
-#define FreeEnvironmentStringsW FreeEnvironmentStringsW_of_headers
-#define GetACP GetACP_of_headers
-#define GetCPInfo GetCPInfo_of_headers
-#define GetConsoleCP GetConsoleCP_of_headers
-#define GetConsoleMode GetConsoleMode_of_headers
-#define GetCurrentProcess GetCurrentProcess_of_headers
-#define GetCurrentProcessId GetCurrentProcessId_of_headers
-#define GetCurrentThreadId GetCurrentThreadId_of_headers
-#define GetEnvironmentStringsW GetEnvironmentStringsW_of_headers
-#define GetLastError GetLastError_of_headers
-#define GetModuleFileNameA GetModuleFileNameA_of_headers
-#define GetModuleFileNameW GetModuleFileNameW_of_headers
-#define GetModuleHandleW GetModuleHandleW_of_headers
-#define GetOEMCP GetOEMCP_of_headers
-#define GetProcAddress GetProcAddress_of_headers
-#define GetProcessHeap GetProcessHeap_of_headers
-#define GetStdHandle GetStdHandle_of_headers
-#define GetStringTypeW GetStringTypeW_of_headers
-#define GetSystemTimeAsFileTime GetSystemTimeAsFileTime_of_headers
-#define HeapAlloc HeapAlloc_of_headers
-#define HeapFree HeapFree_of_headers
-#define HeapReAlloc HeapReAlloc_of_headers
-#define HeapSize HeapSize_of_headers
-#define HttpOpenRequestA HttpOpenRequestA_of_headers
-#define HttpSendRequestA HttpSendRequestA_of_headers
-#define InitializeCriticalSectionAndSpinCount InitializeCriticalSectionAndSpinCount_of_headers
-#define InternetCloseHandle InternetCloseHandle_of_headers
-#define InternetConnectA InternetConnectA_of_headers
-#define InternetOpenA InternetOpenA_of_headers
-#define IsDebuggerPresent IsDebuggerPresent_of_headers
-#define IsProcessorFeaturePresent IsProcessorFeaturePresent_of_headers
-#define IsValidCodePage IsValidCodePage_of_headers
-#define LCMapStringW LCMapStringW_of_headers
-#define LeaveCriticalSection LeaveCriticalSection_of_headers
-#define MultiByteToWideChar MultiByteToWideChar_of_headers
-#define QueryPerformanceCounter QueryPerformanceCounter_of_headers
-#define ReadFile ReadFile_of_headers
-#define SetFilePointerEx SetFilePointerEx_of_headers
-#define SetLastError SetLastError_of_headers
-#define SetUnhandledExceptionFilter SetUnhandledExceptionFilter_of_headers
-#define Sleep Sleep_of_headers
-#define TerminateProcess TerminateProcess_of_headers
-#define TlsAlloc TlsAlloc_of_headers
-#define TlsFree TlsFree_of_headers
-#define TlsGetValue TlsGetValue_of_headers
-#define TlsSetValue TlsSetValue_of_headers
-#define UnhandledExceptionFilter UnhandledExceptionFilter_of_headers
-#define WideCharToMultiByte WideCharToMultiByte_of_headers
-#define WriteConsoleW WriteConsoleW_of_headers
-#define WriteFile WriteFile_of_headers
 #include <intrin.h>
 #include <stdarg.h>
 #include <stdbool.h>
 #include <stdint.h>
 
-#undef CloseHandle
-#undef CreateFileA
-#undef CreateFileW
-#undef DecodePointer
-#undef DeleteCriticalSection
-#undef EncodePointer
-#undef EnterCriticalSection
-#undef ExitProcess
-#undef FlushFileBuffers
-#undef FreeEnvironmentStringsW
-#undef GetACP
-#undef GetCPInfo
-#undef GetConsoleCP
-#undef GetConsoleMode
-#undef GetCurrentProcess
-#undef GetCurrentProcessId
-#undef GetCurrentThreadId
-#undef GetEnvironmentStringsW
-#undef GetLastError
-#undef GetModuleFileNameA
-#undef GetModuleFileNameW
-#undef GetModuleHandleW
-#undef GetOEMCP
-#undef GetProcAddress
-#undef GetProcessHeap
-#undef GetStdHandle
-#undef GetStringTypeW
-#undef GetSystemTimeAsFileTime
-#undef HeapAlloc
-#undef HeapFree
-#undef HeapReAlloc
-#undef HeapSize
-#undef HttpOpenRequestA
-#undef HttpSendRequestA
-#undef InitializeCriticalSectionAndSpinCount
-#undef InternetCloseHandle
-#undef InternetConnectA
-#undef InternetOpenA
-#undef IsDebuggerPresent
-#undef IsProcessorFeaturePresent
-#undef IsValidCodePage
-#undef LCMapStringW
-#undef LeaveCriticalSection
-#undef MultiByteToWideChar
-#undef QueryPerformanceCounter
-#undef ReadFile
-#undef SetFilePointerEx
-#undef SetLastError
-#undef SetUnhandledExceptionFilter
-#undef Sleep
-#undef TerminateProcess
-#undef TlsAlloc
-#undef TlsFree
-#undef TlsGetValue
-#undef TlsSetValue
-#undef UnhandledExceptionFilter
-#undef WideCharToMultiByte
-#undef WriteConsoleW
-#undef WriteFile
 typedef uint8_t _BYTE;
 typedef uint16_t _WORD;
 typedef uint32_t _DWORD;
@@ -956,60 +838,7 @@ struct data_40e1b0 { // next to each other, as in the program
   unsigned __int8 more_410f44[12];
   unsigned __int8 unnamed_410f50[16];
   unsigned __int8 byte_410f60[40]; // its end is not proven
-  void *more_410f88[1];
-  unsigned __int8 more_410f8c[24];
-  void *more_410fa4[2];
-  unsigned __int8 more_410fac[28];
-  void *more_410fc8[1];
-  unsigned __int8 more_410fcc[8];
-  void *more_410fd4[1];
-  unsigned __int8 more_410fd8[24];
-  void *more_410ff0[1];
-  unsigned __int8 more_410ff4[8];
-  void *more_410ffc[1];
-  unsigned __int8 more_411000[24];
-  void *more_411018[1];
-  unsigned __int8 more_41101c[28];
-  void *more_411038[1];
-  unsigned __int8 more_41103c[28];
-  void *more_411058[1];
-  unsigned __int8 more_41105c[28];
-  void *more_411078[1];
-  unsigned __int8 more_41107c[8];
-  void *more_411084[1];
-  unsigned __int8 more_411088[24];
-  void *more_4110a0[1];
-  unsigned __int8 more_4110a4[28];
-  void *more_4110c0[1];
-  unsigned __int8 more_4110c4[28];
-  void *more_4110e0[1];
-  unsigned __int8 more_4110e4[28];
-  void *more_411100[1];
-  unsigned __int8 more_411104[24];
-  void *more_41111c[2];
-  unsigned __int8 more_411124[24];
-  void *more_41113c[2];
-  unsigned __int8 more_411144[28];
-  void *more_411160[1];
-  unsigned __int8 more_411164[28];
-  void *more_411180[1];
-  unsigned __int8 more_411184[28];
-  void *more_4111a0[1];
-  unsigned __int8 more_4111a4[28];
-  void *more_4111c0[1];
-  unsigned __int8 more_4111c4[28];
-  void *more_4111e0[1];
-  unsigned __int8 more_4111e4[28];
-  void *more_411200[1];
-  unsigned __int8 more_411204[28];
-  void *more_411220[1];
-  unsigned __int8 more_411224[28];
-  void *more_411240[1];
-  unsigned __int8 more_411244[28];
-  void *more_411260[1];
-  unsigned __int8 more_411264[24];
-  void *more_41127c[2];
-  unsigned __int8 more_411284[1916];
+  void *more_410f88[670];
 };
 extern struct data_40e1b0 data_40e1b0;
 #define byte_40e1b0 data_40e1b0.byte_40e1b0
@@ -1459,10 +1288,7 @@ struct data_412170 { // next to each other, as in the program
   unsigned __int8 byte_412170[4];
   unsigned __int8 byte_412174[4];
   void *off_412178[1]; // its end is not proven
-  unsigned __int8 more_41217c[4];
-  void *more_412180[1];
-  unsigned __int8 more_412184[628];
-  void *more_4123f8[2];
+  void *more_41217c[161];
   int dword_412400;
   unsigned __int8 unnamed_412404[4];
   unsigned __int8 byte_412408[64];
@@ -1483,20 +1309,7 @@ struct data_412170 { // next to each other, as in the program
   void *more_412b4c[44];
   int dword_412bfc;
   unsigned __int8 byte_412c00[36];
-  void *more_412c24[1];
-  unsigned __int8 more_412c28[12];
-  void *more_412c34[1];
-  unsigned __int8 more_412c38[12];
-  void *more_412c44[1];
-  unsigned __int8 more_412c48[12];
-  void *more_412c54[1];
-  unsigned __int8 more_412c58[12];
-  void *more_412c64[1];
-  unsigned __int8 more_412c68[28];
-  void *more_412c84[1];
-  unsigned __int8 more_412c88[8];
-  void *more_412c90[4];
-  unsigned __int8 more_412ca0[24];
+  void *more_412c24[37];
   int dword_412cb8;
   int dword_412cbc[10];
   unsigned __int8 unnamed_412ce4[12];
@@ -1917,11 +1730,35 @@ __declspec(align(16)) struct data_40e1b0 data_40e1b0 = {
   {77, 0, 77, 0, 47, 0, 100, 0, 100, 0, 47, 0, 121, 0, 121},
   {100, 0, 100, 0, 100, 0, 100, 0, 44, 0, 32, 0, 77, 0, 77, 0, 77, 0, 77, 0, 32, 0, 100, 0, 100, 0, 44, 0, 32, 0, 121, 0, 121, 0, 121, 0, 121},
   {72, 0, 72, 0, 58, 0, 109, 0, 109, 0, 58, 0, 115, 0, 115},
-  {101, 0, 110, 0, 45, 0, 85, 0, 83, 0, 0, 0, 85, 0, 83, 0, 69, 0, 82, 0, 51, 0, 50, 0, 46, 0, 68, 0, 76, 0, 76, 0, 0, 0, 0, 0, 77, 101, 115, 
-  115, 97, 103, 101, 66, 111, 120, 87, 0, 71, 101, 116, 65, 99, 116, 105, 118, 101, 87, 105, 110, 100, 111, 119, 0, 71, 101, 116, 76, 97, 115, 
-  116, 65, 99, 116, 105, 118, 101, 80, 111, 112, 117, 112, 0, 0, 71, 101, 116, 85, 115, 101, 114, 79, 98, 106, 101, 99, 116, 73, 110, 102, 111, 
-  114, 109, 97, 116, 105, 111, 110, 87, 0, 0, 0, 71, 101, 116, 80, 114, 111, 99, 101, 115, 115, 87, 105, 110, 100, 111, 119, 83, 116, 97, 116, 
-  105, 111, 110},
+  "e\000"
+  "n\000"
+  "-\000"
+  "U\000"
+  "S\000"
+  "\000"
+  "\000"
+  "U\000"
+  "S\000"
+  "E\000"
+  "R\000"
+  "3\000"
+  "2\000"
+  ".\000"
+  "D\000"
+  "L\000"
+  "L\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "MessageBoxW\000"
+  "GetActiveWindow\000"
+  "GetLastActivePopup\000"
+  "\000"
+  "GetUserObjectInformationW\000"
+  "\000"
+  "\000"
+  "GetProcessWindowStation",
   {32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 40, 0, 40, 0, 40, 0, 40, 0, 40, 0, 32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 
   32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 32, 0, 72, 0, 16, 0, 16, 0, 16, 0, 16, 0, 16, 0, 16, 0, 16, 0, 
   16, 0, 16, 0, 16, 0, 16, 0, 16, 0, 16, 0, 16, 0, 16, 0, 132, 0, 132, 0, 132, 0, 132, 0, 132, 0, 132, 0, 132, 0, 132, 0, 132, 0, 132, 0, 16, 
@@ -2474,125 +2311,144 @@ __declspec(align(16)) struct data_40e1b0 data_40e1b0 = {
   126, 127},
   {67, 0, 79, 0, 78, 0, 79, 0, 85, 0, 84, 0, 36, 0, 0, 0, 65, 0, 0, 0, 23},
   {(void *)sub_4089d4},
-  {101, 43, 48, 48, 48, 0, 0, 0, 49, 35, 83, 78, 65, 78, 0, 0, 49, 35, 73, 78, 68, 0, 0, 0, 49, 35, 73, 78, 70, 0, 0, 0, 49, 35, 81, 78, 65, 78, 
-  0, 0, 77, 111, 122, 105, 108, 108, 97, 47, 53, 46, 48, 32, 40, 87, 105, 110, 100, 111, 119, 115, 32, 78, 84, 32, 54, 46, 49, 59, 32, 87, 79, 
-  87, 54, 52, 41, 32, 75, 69, 89, 0, 91, 33, 93, 32, 67, 111, 117, 108, 100, 32, 110, 111, 116, 32, 111, 112, 101, 110, 32, 105, 110, 116, 101, 
-  114, 110, 101, 116, 32, 115, 101, 115, 115, 105, 111, 110, 46, 10, 0, 0, 0, 108, 111, 99, 97, 108, 104, 111, 115, 116, 0, 0, 0, 91, 33, 93, 
-  32, 67, 111, 117, 108, 100, 32, 110, 111, 116, 32, 99, 111, 110, 110, 101, 99, 116, 32, 116, 111, 32, 115, 101, 114, 118, 101, 114, 58, 32, 
-  37, 115, 10},
-  {47, 0, 0, 0, 80, 79, 83, 84, 0, 0, 0, 0, 91, 33, 93, 32, 67, 111, 117, 108, 100, 32, 110, 111, 116, 32, 111, 112, 101, 110, 32, 105, 110, 
-  116, 101, 114, 110, 101, 116, 32, 114, 101, 113, 117, 101, 115, 116, 46, 10, 0, 0, 0, 91, 33, 93, 32, 69, 114, 114, 111, 114, 32, 115, 101, 
-  110, 100, 105, 110, 103, 32, 107, 101, 121, 32, 100, 97, 116, 97, 46, 10, 0, 0, 0, 0, 107, 101, 121, 46, 116, 120, 116, 0, 91, 33, 93, 32, 
-  67, 111, 117, 108, 100, 32, 110, 111, 116, 32, 111, 112, 101, 110, 32, 107, 101, 121, 32, 102, 105, 108, 101, 58, 32, 37, 115, 10, 0, 0, 0, 
-  0, 102, 108, 97, 114, 101, 98, 101, 97, 114, 115, 116, 97, 114, 101, 0, 0, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 
-  111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 
-  85, 86, 87, 88, 89, 90, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 43, 47, 0, 0, 0, 0, 0, 0, 0, 0, 72},
+  "e+000\000"
+  "\000"
+  "\000"
+  "1#SNAN\000"
+  "\000"
+  "1#IND\000"
+  "\000"
+  "\000"
+  "1#INF\000"
+  "\000"
+  "\000"
+  "1#QNAN\000"
+  "\000"
+  "Mozilla/5.0 (Windows NT 6.1; WOW64) KEY\000"
+  "[!] Could not open internet session.\n\000"
+  "\000"
+  "\000"
+  "localhost\000"
+  "\000"
+  "\000"
+  "[!] Could not connect to server: %s\n",
+  "/\000"
+  "\000"
+  "\000"
+  "POST\000"
+  "\000"
+  "\000"
+  "\000"
+  "[!] Could not open internet request.\n\000"
+  "\000"
+  "\000"
+  "[!] Error sending key data.\n\000"
+  "\000"
+  "\000"
+  "\000"
+  "key.txt\000"
+  "[!] Could not open key file: %s\n\000"
+  "\000"
+  "\000"
+  "\000"
+  "flarebearstare\000"
+  "\000"
+  "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "H",
   {(void *)&dword_412000, "0*"},
   {3},
   {48, 42, 0, 0, 80, 87, 0, 0, 32, 121},
   {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 212, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_401515},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 204, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_401642, (void *)sub_401656},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 216, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_402e8b},
-  {254, 255, 255, 255},
-  {(void *)sub_402e97},
-  {254, 255, 255, 255, 0, 0, 0, 0, 216, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_402fc5},
-  {254, 255, 255, 255},
-  {(void *)sub_402fd4},
-  {254, 255, 255, 255, 0, 0, 0, 0, 196, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_40334a},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 124, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_403633},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 208, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_404241},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 204, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_4043d5},
-  {0},
-  {(void *)sub_40439f},
-  {254, 255, 255, 255, 0, 0, 0, 0, 216, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_40450c},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 212, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_4049ef},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 212, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_404d97},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 208, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_404f12},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 216, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_405649, (void *)sub_40565c},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 216, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_405832, (void *)sub_405836},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 212, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_4058c1},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 188, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_405b45},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 212, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_40632f},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 204, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_4063ff},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 208, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_4064e7},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 200, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_407803},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 208, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_4082d1},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 216, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_40844b},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 216, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_4087e5},
-  {0, 0, 0, 0, 254, 255, 255, 255, 0, 0, 0, 0, 216, 255, 255, 255, 0, 0, 0, 0, 254, 255, 255, 255},
-  {(void *)sub_40c4a1, (void *)sub_40c4bd},
-  {192, 18, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 252, 19, 1, 0, 0, 208, 0, 0, 188, 19, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 108, 20, 1, 0, 252, 208, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 212, 19, 1, 0, 226, 19, 1, 0, 238, 19, 1, 0, 160, 24, 1, 0, 144, 24, 1, 0, 120, 20, 
-  1, 0, 138, 20, 1, 0, 158, 20, 1, 0, 186, 20, 1, 0, 198, 20, 1, 0, 214, 20, 1, 0, 230, 20, 1, 0, 254, 20, 1, 0, 22, 21, 1, 0, 38, 21, 1, 0, 
-  54, 21, 1, 0, 76, 21, 1, 0, 90, 21, 1, 0, 112, 21, 1, 0, 130, 21, 1, 0, 152, 21, 1, 0, 174, 21, 1, 0, 192, 21, 1, 0, 208, 21, 1, 0, 222, 21, 
-  1, 0, 246, 21, 1, 0, 8, 22, 1, 0, 30, 22, 1, 0, 42, 22, 1, 0, 64, 22, 1, 0, 90, 22, 1, 0, 112, 22, 1, 0, 138, 22, 1, 0, 164, 22, 1, 0, 190, 
-  22, 1, 0, 218, 22, 1, 0, 248, 22, 1, 0, 32, 23, 1, 0, 40, 23, 1, 0, 60, 23, 1, 0, 80, 23, 1, 0, 92, 23, 1, 0, 106, 23, 1, 0, 120, 23, 1, 0, 
-  130, 23, 1, 0, 150, 23, 1, 0, 162, 23, 1, 0, 180, 23, 1, 0, 190, 23, 1, 0, 202, 23, 1, 0, 214, 23, 1, 0, 226, 23, 1, 0, 244, 23, 1, 0, 10, 
-  24, 1, 0, 30, 24, 1, 0, 46, 24, 1, 0, 64, 24, 1, 0, 78, 24, 1, 0, 96, 24, 1, 0, 116, 24, 1, 0, 128, 24, 1, 0, 176, 24, 1, 0, 0, 0, 0, 0, 70, 
-  20, 1, 0, 50, 20, 1, 0, 30, 20, 1, 0, 10, 20, 1, 0, 86, 20, 1, 0, 0, 0, 0, 0, 136, 0, 67, 114, 101, 97, 116, 101, 70, 105, 108, 101, 65, 0, 
-  192, 3, 82, 101, 97, 100, 70, 105, 108, 101, 0, 0, 82, 0, 67, 108, 111, 115, 101, 72, 97, 110, 100, 108, 101, 0, 75, 69, 82, 78, 69, 76, 51, 
-  50, 46, 100, 108, 108, 0, 0, 113, 0, 73, 110, 116, 101, 114, 110, 101, 116, 67, 111, 110, 110, 101, 99, 116, 65, 0, 0, 87, 0, 72, 116, 116, 
-  112, 79, 112, 101, 110, 82, 101, 113, 117, 101, 115, 116, 65, 0, 0, 91, 0, 72, 116, 116, 112, 83, 101, 110, 100, 82, 101, 113, 117, 101, 115, 
-  116, 65, 0, 0, 151, 0, 73, 110, 116, 101, 114, 110, 101, 116, 79, 112, 101, 110, 65, 0, 107, 0, 73, 110, 116, 101, 114, 110, 101, 116, 67, 
-  108, 111, 115, 101, 72, 97, 110, 100, 108, 101, 0, 87, 73, 78, 73, 78, 69, 84, 46, 100, 108, 108, 0, 134, 1, 71, 101, 116, 67, 111, 109, 109, 
-  97, 110, 100, 76, 105, 110, 101, 65, 0, 0, 3, 73, 115, 68, 101, 98, 117, 103, 103, 101, 114, 80, 114, 101, 115, 101, 110, 116, 0, 4, 3, 73, 
-  115, 80, 114, 111, 99, 101, 115, 115, 111, 114, 70, 101, 97, 116, 117, 114, 101, 80, 114, 101, 115, 101, 110, 116, 0, 203, 2, 72, 101, 97, 
-  112, 65, 108, 108, 111, 99, 0, 234, 0, 69, 110, 99, 111, 100, 101, 80, 111, 105, 110, 116, 101, 114, 0, 202, 0, 68, 101, 99, 111, 100, 101, 
-  80, 111, 105, 110, 116, 101, 114, 0, 238, 0, 69, 110, 116, 101, 114, 67, 114, 105, 116, 105, 99, 97, 108, 83, 101, 99, 116, 105, 111, 110, 0, 
-  0, 57, 3, 76, 101, 97, 118, 101, 67, 114, 105, 116, 105, 99, 97, 108, 83, 101, 99, 116, 105, 111, 110, 0, 0, 2, 2, 71, 101, 116, 76, 97, 115, 
-  116, 69, 114, 114, 111, 114, 0, 0, 115, 4, 83, 101, 116, 76, 97, 115, 116, 69, 114, 114, 111, 114, 0, 0, 197, 1, 71, 101, 116, 67, 117, 114, 
-  114, 101, 110, 116, 84, 104, 114, 101, 97, 100, 73, 100, 0, 0, 25, 1, 69, 120, 105, 116, 80, 114, 111, 99, 101, 115, 115, 0, 23, 2, 71, 101, 
-  116, 77, 111, 100, 117, 108, 101, 72, 97, 110, 100, 108, 101, 69, 120, 87, 0, 0, 69, 2, 71, 101, 116, 80, 114, 111, 99, 65, 100, 100, 114, 
-  101, 115, 115, 0, 0, 103, 3, 77, 117, 108, 116, 105, 66, 121, 116, 101, 84, 111, 87, 105, 100, 101, 67, 104, 97, 114, 0, 17, 5, 87, 105, 100, 
-  101, 67, 104, 97, 114, 84, 111, 77, 117, 108, 116, 105, 66, 121, 116, 101, 0, 74, 2, 71, 101, 116, 80, 114, 111, 99, 101, 115, 115, 72, 101, 
-  97, 112, 0, 0, 100, 2, 71, 101, 116, 83, 116, 100, 72, 97, 110, 100, 108, 101, 0, 0, 243, 1, 71, 101, 116, 70, 105, 108, 101, 84, 121, 112, 
-  101, 0, 209, 0, 68, 101, 108, 101, 116, 101, 67, 114, 105, 116, 105, 99, 97, 108, 83, 101, 99, 116, 105, 111, 110, 0, 99, 2, 71, 101, 116, 
-  83, 116, 97, 114, 116, 117, 112, 73, 110, 102, 111, 87, 0, 19, 2, 71, 101, 116, 77, 111, 100, 117, 108, 101, 70, 105, 108, 101, 78, 97, 109, 
-  101, 65, 0, 0, 37, 5, 87, 114, 105, 116, 101, 70, 105, 108, 101, 0, 20, 2, 71, 101, 116, 77, 111, 100, 117, 108, 101, 70, 105, 108, 101, 78, 
-  97, 109, 101, 87, 0, 0, 167, 3, 81, 117, 101, 114, 121, 80, 101, 114, 102, 111, 114, 109, 97, 110, 99, 101, 67, 111, 117, 110, 116, 101, 114, 
-  0, 193, 1, 71, 101, 116, 67, 117, 114, 114, 101, 110, 116, 80, 114, 111, 99, 101, 115, 115, 73, 100, 0, 121, 2, 71, 101, 116, 83, 121, 115, 
-  116, 101, 109, 84, 105, 109, 101, 65, 115, 70, 105, 108, 101, 84, 105, 109, 101, 0, 218, 1, 71, 101, 116, 69, 110, 118, 105, 114, 111, 110, 
-  109, 101, 110, 116, 83, 116, 114, 105, 110, 103, 115, 87, 0, 0, 97, 1, 70, 114, 101, 101, 69, 110, 118, 105, 114, 111, 110, 109, 101, 110, 
-  116, 83, 116, 114, 105, 110, 103, 115, 87, 0, 211, 4, 85, 110, 104, 97, 110, 100, 108, 101, 100, 69, 120, 99, 101, 112, 116, 105, 111, 110, 
-  70, 105, 108, 116, 101, 114, 0, 0, 165, 4, 83, 101, 116, 85, 110, 104, 97, 110, 100, 108, 101, 100, 69, 120, 99, 101, 112, 116, 105, 111, 
-  110, 70, 105, 108, 116, 101, 114, 0, 227, 2, 73, 110, 105, 116, 105, 97, 108, 105, 122, 101, 67, 114, 105, 116, 105, 99, 97, 108, 83, 101, 
-  99, 116, 105, 111, 110, 65, 110, 100, 83, 112, 105, 110, 67, 111, 117, 110, 116, 0, 178, 4, 83, 108, 101, 101, 112, 0, 192, 1, 71, 101, 116, 
-  67, 117, 114, 114, 101, 110, 116, 80, 114, 111, 99, 101, 115, 115, 0, 192, 4, 84, 101, 114, 109, 105, 110, 97, 116, 101, 80, 114, 111, 99, 
-  101, 115, 115, 0, 0, 197, 4, 84, 108, 115, 65, 108, 108, 111, 99, 0, 0, 199, 4, 84, 108, 115, 71, 101, 116, 86, 97, 108, 117, 101, 0, 200, 4, 
-  84, 108, 115, 83, 101, 116, 86, 97, 108, 117, 101, 0, 198, 4, 84, 108, 115, 70, 114, 101, 101, 0, 24, 2, 71, 101, 116, 77, 111, 100, 117, 
-  108, 101, 72, 97, 110, 100, 108, 101, 87, 0, 0, 207, 2, 72, 101, 97, 112, 70, 114, 101, 101, 0, 0, 10, 3, 73, 115, 86, 97, 108, 105, 100, 67, 
-  111, 100, 101, 80, 97, 103, 101, 0, 104, 1, 71, 101, 116, 65, 67, 80, 0, 0, 55, 2, 71, 101, 116, 79, 69, 77, 67, 80, 0, 0, 114, 1, 71, 101, 
-  116, 67, 80, 73, 110, 102, 111, 0, 24, 4, 82, 116, 108, 85, 110, 119, 105, 110, 100, 0, 62, 3, 76, 111, 97, 100, 76, 105, 98, 114, 97, 114, 
-  121, 69, 120, 87, 0, 0, 138, 3, 79, 117, 116, 112, 117, 116, 68, 101, 98, 117, 103, 83, 116, 114, 105, 110, 103, 87, 0, 0, 87, 1, 70, 108, 
-  117, 115, 104, 70, 105, 108, 101, 66, 117, 102, 102, 101, 114, 115, 0, 0, 154, 1, 71, 101, 116, 67, 111, 110, 115, 111, 108, 101, 67, 80, 0, 
-  0, 172, 1, 71, 101, 116, 67, 111, 110, 115, 111, 108, 101, 77, 111, 100, 101, 0, 0, 210, 2, 72, 101, 97, 112, 82, 101, 65, 108, 108, 111, 99, 
-  0, 105, 2, 71, 101, 116, 83, 116, 114, 105, 110, 103, 84, 121, 112, 101, 87, 0, 0, 103, 4, 83, 101, 116, 70, 105, 108, 101, 80, 111, 105, 
-  110, 116, 101, 114, 69, 120, 0, 0, 212, 2, 72, 101, 97, 112, 83, 105, 122, 101, 0, 0, 45, 3, 76, 67, 77, 97, 112, 83, 116, 114, 105, 110, 
-  103, 87, 0, 0, 135, 4, 83, 101, 116, 83, 116, 100, 72, 97, 110, 100, 108, 101, 0, 0, 36, 5, 87, 114, 105, 116, 101, 67, 111, 110, 115, 111, 
-  108, 101, 87, 0, 143, 0, 67, 114, 101, 97, 116, 101, 70, 105, 108, 101, 87},
+  {(void *)sub_401515, 0, (void *)0xfffffffeULL, 0, (void *)0xffffffccULL, 0, (void *)0xfffffffeULL, (void *)sub_401642, (void *)sub_401656, 0, 
+  (void *)0xfffffffeULL, 0, (void *)0xffffffd8ULL, 0, (void *)0xfffffffeULL, 0, (void *)sub_402e8b, (void *)0xfffffffeULL, 0, 
+  (void *)sub_402e97, (void *)0xfffffffeULL, 0, (void *)0xffffffd8ULL, 0, (void *)0xfffffffeULL, 0, (void *)sub_402fc5, (void *)0xfffffffeULL, 
+  0, (void *)sub_402fd4, (void *)0xfffffffeULL, 0, (void *)0xffffffc4ULL, 0, (void *)0xfffffffeULL, 0, (void *)sub_40334a, 0, 
+  (void *)0xfffffffeULL, 0, (void *)0xffffff7cULL, 0, (void *)0xfffffffeULL, 0, (void *)sub_403633, 0, (void *)0xfffffffeULL, 0, 
+  (void *)0xffffffd0ULL, 0, (void *)0xfffffffeULL, 0, (void *)sub_404241, 0, (void *)0xfffffffeULL, 0, (void *)0xffffffccULL, 0, 
+  (void *)0xfffffffeULL, 0, (void *)sub_4043d5, 0, 0, (void *)sub_40439f, (void *)0xfffffffeULL, 0, (void *)0xffffffd8ULL, 0, 
+  (void *)0xfffffffeULL, 0, (void *)sub_40450c, 0, (void *)0xfffffffeULL, 0, (void *)0xffffffd4ULL, 0, (void *)0xfffffffeULL, 0, 
+  (void *)sub_4049ef, 0, (void *)0xfffffffeULL, 0, (void *)0xffffffd4ULL, 0, (void *)0xfffffffeULL, 0, (void *)sub_404d97, 0, 
+  (void *)0xfffffffeULL, 0, (void *)0xffffffd0ULL, 0, (void *)0xfffffffeULL, 0, (void *)sub_404f12, 0, (void *)0xfffffffeULL, 0, 
+  (void *)0xffffffd8ULL, 0, (void *)0xfffffffeULL, (void *)sub_405649, (void *)sub_40565c, 0, (void *)0xfffffffeULL, 0, (void *)0xffffffd8ULL, 
+  0, (void *)0xfffffffeULL, (void *)sub_405832, (void *)sub_405836, 0, (void *)0xfffffffeULL, 0, (void *)0xffffffd4ULL, 0, 
+  (void *)0xfffffffeULL, 0, (void *)sub_4058c1, 0, (void *)0xfffffffeULL, 0, (void *)0xffffffbcULL, 0, (void *)0xfffffffeULL, 0, 
+  (void *)sub_405b45, 0, (void *)0xfffffffeULL, 0, (void *)0xffffffd4ULL, 0, (void *)0xfffffffeULL, 0, (void *)sub_40632f, 0, 
+  (void *)0xfffffffeULL, 0, (void *)0xffffffccULL, 0, (void *)0xfffffffeULL, 0, (void *)sub_4063ff, 0, (void *)0xfffffffeULL, 0, 
+  (void *)0xffffffd0ULL, 0, (void *)0xfffffffeULL, 0, (void *)sub_4064e7, 0, (void *)0xfffffffeULL, 0, (void *)0xffffffc8ULL, 0, 
+  (void *)0xfffffffeULL, 0, (void *)sub_407803, 0, (void *)0xfffffffeULL, 0, (void *)0xffffffd0ULL, 0, (void *)0xfffffffeULL, 0, 
+  (void *)sub_4082d1, 0, (void *)0xfffffffeULL, 0, (void *)0xffffffd8ULL, 0, (void *)0xfffffffeULL, 0, (void *)sub_40844b, 0, 
+  (void *)0xfffffffeULL, 0, (void *)0xffffffd8ULL, 0, (void *)0xfffffffeULL, 0, (void *)sub_4087e5, 0, (void *)0xfffffffeULL, 0, 
+  (void *)0xffffffd8ULL, 0, (void *)0xfffffffeULL, (void *)sub_40c4a1, (void *)sub_40c4bd, (void *)0x112c0ULL, 0, 0, (void *)0x113fcULL, 
+  (void *)0xd000ULL, (void *)0x113bcULL, 0, 0, (void *)0x1146cULL, (void *)0xd0fcULL, 0, 0, 0, 0, 0, (void *)0x113d4ULL, (void *)0x113e2ULL, 
+  (void *)0x113eeULL, (void *)0x118a0ULL, (void *)0x11890ULL, (void *)0x11478ULL, (void *)0x1148aULL, (void *)0x1149eULL, (void *)0x114baULL, 
+  (void *)0x114c6ULL, (void *)0x114d6ULL, (void *)0x114e6ULL, (void *)0x114feULL, (void *)0x11516ULL, (void *)0x11526ULL, (void *)0x11536ULL, 
+  (void *)0x1154cULL, (void *)0x1155aULL, (void *)0x11570ULL, (void *)0x11582ULL, (void *)0x11598ULL, (void *)0x115aeULL, (void *)0x115c0ULL, 
+  (void *)0x115d0ULL, (void *)0x115deULL, (void *)0x115f6ULL, (void *)0x11608ULL, (void *)0x1161eULL, (void *)0x1162aULL, (void *)0x11640ULL, 
+  (void *)0x1165aULL, (void *)0x11670ULL, (void *)0x1168aULL, (void *)0x116a4ULL, (void *)0x116beULL, (void *)0x116daULL, (void *)0x116f8ULL, 
+  (void *)0x11720ULL, (void *)0x11728ULL, (void *)0x1173cULL, (void *)0x11750ULL, (void *)0x1175cULL, (void *)0x1176aULL, (void *)0x11778ULL, 
+  (void *)0x11782ULL, (void *)0x11796ULL, (void *)0x117a2ULL, (void *)0x117b4ULL, (void *)0x117beULL, (void *)0x117caULL, (void *)0x117d6ULL, 
+  (void *)0x117e2ULL, (void *)0x117f4ULL, (void *)0x1180aULL, (void *)0x1181eULL, (void *)0x1182eULL, (void *)0x11840ULL, (void *)0x1184eULL, 
+  (void *)0x11860ULL, (void *)0x11874ULL, (void *)0x11880ULL, (void *)0x118b0ULL, 0, (void *)0x11446ULL, (void *)0x11432ULL, 
+  (void *)0x1141eULL, (void *)0x1140aULL, (void *)0x11456ULL, 0, (void *)0x72430088ULL, (void *)0x65746165ULL, (void *)0x656c6946ULL, 
+  (void *)0x3c00041ULL, (void *)0x64616552ULL, (void *)0x656c6946ULL, (void *)0x520000ULL, (void *)0x736f6c43ULL, (void *)0x6e614865ULL, 
+  (void *)0x656c64ULL, (void *)0x4e52454bULL, (void *)0x32334c45ULL, (void *)0x6c6c642eULL, (void *)0x710000ULL, (void *)0x65746e49ULL, 
+  (void *)0x74656e72ULL, (void *)0x6e6e6f43ULL, (void *)0x41746365ULL, (void *)0x570000ULL, (void *)0x70747448ULL, (void *)0x6e65704fULL, 
+  (void *)0x75716552ULL, (void *)0x41747365ULL, (void *)0x5b0000ULL, (void *)0x70747448ULL, (void *)0x646e6553ULL, (void *)0x75716552ULL, 
+  (void *)0x41747365ULL, (void *)0x970000ULL, (void *)0x65746e49ULL, (void *)0x74656e72ULL, (void *)0x6e65704fULL, (void *)0x6b0041ULL, 
+  (void *)0x65746e49ULL, (void *)0x74656e72ULL, (void *)0x736f6c43ULL, (void *)0x6e614865ULL, (void *)0x656c64ULL, (void *)0x494e4957ULL, 
+  (void *)0x2e54454eULL, (void *)0x6c6c64ULL, (void *)0x65470186ULL, (void *)0x6d6f4374ULL, (void *)0x646e616dULL, (void *)0x656e694cULL, 
+  (void *)0x3000041ULL, (void *)0x65447349ULL, (void *)0x67677562ULL, (void *)0x72507265ULL, (void *)0x6e657365ULL, (void *)0x3040074ULL, 
+  (void *)0x72507349ULL, (void *)0x7365636fULL, (void *)0x46726f73ULL, (void *)0x75746165ULL, (void *)0x72506572ULL, (void *)0x6e657365ULL, 
+  (void *)0x2cb0074ULL, (void *)0x70616548ULL, (void *)0x6f6c6c41ULL, (void *)0xea0063ULL, (void *)0x6f636e45ULL, (void *)0x6f506564ULL, 
+  (void *)0x65746e69ULL, (void *)0xca0072ULL, (void *)0x6f636544ULL, (void *)0x6f506564ULL, (void *)0x65746e69ULL, (void *)0xee0072ULL, 
+  (void *)0x65746e45ULL, (void *)0x69724372ULL, (void *)0x61636974ULL, (void *)0x6365536cULL, (void *)0x6e6f6974ULL, (void *)0x3390000ULL, 
+  (void *)0x7661654cULL, (void *)0x69724365ULL, (void *)0x61636974ULL, (void *)0x6365536cULL, (void *)0x6e6f6974ULL, (void *)0x2020000ULL, 
+  (void *)0x4c746547ULL, (void *)0x45747361ULL, (void *)0x726f7272ULL, (void *)0x4730000ULL, (void *)0x4c746553ULL, (void *)0x45747361ULL, 
+  (void *)0x726f7272ULL, (void *)0x1c50000ULL, (void *)0x43746547ULL, (void *)0x65727275ULL, (void *)0x6854746eULL, (void *)0x64616572ULL, 
+  (void *)0x6449ULL, (void *)0x78450119ULL, (void *)0x72507469ULL, (void *)0x7365636fULL, (void *)0x2170073ULL, (void *)0x4d746547ULL, 
+  (void *)0x6c75646fULL, (void *)0x6e614865ULL, (void *)0x45656c64ULL, (void *)0x5778ULL, (void *)0x65470245ULL, (void *)0x6f725074ULL, 
+  (void *)0x64644163ULL, (void *)0x73736572ULL, (void *)0x3670000ULL, (void *)0x746c754dULL, (void *)0x74794269ULL, (void *)0x576f5465ULL, 
+  (void *)0x43656469ULL, (void *)0x726168ULL, (void *)0x69570511ULL, (void *)0x68436564ULL, (void *)0x6f547261ULL, (void *)0x746c754dULL, 
+  (void *)0x74794269ULL, (void *)0x24a0065ULL, (void *)0x50746547ULL, (void *)0x65636f72ULL, (void *)0x65487373ULL, (void *)0x7061ULL, 
+  (void *)0x65470264ULL, (void *)0x64745374ULL, (void *)0x646e6148ULL, (void *)0x656cULL, (void *)0x654701f3ULL, (void *)0x6c694674ULL, 
+  (void *)0x70795465ULL, (void *)0xd10065ULL, (void *)0x656c6544ULL, (void *)0x72436574ULL, (void *)0x63697469ULL, (void *)0x65536c61ULL, 
+  (void *)0x6f697463ULL, (void *)0x263006eULL, (void *)0x53746547ULL, (void *)0x74726174ULL, (void *)0x6e497075ULL, (void *)0x576f66ULL, 
+  (void *)0x65470213ULL, (void *)0x646f4d74ULL, (void *)0x46656c75ULL, (void *)0x4e656c69ULL, (void *)0x41656d61ULL, (void *)0x5250000ULL, 
+  (void *)0x74697257ULL, (void *)0x6c694665ULL, (void *)0x2140065ULL, (void *)0x4d746547ULL, (void *)0x6c75646fULL, (void *)0x6c694665ULL, 
+  (void *)0x6d614e65ULL, (void *)0x5765ULL, (void *)0x755103a7ULL, (void *)0x50797265ULL, (void *)0x6f667265ULL, (void *)0x6e616d72ULL, 
+  (void *)0x6f436563ULL, (void *)0x65746e75ULL, (void *)0x1c10072ULL, (void *)0x43746547ULL, (void *)0x65727275ULL, (void *)0x7250746eULL, 
+  (void *)0x7365636fULL, (void *)0x644973ULL, (void *)0x65470279ULL, (void *)0x73795374ULL, (void *)0x546d6574ULL, (void *)0x41656d69ULL, 
+  (void *)0x6c694673ULL, (void *)0x6d695465ULL, (void *)0x1da0065ULL, (void *)0x45746547ULL, (void *)0x7269766eULL, (void *)0x656d6e6fULL, 
+  (void *)0x7453746eULL, (void *)0x676e6972ULL, (void *)0x5773ULL, (void *)0x72460161ULL, (void *)0x6e456565ULL, (void *)0x6f726976ULL, 
+  (void *)0x6e656d6eULL, (void *)0x72745374ULL, (void *)0x73676e69ULL, (void *)0x4d30057ULL, (void *)0x61686e55ULL, (void *)0x656c646eULL, 
+  (void *)0x63784564ULL, (void *)0x69747065ULL, (void *)0x69466e6fULL, (void *)0x7265746cULL, (void *)0x4a50000ULL, (void *)0x55746553ULL, 
+  (void *)0x6e61686eULL, (void *)0x64656c64ULL, (void *)0x65637845ULL, (void *)0x6f697470ULL, (void *)0x6c69466eULL, (void *)0x726574ULL, 
+  (void *)0x6e4902e3ULL, (void *)0x61697469ULL, (void *)0x657a696cULL, (void *)0x74697243ULL, (void *)0x6c616369ULL, (void *)0x74636553ULL, 
+  (void *)0x416e6f69ULL, (void *)0x7053646eULL, (void *)0x6f436e69ULL, (void *)0x746e75ULL, (void *)0x6c5304b2ULL, (void *)0x706565ULL, 
+  (void *)0x654701c0ULL, (void *)0x72754374ULL, (void *)0x746e6572ULL, (void *)0x636f7250ULL, (void *)0x737365ULL, (void *)0x655404c0ULL, 
+  (void *)0x6e696d72ULL, (void *)0x50657461ULL, (void *)0x65636f72ULL, (void *)0x7373ULL, (void *)0x6c5404c5ULL, (void *)0x6c6c4173ULL, 
+  (void *)0x636fULL, (void *)0x6c5404c7ULL, (void *)0x74654773ULL, (void *)0x756c6156ULL, (void *)0x4c80065ULL, (void *)0x53736c54ULL, 
+  (void *)0x61567465ULL, (void *)0x65756cULL, (void *)0x6c5404c6ULL, (void *)0x65724673ULL, (void *)0x2180065ULL, (void *)0x4d746547ULL, 
+  (void *)0x6c75646fULL, (void *)0x6e614865ULL, (void *)0x57656c64ULL, (void *)0x2cf0000ULL, (void *)0x70616548ULL, (void *)0x65657246ULL, 
+  (void *)0x30a0000ULL, (void *)0x61567349ULL, (void *)0x4364696cULL, (void *)0x5065646fULL, (void *)0x656761ULL, (void *)0x65470168ULL, 
+  (void *)0x50434174ULL, (void *)0x2370000ULL, (void *)0x4f746547ULL, (void *)0x50434d45ULL, (void *)0x1720000ULL, (void *)0x43746547ULL, 
+  (void *)0x666e4950ULL, (void *)0x418006fULL, (void *)0x556c7452ULL, (void *)0x6e69776eULL, (void *)0x33e0064ULL, (void *)0x64616f4cULL, 
+  (void *)0x7262694cULL, (void *)0x45797261ULL, (void *)0x5778ULL, (void *)0x754f038aULL, (void *)0x74757074ULL, (void *)0x75626544ULL, 
+  (void *)0x72745367ULL, (void *)0x57676e69ULL, (void *)0x1570000ULL, (void *)0x73756c46ULL, (void *)0x6c694668ULL, (void *)0x66754265ULL, 
+  (void *)0x73726566ULL, (void *)0x19a0000ULL, (void *)0x43746547ULL, (void *)0x6f736e6fULL, (void *)0x5043656cULL, (void *)0x1ac0000ULL, 
+  (void *)0x43746547ULL, (void *)0x6f736e6fULL, (void *)0x6f4d656cULL, (void *)0x6564ULL, (void *)0x654802d2ULL, (void *)0x65527061ULL, 
+  (void *)0x6f6c6c41ULL, (void *)0x2690063ULL, (void *)0x53746547ULL, (void *)0x6e697274ULL, (void *)0x70795467ULL, (void *)0x5765ULL, 
+  (void *)0x65530467ULL, (void *)0x6c694674ULL, (void *)0x696f5065ULL, (void *)0x7265746eULL, (void *)0x7845ULL, (void *)0x654802d4ULL, 
+  (void *)0x69537061ULL, (void *)0x657aULL, (void *)0x434c032dULL, (void *)0x5370614dULL, (void *)0x6e697274ULL, (void *)0x5767ULL, 
+  (void *)0x65530487ULL, (void *)0x64745374ULL, (void *)0x646e6148ULL, (void *)0x656cULL, (void *)0x72570524ULL, (void *)0x43657469ULL, 
+  (void *)0x6f736e6fULL, (void *)0x57656cULL, (void *)0x7243008fULL, (void *)0x65746165ULL, (void *)0x656c6946ULL, (void *)0x57ULL},
 };
 int dword_412000 = -1153374642;
 int dword_412004 = 0x44bf19b1;
@@ -2606,11 +2462,11 @@ __declspec(align(16)) struct data_412170 data_412170 = {
   {12},
   {8},
   {(void *)&byte_413f40},
-  {0},
-  {(void *)&byte_413f40},
-  {1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 2},
-  {"(null)", (void *)&byte_40d168},
+  {0, (void *)&byte_413f40, (void *)0x101ULL, 0, 0, (void *)0x1000ULL, 0, 0, 0, 0, (void *)0x2ULL, (void *)0x1ULL, 0, 0, 0, 0, 0, 0, 
+  (void *)0x2ULL, (void *)0x2ULL, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, "(null)", (void *)&byte_40d168},
   -1,
   {0},
   {255, 255, 255, 255, 128, 10},
@@ -2660,20 +2516,9 @@ __declspec(align(16)) struct data_412170 data_412170 = {
   (void *)&byte_40e3c0, (void *)&byte_40e3d4},
   (int)(void *)&byte_412c00,
   {1},
-  {(void *)&byte_412a94},
-  {0},
-  {(void *)&byte_412a94},
-  {0},
-  {(void *)&byte_412a94},
-  {0},
-  {(void *)&byte_412a94},
-  {0},
-  {(void *)&byte_412a94},
-  {0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1},
-  {(void *)&dword_412d00},
-  {0},
-  {(void *)&byte_40e560, (char *)&byte_40e764 + 644, (char *)&byte_40e764 + 1028, (void *)&off_412a98},
-  {0},
+  {(void *)&byte_412a94, 0, 0, 0, (void *)&byte_412a94, 0, 0, 0, (void *)&byte_412a94, 0, 0, 0, (void *)&byte_412a94, 0, 0, 0, (void *)&byte_412a94, 
+  0, 0, (void *)0x1ULL, (void *)0x1ULL, 0, 0, 0, (void *)&dword_412d00, 0, 0, (void *)&byte_40e560, (char *)&byte_40e764 + 644, 
+  (char *)&byte_40e764 + 1028, (void *)&off_412a98},
   -2,
   {(int)(void *)sub_4078ef, (int)(void *)sub_4078ef, (int)(void *)sub_4078ef, (int)(void *)sub_4078ef, (int)(void *)sub_4078ef, 
   (int)(void *)sub_4078ef, (int)(void *)sub_4078ef, (int)(void *)sub_4078ef, (int)(void *)sub_4078ef, (int)(void *)sub_4078ef},
@@ -3248,7 +3093,7 @@ int __cdecl sub_402ebb(void)
   int v1;
   int v2;
   int v3;
-  int thread_id;
+  int v4;
 
   v1 = GetLastError();
   v2 = sub_403d61(dword_412400);
@@ -3263,9 +3108,9 @@ int __cdecl sub_402ebb(void)
       }
       else {
         sub_402f2a(v2, 0);
-        thread_id = GetCurrentThreadId();
+        v4 = GetCurrentThreadId();
         *(int *)(v2 + 4) = -1;
-        *(int *)v2 = thread_id;
+        *(int *)v2 = v4;
       }
     }
   }
@@ -3321,7 +3166,7 @@ int __cdecl sub_402fdf(void)
   int v2;
   int v3;
   int v4;
-  int thread_id;
+  int v5;
 
   sub_40318e();
   v1 = sub_404515();
@@ -3334,9 +3179,9 @@ int __cdecl sub_402fdf(void)
         v4 = sub_403d80(dword_412400, v3);
         if (v4 != 0) {
           sub_402f2a(v3, 0);
-          thread_id = GetCurrentThreadId();
+          v5 = GetCurrentThreadId();
           *(int *)(v3 + 4) = -1;
-          *(int *)v3 = thread_id;
+          *(int *)v3 = v5;
           return 1;
         }
       }
@@ -3364,40 +3209,40 @@ void __cdecl sub_4030a6(int a1)
 int __cdecl sub_40318e(void)
 {
   int v1;
-  int module;
-  unsigned int procedure_address;
-  unsigned int procedure_address2;
-  unsigned int procedure_address3;
-  unsigned int procedure_address4;
-  unsigned int procedure_address5;
-  unsigned int procedure_address6;
-  unsigned int procedure_address7;
-  unsigned int procedure_address8;
-  unsigned int procedure_address9;
-  unsigned int procedure_address10;
-  unsigned int procedure_address11;
-  unsigned int procedure_address12;
-  unsigned int procedure_address13;
-  unsigned int procedure_address14;
-  unsigned int procedure_address15;
-  unsigned int procedure_address16;
-  unsigned int procedure_address17;
-  unsigned int procedure_address18;
-  unsigned int procedure_address19;
-  unsigned int procedure_address20;
-  unsigned int procedure_address21;
-  unsigned int procedure_address22;
-  unsigned int procedure_address23;
-  unsigned int procedure_address24;
-  unsigned int procedure_address25;
-  unsigned int procedure_address26;
-  unsigned int procedure_address27;
-  unsigned int procedure_address28;
-  unsigned int procedure_address29;
-  unsigned int procedure_address30;
-  unsigned int procedure_address31;
-  unsigned int procedure_address32;
-  unsigned int procedure_address33;
+  int v2;
+  unsigned int v3;
+  unsigned int v4;
+  unsigned int v5;
+  unsigned int v6;
+  unsigned int v7;
+  unsigned int v8;
+  unsigned int v9;
+  unsigned int v10;
+  unsigned int v11;
+  unsigned int v12;
+  unsigned int v13;
+  unsigned int v14;
+  unsigned int v15;
+  unsigned int v16;
+  unsigned int v17;
+  unsigned int v18;
+  unsigned int v19;
+  unsigned int v20;
+  unsigned int v21;
+  unsigned int v22;
+  unsigned int v23;
+  unsigned int v24;
+  unsigned int v25;
+  unsigned int v26;
+  unsigned int v27;
+  unsigned int v28;
+  unsigned int v29;
+  unsigned int v30;
+  unsigned int v31;
+  unsigned int v32;
+  unsigned int v33;
+  unsigned int v34;
+  unsigned int v35;
   int v36;
 
   v1 = EncodePointer(0);
@@ -3407,73 +3252,73 @@ int __cdecl sub_40318e(void)
   sub_4059b1(v1);
   sub_405846();
   sub_405bc2(v1);
-  module = GetModuleHandleW(&byte_40dd04);
-  procedure_address = GetProcAddress(module,"FlsAlloc");
-  dword_413e80 = procedure_address ^ dword_412000;
-  procedure_address2 = GetProcAddress(module,"FlsFree");
-  dword_413e84 = procedure_address2 ^ dword_412000;
-  procedure_address3 = GetProcAddress(module,"FlsGetValue");
-  dword_413e88 = procedure_address3 ^ dword_412000;
-  procedure_address4 = GetProcAddress(module,"FlsSetValue");
-  dword_413e8c = procedure_address4 ^ dword_412000;
-  procedure_address5 = GetProcAddress(module,"InitializeCriticalSectionEx");
-  dword_413e90 = procedure_address5 ^ dword_412000;
-  procedure_address6 = GetProcAddress(module,"CreateEventExW");
-  dword_413e94 = procedure_address6 ^ dword_412000;
-  procedure_address7 = GetProcAddress(module,"CreateSemaphoreExW");
-  dword_413e98 = procedure_address7 ^ dword_412000;
-  procedure_address8 = GetProcAddress(module,"SetThreadStackGuarantee");
-  dword_413e9c = procedure_address8 ^ dword_412000;
-  procedure_address9 = GetProcAddress(module,"CreateThreadpoolTimer");
-  dword_413ea0 = procedure_address9 ^ dword_412000;
-  procedure_address10 = GetProcAddress(module,"SetThreadpoolTimer");
-  dword_413ea4 = procedure_address10 ^ dword_412000;
-  procedure_address11 = GetProcAddress(module,"WaitForThreadpoolTimerCallbacks");
-  dword_413ea8 = procedure_address11 ^ dword_412000;
-  procedure_address12 = GetProcAddress(module,"CloseThreadpoolTimer");
-  dword_413eac = procedure_address12 ^ dword_412000;
-  procedure_address13 = GetProcAddress(module,"CreateThreadpoolWait");
-  dword_413eb0 = procedure_address13 ^ dword_412000;
-  procedure_address14 = GetProcAddress(module,"SetThreadpoolWait");
-  dword_413eb4 = procedure_address14 ^ dword_412000;
-  procedure_address15 = GetProcAddress(module,"CloseThreadpoolWait");
-  dword_413eb8 = procedure_address15 ^ dword_412000;
-  procedure_address16 = GetProcAddress(module,"FlushProcessWriteBuffers");
-  dword_413ebc = procedure_address16 ^ dword_412000;
-  procedure_address17 = GetProcAddress(module,"FreeLibraryWhenCallbackReturns");
-  dword_413ec0 = procedure_address17 ^ dword_412000;
-  procedure_address18 = GetProcAddress(module,"GetCurrentProcessorNumber");
-  dword_413ec4 = procedure_address18 ^ dword_412000;
-  procedure_address19 = GetProcAddress(module,"GetLogicalProcessorInformation");
-  dword_413ec8 = procedure_address19 ^ dword_412000;
-  procedure_address20 = GetProcAddress(module,"CreateSymbolicLinkW");
-  dword_413ecc = procedure_address20 ^ dword_412000;
-  procedure_address21 = GetProcAddress(module,"SetDefaultDllDirectories");
-  dword_413ed0 = procedure_address21 ^ dword_412000;
-  procedure_address22 = GetProcAddress(module,"EnumSystemLocalesEx");
-  dword_413ed8 = procedure_address22 ^ dword_412000;
-  procedure_address23 = GetProcAddress(module,"CompareStringEx");
-  dword_413ed4 = procedure_address23 ^ dword_412000;
-  procedure_address24 = GetProcAddress(module,"GetDateFormatEx");
-  dword_413edc = procedure_address24 ^ dword_412000;
-  procedure_address25 = GetProcAddress(module,"GetLocaleInfoEx");
-  dword_413ee0 = procedure_address25 ^ dword_412000;
-  procedure_address26 = GetProcAddress(module,"GetTimeFormatEx");
-  dword_413ee4 = procedure_address26 ^ dword_412000;
-  procedure_address27 = GetProcAddress(module,"GetUserDefaultLocaleName");
-  dword_413ee8 = procedure_address27 ^ dword_412000;
-  procedure_address28 = GetProcAddress(module,"IsValidLocaleName");
-  dword_413eec = procedure_address28 ^ dword_412000;
-  procedure_address29 = GetProcAddress(module,"LCMapStringEx");
-  dword_413ef0 = procedure_address29 ^ dword_412000;
-  procedure_address30 = GetProcAddress(module,"GetCurrentPackageId");
-  dword_413ef4 = procedure_address30 ^ dword_412000;
-  procedure_address31 = GetProcAddress(module,"GetTickCount64");
-  dword_413ef8 = procedure_address31 ^ dword_412000;
-  procedure_address32 = GetProcAddress(module,"GetFileInformationByHandleExW");
-  dword_413efc = procedure_address32 ^ dword_412000;
-  procedure_address33 = GetProcAddress(module,"SetFileInformationByHandleW");
-  v36 = (int)procedure_address33 ^ dword_412000;
+  v2 = GetModuleHandleW(&byte_40dd04);
+  v3 = GetProcAddress(v2,"FlsAlloc");
+  dword_413e80 = v3 ^ dword_412000;
+  v4 = GetProcAddress(v2,"FlsFree");
+  dword_413e84 = v4 ^ dword_412000;
+  v5 = GetProcAddress(v2,"FlsGetValue");
+  dword_413e88 = v5 ^ dword_412000;
+  v6 = GetProcAddress(v2,"FlsSetValue");
+  dword_413e8c = v6 ^ dword_412000;
+  v7 = GetProcAddress(v2,"InitializeCriticalSectionEx");
+  dword_413e90 = v7 ^ dword_412000;
+  v8 = GetProcAddress(v2,"CreateEventExW");
+  dword_413e94 = v8 ^ dword_412000;
+  v9 = GetProcAddress(v2,"CreateSemaphoreExW");
+  dword_413e98 = v9 ^ dword_412000;
+  v10 = GetProcAddress(v2,"SetThreadStackGuarantee");
+  dword_413e9c = v10 ^ dword_412000;
+  v11 = GetProcAddress(v2,"CreateThreadpoolTimer");
+  dword_413ea0 = v11 ^ dword_412000;
+  v12 = GetProcAddress(v2,"SetThreadpoolTimer");
+  dword_413ea4 = v12 ^ dword_412000;
+  v13 = GetProcAddress(v2,"WaitForThreadpoolTimerCallbacks");
+  dword_413ea8 = v13 ^ dword_412000;
+  v14 = GetProcAddress(v2,"CloseThreadpoolTimer");
+  dword_413eac = v14 ^ dword_412000;
+  v15 = GetProcAddress(v2,"CreateThreadpoolWait");
+  dword_413eb0 = v15 ^ dword_412000;
+  v16 = GetProcAddress(v2,"SetThreadpoolWait");
+  dword_413eb4 = v16 ^ dword_412000;
+  v17 = GetProcAddress(v2,"CloseThreadpoolWait");
+  dword_413eb8 = v17 ^ dword_412000;
+  v18 = GetProcAddress(v2,"FlushProcessWriteBuffers");
+  dword_413ebc = v18 ^ dword_412000;
+  v19 = GetProcAddress(v2,"FreeLibraryWhenCallbackReturns");
+  dword_413ec0 = v19 ^ dword_412000;
+  v20 = GetProcAddress(v2,"GetCurrentProcessorNumber");
+  dword_413ec4 = v20 ^ dword_412000;
+  v21 = GetProcAddress(v2,"GetLogicalProcessorInformation");
+  dword_413ec8 = v21 ^ dword_412000;
+  v22 = GetProcAddress(v2,"CreateSymbolicLinkW");
+  dword_413ecc = v22 ^ dword_412000;
+  v23 = GetProcAddress(v2,"SetDefaultDllDirectories");
+  dword_413ed0 = v23 ^ dword_412000;
+  v24 = GetProcAddress(v2,"EnumSystemLocalesEx");
+  dword_413ed8 = v24 ^ dword_412000;
+  v25 = GetProcAddress(v2,"CompareStringEx");
+  dword_413ed4 = v25 ^ dword_412000;
+  v26 = GetProcAddress(v2,"GetDateFormatEx");
+  dword_413edc = v26 ^ dword_412000;
+  v27 = GetProcAddress(v2,"GetLocaleInfoEx");
+  dword_413ee0 = v27 ^ dword_412000;
+  v28 = GetProcAddress(v2,"GetTimeFormatEx");
+  dword_413ee4 = v28 ^ dword_412000;
+  v29 = GetProcAddress(v2,"GetUserDefaultLocaleName");
+  dword_413ee8 = v29 ^ dword_412000;
+  v30 = GetProcAddress(v2,"IsValidLocaleName");
+  dword_413eec = v30 ^ dword_412000;
+  v31 = GetProcAddress(v2,"LCMapStringEx");
+  dword_413ef0 = v31 ^ dword_412000;
+  v32 = GetProcAddress(v2,"GetCurrentPackageId");
+  dword_413ef4 = v32 ^ dword_412000;
+  v33 = GetProcAddress(v2,"GetTickCount64");
+  dword_413ef8 = v33 ^ dword_412000;
+  v34 = GetProcAddress(v2,"GetFileInformationByHandleExW");
+  dword_413efc = v34 ^ dword_412000;
+  v35 = GetProcAddress(v2,"SetFileInformationByHandleW");
+  v36 = (int)v35 ^ dword_412000;
   dword_413f00 = v36;
   return v36;
 }
@@ -3556,11 +3401,11 @@ int __cdecl sub_40335f(void)
 
 int __cdecl sub_403373(void)
 {
-  int heap;
+  int v1;
 
-  heap = GetProcessHeap();
-  dword_413454 = heap;
-  return heap != 0;
+  v1 = GetProcessHeap();
+  dword_413454 = v1;
+  return v1 != 0;
 }
 
 // 0x3388 not written: a function that opens the stack and does not come back after its call
@@ -3846,8 +3691,8 @@ int __cdecl sub_403b66(int a1)
 int __cdecl sub_403bb3(void)
 {
   unsigned int v1;
-  unsigned int thread_id;
-  unsigned int process_id;
+  unsigned int v2;
+  unsigned int v3;
   unsigned int v4;
   unsigned int v5;
   int v6;
@@ -3861,10 +3706,10 @@ int __cdecl sub_403bb3(void)
   if (v1 == -0x44bf19b2 || (v1 & 0xffff0000U) == 0) {
     GetSystemTimeAsFileTime(var_10);
     var_8 = var_10[1] ^ var_10[0];
-    thread_id = GetCurrentThreadId();
-    var_8 ^= thread_id;
-    process_id = GetCurrentProcessId();
-    var_8 ^= process_id;
+    v2 = GetCurrentThreadId();
+    var_8 ^= v2;
+    v3 = GetCurrentProcessId();
+    var_8 ^= v3;
     QueryPerformanceCounter(var_18);
     v4 = (unsigned int)var_18[1] ^ (unsigned int)var_18[0] ^ (unsigned int)var_8 ^ (unsigned int)&var_8;
     if (v4 != -0x44bf19b2) {
@@ -3916,7 +3761,7 @@ int __cdecl sub_403c8f(void)
   int v4;
   int v5;
   int v6;
-  int length;
+  int v7;
 
   v1 = GetEnvironmentStringsW();
   if (v1 == 0) {
@@ -3942,8 +3787,8 @@ int __cdecl sub_403c8f(void)
   if (v5 != 0) {
     v6 = sub_4045e3(v5);
     if (v6 != 0) {
-      length = WideCharToMultiByte(0, 0, v1, v4, v6, v5, 0, 0);
-      if (length == 0) {
+      v7 = WideCharToMultiByte(0, 0, v1, v4, v6, v5, 0, 0);
+      if (v7 == 0) {
         // never ran
         sub_404563(v6);
         v6 = 0;
@@ -4048,14 +3893,14 @@ __int64 __cdecl sub_404120(unsigned int a1, unsigned __int8 a2, unsigned int a3)
   unsigned int v19;
   int v20;
   int v21;
-  unsigned int count;
-  unsigned int index;
+  unsigned int v22;
+  unsigned int v23;
   int v24;
   unsigned int v25;
   int v26;
   int v27;
-  unsigned int count2;
-  unsigned int index2;
+  unsigned int v28;
+  unsigned int v29;
 
   if (a3 == 0) {
     // never ran
@@ -4173,10 +4018,10 @@ __int64 __cdecl sub_404120(unsigned int a1, unsigned __int8 a2, unsigned int a3)
       // never ran
       return CONCAT44(v17, a1);
     }
-    count = v17 >> 4;
-    for (index = 0; index < count; index++) {
+    v22 = v17 >> 4;
+    for (v23 = 0; v23 < v22; v23++) {
       // never ran
-      v24 = v20 + (int)index * 16;
+      v24 = v20 + (int)v23 * 16;
       *(__int64 *)v24 = v8;
       *(__int64 *)(v24 + 8) = v8;
     }
@@ -4185,16 +4030,16 @@ __int64 __cdecl sub_404120(unsigned int a1, unsigned __int8 a2, unsigned int a3)
       // never ran
       return CONCAT44(v25, a1);
     }
-    v26 = v20 + index * 16;
+    v26 = v20 + v23 * 16;
     for (v27 = v25 >> 2; v27 != 0; v27--) {
       // never ran
       *(int *)v26 = (int)v8;
       v26 += 4;
     }
-    count2 = a3 & 3;
-    for (index2 = 0; index2 < count2; index2++) {
+    v28 = a3 & 3;
+    for (v29 = 0; v29 < v28; v29++) {
       // never ran
-      *(_BYTE *)(v26 + index2) = a2;
+      *(_BYTE *)(v26 + v29) = a2;
     }
     return CONCAT44((unsigned int)v27, a1);
   }
@@ -4275,7 +4120,7 @@ int __cdecl sub_404300(int a1)
 {
   int v1;
   int v2;
-  int index;
+  int v3;
   int v4;
   int v5;
   int v6;
@@ -4285,11 +4130,11 @@ int __cdecl sub_404300(int a1)
   sub_4043e4(1);
   v1 = 0;
   v2 = 0;
-  for (index = 0; dword_414f44 > index; index++) {
-    v4 = *(int *)(dword_414f40 + index * 4);
+  for (v3 = 0; dword_414f44 > v3; v3++) {
+    v4 = *(int *)(dword_414f40 + v3 * 4);
     if (v4 != 0 && (unsigned __int8)(*(_BYTE *)(v4 + 12) & 0x83) != 0) {
-      sub_401b61(index, v4);
-      v5 = *(int *)(dword_414f40 + index * 4);
+      sub_401b61(v3, v4);
+      v5 = *(int *)(dword_414f40 + v3 * 4);
       if ((unsigned __int8)(*(_BYTE *)(v5 + 12) & 0x83) != 0) {
         if (a1 != 1) {
           // never ran
@@ -4307,7 +4152,7 @@ int __cdecl sub_404300(int a1)
           }
         }
       }
-      sub_4043a8(index);
+      sub_4043a8(v3);
     }
   }
   sub_4043db();
@@ -4418,7 +4263,7 @@ void __cdecl sub_404563(int a1)
 {
   int v1;
   int v2;
-  int error_code;
+  int v3;
   int v4;
 
   if (a1 == 0) {
@@ -4429,8 +4274,8 @@ void __cdecl sub_404563(int a1)
     return;
   }
   v2 = sub_40181c();
-  error_code = GetLastError();
-  v4 = sub_40182f(error_code);
+  v3 = GetLastError();
+  v4 = sub_40182f(v3);
   *(int *)v2 = v4;
   return;
 }
@@ -4589,7 +4434,7 @@ int __cdecl sub_404a46(void)
 }
 
 
-int __cdecl sub_404a9e(int code_page)
+int __cdecl sub_404a9e(int a1)
 {
   typedef struct {
     int f_0;
@@ -4602,30 +4447,30 @@ int __cdecl sub_404a9e(int code_page)
 
   sub_401ccf(&frame, 0, 0);
   dword_413e0c = 0;
-  if (code_page != -2) {
-    if (code_page != -3) {
-      if (code_page == -4) {
+  if (a1 != -2) {
+    if (a1 != -3) {
+      if (a1 == -4) {
         // never ran
         dword_413e0c = 1;
-        code_page = *(int *)(frame.f_0 + 4);
+        a1 = *(int *)(frame.f_0 + 4);
       }
     }
     else {
       dword_413e0c = 1;
-      code_page = GetACP();
+      a1 = GetACP();
     }
   }
   else {
     // never ran
     dword_413e0c = 1;
-    code_page = GetOEMCP();
+    a1 = GetOEMCP();
   }
   if (frame.f_c == 0) {
-    return code_page;
+    return a1;
   }
   v1 = frame.f_8 + 112;
   *(int *)v1 &= 0xfffffffdU;
-  return code_page;
+  return a1;
 }
 
 
@@ -4634,17 +4479,17 @@ int __cdecl sub_404b6b(int a1)
   int v1;
   int v2;
   int v3;
-  unsigned int index;
+  unsigned int v4;
   int v5;
   unsigned int v6;
   int v7;
   unsigned __int8 v8;
   int v9;
-  unsigned int index2;
+  unsigned int v10;
   int v11;
   unsigned int v12;
   unsigned int v13;
-  unsigned int index3;
+  unsigned int v14;
   unsigned __int16 v15;
   int v16;
   int v17;
@@ -4657,23 +4502,23 @@ int __cdecl sub_404b6b(int a1)
   if (v1 == 0) {
     v2 = a1 + 281;
     v3 = -97 - v2;
-    for (index = 0; index < 256; index++) {
+    for (v4 = 0; v4 < 256; v4++) {
       // never ran
-      v5 = v2 + (int)index;
+      v5 = v2 + (int)v4;
       v6 = (unsigned int)v3 + (unsigned int)v5;
       if (v6 < 0xffffffe0U || v6 > 0xfffffff9U) {
         if (v6 > 25) {
           *(_BYTE *)v5 = 0;
           goto LABEL_404cdb;
         }
-        v7 = a1 + (int)index + 25;
+        v7 = a1 + (int)v4 + 25;
         *(_BYTE *)v7 |= 32;
-        v8 = (unsigned __int8)(index - 32);
+        v8 = (unsigned __int8)(v4 - 32);
       }
       else {
-        v9 = a1 + (int)index + 25;
+        v9 = a1 + (int)v4 + 25;
         *(_BYTE *)v9 |= 16;
-        v8 = (unsigned __int8)(index + 32);
+        v8 = (unsigned __int8)(v4 + 32);
       }
       *(_BYTE *)v5 = v8;
 LABEL_404cdb:
@@ -4681,8 +4526,8 @@ LABEL_404cdb:
     }
     return v3;
   }
-  for (index2 = 0; index2 < 256; index2++) {
-    *(_BYTE *)((int)var_516 + index2 + 1038) = (unsigned __int8)index2;
+  for (v10 = 0; v10 < 256; v10++) {
+    *(_BYTE *)((int)var_516 + v10 + 1038) = (unsigned __int8)v10;
   }
   *(_BYTE *)((int)var_516 + 0x40e) = ' ';
   for (v11 = (int)var_516; *(_BYTE *)v11 != 0; v11 += 2) {
@@ -4695,25 +4540,25 @@ LABEL_404cdb:
   sub_4076fa(0, 1,(int)var_516 + 0x40e, 256,(int)var_516 + 0xe,*(int *)(a1 + 4), 0);
   sub_40759e(0,*(int *)(a1 + 540), 256,(int)var_516 + 0x40e, 256,(int)var_516 + 0x30e, 256,*(int *)(a1 + 4), 0);
   sub_40759e(0,*(int *)(a1 + 540), 512,(int)var_516 + 0x40e, 256,(int)var_516 + 0x20e, 256,*(int *)(a1 + 4), 0);
-  for (index3 = 0; index3 < 256; index3++) {
-    if ((unsigned __int16)(*(_WORD *)((int)var_516 + index3 * 2 + 14) & 1) == 0) {
-      v15 = *(_WORD *)((int)var_516 + index3 * 2 + 14);
+  for (v14 = 0; v14 < 256; v14++) {
+    if ((unsigned __int16)(*(_WORD *)((int)var_516 + v14 * 2 + 14) & 1) == 0) {
+      v15 = *(_WORD *)((int)var_516 + v14 * 2 + 14);
       v16 = v15;
       if ((unsigned __int16)(v15 & 2) == 0) {
-        *(_BYTE *)(a1 + index3 + 281) = 0;
+        *(_BYTE *)(a1 + v14 + 281) = 0;
         goto LABEL_404c8c;
       }
-      v17 = a1 + (int)index3 + 25;
+      v17 = a1 + (int)v14 + 25;
       *(_BYTE *)v17 |= 32;
-      v16 = (unsigned int)v16 & 0xffffff00U | (unsigned int)*(_BYTE *)((int)var_516 + index3 + 526);
+      v16 = (unsigned int)v16 & 0xffffff00U | (unsigned int)*(_BYTE *)((int)var_516 + v14 + 526);
     }
     else {
-      v18 = *(_WORD *)((int)var_516 + index3 * 2 + 14);
-      v19 = a1 + (int)index3 + 25;
+      v18 = *(_WORD *)((int)var_516 + v14 * 2 + 14);
+      v19 = a1 + (int)v14 + 25;
       *(_BYTE *)v19 |= 16;
-      v16 = (unsigned int)v18 & 0xffffff00U | (unsigned int)*(_BYTE *)((int)var_516 + index3 + 782);
+      v16 = (unsigned int)v18 & 0xffffff00U | (unsigned int)*(_BYTE *)((int)var_516 + v14 + 782);
     }
-    *(_BYTE *)(a1 + index3 + 281) = (unsigned __int8)v16;
+    *(_BYTE *)(a1 + v14 + 281) = (unsigned __int8)v16;
 LABEL_404c8c:
     ;
   }
@@ -4776,7 +4621,7 @@ int __cdecl sub_404da3(int a1)
   int v7;
   int v8;
   int v9;
-  int index;
+  int v10;
   int v11;
   int v12;
   int v13;
@@ -4829,8 +4674,8 @@ int __cdecl sub_404da3(int a1)
   dword_413df4 = *(int *)(v4 + 4);
   dword_413df8 = *(int *)(v4 + 8);
   dword_413e08 = *(int *)(v4 + 540);
-  for (index = 0; index <= 4; index++) {
-    v11 = index * 2;
+  for (v10 = 0; v10 <= 4; v10++) {
+    v11 = v10 * 2;
     *(_WORD *)(v11 + (int)&word_413dfc) = *(_WORD *)(v4 + v11 + 12);
   }
   for (v12 = 0; v12 <= 256; v12++) {
@@ -5207,25 +5052,25 @@ __int64 __cdecl sub_405570(int a1, unsigned int a2)
   int v1;
   int v2;
   unsigned __int16 v3;
-  unsigned int count;
+  unsigned int v4;
   int v5;
-  unsigned int index;
+  unsigned int v6;
   int v7;
   unsigned int v8;
 
   v1 = *(int *)(a1 + 60);
   v2 = v1 + a1;
   v3 = *(_WORD *)(v2 + 20);
-  count = *(_WORD *)(v2 + 6);
+  v4 = *(_WORD *)(v2 + 6);
   v5 = v3 + v1 + a1;
-  for (index = 0; index < count; index++) {
-    v7 = v5 + (int)index * 40;
+  for (v6 = 0; v6 < v4; v6++) {
+    v7 = v5 + (int)v6 * 40;
     v8 = *(_DWORD *)(v7 + 36);
     if (a2 >= v8 && *(_DWORD *)(v7 + 32) + v8 > a2) {
-      return CONCAT44(index,(unsigned int)v7 + 24);
+      return CONCAT44(v6,(unsigned int)v7 + 24);
     }
   }
-  return CONCAT44(index, 0);
+  return CONCAT44(v6, 0);
 }
 
 
@@ -5549,7 +5394,7 @@ int __cdecl sub_406515(unsigned int a1, int a2, unsigned int a3)
   int v11;
   int v12;
   int v13;
-  int code_page;
+  int v14;
   int v15;
   int v16;
   unsigned int v17;
@@ -5566,7 +5411,7 @@ int __cdecl sub_406515(unsigned int a1, int a2, unsigned int a3)
   int v28;
   int v29;
   int v30;
-  int error_code;
+  int v31;
   int v32;
   int v33;
   int v34;
@@ -5589,7 +5434,7 @@ int __cdecl sub_406515(unsigned int a1, int a2, unsigned int a3)
   unsigned int v51;
   unsigned __int16 v52;
   int v53;
-  int length;
+  int v54;
   int v55;
   int v56;
   int v57;
@@ -5668,10 +5513,10 @@ int __cdecl sub_406515(unsigned int a1, int a2, unsigned int a3)
       *(int *)((int)var_1B20 + 0x18) = v12;
       v13 = GetConsoleMode(v12,(int)var_1B20 + 0x34);
       if (v13 != 0 && (*(int *)((int)var_1B20 + 0x58) == 0 || v4 != 0)) {
-        code_page = GetConsoleCP();
+        v14 = GetConsoleCP();
         v15 = *(int *)((int)var_1B20 + 0x4c);
         *(int *)((int)var_1B20 + 0x54) = 0;
-        *(int *)((int)var_1B20 + 0x2c) = code_page;
+        *(int *)((int)var_1B20 + 0x2c) = v14;
         *(int *)((int)var_1B20 + 0x50) = 0;
         *(int *)((int)var_1B20 + 0x48) = v15;
         *(int *)((int)var_1B20 + 0x5c) = 0;
@@ -5736,7 +5581,7 @@ int __cdecl sub_406515(unsigned int a1, int a2, unsigned int a3)
                   *(_BYTE *)(v29 + *(int *)v30 + 52) = *(_BYTE *)v27;
                   *(int *)(v29 + *(int *)v30 + 56) = 1;
                   v17++;
-                  error_code = 0;
+                  v31 = 0;
                   goto LABEL_406a62;
                 }
                 *(int *)((int)var_1B20 + 0x1c) = 2;
@@ -5744,7 +5589,7 @@ int __cdecl sub_406515(unsigned int a1, int a2, unsigned int a3)
                 *(int *)((int)var_1B20 + 0x14) = (int)var_1B20 + 0x50;
                 v32 = sub_40865f((int)var_1B20 + 0x50, v27, 2);
                 if (v32 == -1) {
-                  error_code = 0;
+                  v31 = 0;
                   goto LABEL_406a62;
                 }
                 (*(int *)((int)var_1B20 + 0x5c))++;
@@ -5765,7 +5610,7 @@ int __cdecl sub_406515(unsigned int a1, int a2, unsigned int a3)
             *(int *)((int)var_1B20 + 0x14) = (int)var_1B20 + 0x50;
             v35 = sub_40865f((int)var_1B20 + 0x50,*(int *)((int)var_1B20 + 0x18),*(int *)((int)var_1B20 + 0x1c));
             if (v35 == -1) {
-              error_code = 0;
+              v31 = 0;
               goto LABEL_406a62;
             }
             v33 = *(int *)((int)var_1B20 + 0x48);
@@ -5782,7 +5627,7 @@ LABEL_406792:
             v36 = WideCharToMultiByte(*(int *)var_1B20,*(int *)((int)var_1B20 + 4),(int)var_1B20 + 0x50, 1,(int)var_1B20 + 0x1b10, 5, 0, 0);
             *(int *)((int)var_1B20 + 0x58) = v36;
             if (v36 == 0) {
-              error_code = 0;
+              v31 = 0;
               goto LABEL_406a62;
             }
             *(__int64 *)((int)var_1B20 + 0x18) = (unsigned __int64)((unsigned int)var_1B20 + 0x54);
@@ -5797,7 +5642,7 @@ LABEL_406792:
             v39 = *(int *)((int)var_1B20 + 0x60);
             v17 = *(_DWORD *)((int)var_1B20 + 0x5c) + (unsigned int)v39;
             if (*(int *)((int)var_1B20 + 0x54) < *(int *)((int)var_1B20 + 0x58)) {
-              error_code = 0;
+              v31 = 0;
               goto LABEL_406a68;
             }
             if (*(int *)((int)var_1B20 + 0x34) != 0) {
@@ -5812,7 +5657,7 @@ LABEL_406792:
                 goto LABEL_40694b;
               }
               if (*(int *)((int)var_1B20 + 0x54) < 1) {
-                error_code = 0;
+                v31 = 0;
                 goto LABEL_406a62;
               }
               (*(int *)((int)var_1B20 + 0x60))++;
@@ -5823,7 +5668,7 @@ LABEL_406792:
           v18 = *(int *)((int)var_1B20 + 0x5c);
           v15 = *(int *)((int)var_1B20 + 0x48);
         }
-        error_code = 0;
+        v31 = 0;
         goto LABEL_406a62;
       }
     }
@@ -5840,7 +5685,7 @@ LABEL_406792:
       v46 = WriteFile(v45, v44, a3,*(int *)((int)var_1B20 + 0x18),*(int *)((int)var_1B20 + 0x1c));
       if (v46 != 0) {
         v17 = *(int *)((int)var_1B20 + 0x3c);
-        error_code = 0;
+        v31 = 0;
         goto LABEL_406a62;
       }
       v17 = 0;
@@ -5882,17 +5727,17 @@ LABEL_406792:
             *(int *)((int)var_1B20 + 8) = (int)var_1B20 + 0x64;
             *(int *)((int)var_1B20 + 4) = 0;
             *(int *)var_1B20 = 65001;
-            length = WideCharToMultiByte(65001, 0,(int)var_1B20 + 0x64, v53,(int)var_1B20 + 0xdb8, 3413, 0, 0);
+            v54 = WideCharToMultiByte(65001, 0,(int)var_1B20 + 0x64, v53,(int)var_1B20 + 0xdb8, 3413, 0, 0);
             v17 = *(_DWORD *)((int)var_1B20 + 0x5c);
-            error_code = *(int *)((int)var_1B20 + 0x50);
-            *(int *)((int)var_1B20 + 0x58) = length;
-            if (length == 0) {
+            v31 = *(int *)((int)var_1B20 + 0x50);
+            *(int *)((int)var_1B20 + 0x58) = v54;
+            if (v54 == 0) {
               break;
             }
             *(int *)((int)var_1B20 + 0x5c) = 0;
             v55 = 0;
             while (true) {
-              v56 = length - v55;
+              v56 = v54 - v55;
               *(__int64 *)((int)var_1B20 + 0x18) = (unsigned __int64)((unsigned int)var_1B20 + 0x3c);
               *(int *)((int)var_1B20 + 0x14) = v56;
               v57 = (int)var_1B20 + v55 + 3512;
@@ -5904,18 +5749,18 @@ LABEL_406792:
                 break;
               }
               v55 = *(int *)((int)var_1B20 + 0x5c) + *(int *)((int)var_1B20 + 0x3c);
-              length = *(int *)((int)var_1B20 + 0x58);
+              v54 = *(int *)((int)var_1B20 + 0x58);
               *(int *)((int)var_1B20 + 0x5c) = v55;
-              if (v55 >= length) {
+              if (v55 >= v54) {
                 goto LABEL_406cc0;
               }
             }
-            error_code = GetLastError();
-            *(int *)((int)var_1B20 + 0x50) = error_code;
-            length = *(int *)((int)var_1B20 + 0x58);
+            v31 = GetLastError();
+            *(int *)((int)var_1B20 + 0x50) = v31;
+            v54 = *(int *)((int)var_1B20 + 0x58);
             v55 = *(int *)((int)var_1B20 + 0x5c);
 LABEL_406cc0:
-            if (v55 < length) {
+            if (v55 < v54) {
               goto LABEL_406a62;
             }
             v47 = *(_DWORD *)((int)var_1B20 + 0x54);
@@ -5955,7 +5800,7 @@ LABEL_406cc0:
             *(int *)((int)var_1B20 + 0xc) = v65;
             v66 = WriteFile(v65,(int)var_1B20 + 0x710, v64,*(int *)((int)var_1B20 + 0x18),*(int *)((int)var_1B20 + 0x1c));
             v17 = *(_DWORD *)((int)var_1B20 + 0x5c);
-            error_code = *(int *)((int)var_1B20 + 0x50);
+            v31 = *(int *)((int)var_1B20 + 0x50);
             if (v66 == 0) {
               break;
             }
@@ -6019,13 +5864,13 @@ LABEL_4069fb:
               continue;
             }
           }
-          error_code = *(int *)((int)var_1B20 + 0x50);
+          v31 = *(int *)((int)var_1B20 + 0x50);
           goto LABEL_406a62;
         }
       }
     }
 LABEL_40694b:
-    error_code = GetLastError();
+    v31 = GetLastError();
 LABEL_406a62:
     v39 = *(int *)((int)var_1B20 + 0x60);
 LABEL_406a68:
@@ -6033,7 +5878,7 @@ LABEL_406a68:
       v7 = v17 - v39;
       return v7;
     }
-    if (error_code == 0) {
+    if (v31 == 0) {
       // never ran
       v77 = *(int *)((int)var_1B20 + 0x4c);
       if ((unsigned __int8)(*(_BYTE *)(*(int *)((int)var_1B20 + 0x40) + *(int *)(*(int *)((int)var_1B20 + 0x44) * 4 + (int)&dword_413458) + 4) & 0x40) != 0 && *(_BYTE *)v77 == 26) {
@@ -6048,9 +5893,9 @@ LABEL_406a68:
     else {
       // never ran
       *(int *)((int)var_1B20 + 0x1c) = 5;
-      if (error_code != 5) {
-        *(int *)((int)var_1B20 + 0x1c) = error_code;
-        sub_4017fb(error_code);
+      if (v31 != 5) {
+        *(int *)((int)var_1B20 + 0x1c) = v31;
+        sub_4017fb(v31);
       }
       else {
         v80 = sub_40181c();
@@ -6148,7 +5993,7 @@ int __cdecl sub_40739a(int a1, int a2, unsigned int a3, int a4, int a5, int a6, 
   unsigned int v10;
   int v11;
   unsigned int v12;
-  int length;
+  int v13;
   int v14;
   __int64 v15;
   unsigned int v16;
@@ -6235,8 +6080,8 @@ LABEL_407474:
       *(int *)(v12 - 16) = a4;
       *(int *)(v12 - 20) = 1;
       *(_DWORD *)(v12 - 24) = a8;
-      length = MultiByteToWideChar(a8, 1, a4, a5, v11, v6);
-      if (length == 0) {
+      v13 = MultiByteToWideChar(a8, 1, a4, a5, v11, v6);
+      if (v13 == 0) {
         v14 = 0;
       }
       else {
@@ -6709,11 +6554,11 @@ int __fastcall sub_401000(int a1)
 }
 
 
-void __fastcall sub_401250(int a1, unsigned int count)
+void __fastcall sub_401250(int a1, unsigned int a2)
 {
   unsigned int v1;
 
-  for (v1 = 0; v1 < count; v1++) {
+  for (v1 = 0; v1 < a2; v1++) {
     // never ran
     *(_BYTE *)(v1 + a1) += *(_BYTE *)(v1 % 14 + (int)"flarebearstare");
   }
@@ -7034,7 +6879,7 @@ int __cdecl sub_4039a9(int a1)
   int v2;
   int v3;
   int v4;
-  int length;
+  int v5;
   int v6;
   unsigned int v7;
   int v8;
@@ -7064,8 +6909,8 @@ int __cdecl sub_4039a9(int a1)
       v4 = sub_405d00(&byte_413668, 788,&byte_40dc40);
       if (v4 == 0) {
         word_4138a2 = 0;
-        length = GetModuleFileNameW(0,&byte_41369a, 260);
-        if (length == 0) {
+        v5 = GetModuleFileNameW(0,&byte_41369a, 260);
+        if (v5 == 0) {
           v6 = sub_405d00(&byte_41369a, 763,&byte_40dc74);
           if (v6 != 0) {
             goto LABEL_403b5b;
@@ -7197,10 +7042,10 @@ int __cdecl sub_4040a9(int a1)
 
 int __cdecl sub_4040b7(int a1)
 {
-  int process;
+  int v1;
 
-  process = GetCurrentProcess();
-  return TerminateProcess(process, a1);
+  v1 = GetCurrentProcess();
+  return TerminateProcess(v1, a1);
 }
 
 
@@ -7528,8 +7373,8 @@ int __cdecl sub_40536a(int a1, int a2, unsigned int a3, int a4, int a5)
   int v1;
   unsigned __int16 v2;
   int v3;
-  int length;
-  int error_code;
+  int v4;
+  int v5;
   int v6;
   int v7;
   int v8;
@@ -7574,8 +7419,8 @@ int __cdecl sub_40536a(int a1, int a2, unsigned int a3, int a4, int a5)
         goto LABEL_4053eb;
       }
       *(int *)auStack_res8 = 0;
-      length = WideCharToMultiByte(*(int *)(v1 + 4), 0,(int)auStack_res8 + 8, 1, a2, a3, 0, auStack_res8);
-      if (length != 0) {
+      v4 = WideCharToMultiByte(*(int *)(v1 + 4), 0,(int)auStack_res8 + 8, 1, a2, a3, 0, auStack_res8);
+      if (v4 != 0) {
         if (*(int *)auStack_res8 != 0) {
           goto LABEL_4053eb;
         }
@@ -7583,12 +7428,12 @@ int __cdecl sub_40536a(int a1, int a2, unsigned int a3, int a4, int a5)
           v3 = 0;
           goto LABEL_4053fd;
         }
-        *(int *)a1 = length;
+        *(int *)a1 = v4;
         v3 = 0;
         goto LABEL_4053fd;
       }
-      error_code = GetLastError();
-      if (error_code != 122) {
+      v5 = GetLastError();
+      if (v5 != 122) {
         goto LABEL_4053eb;
       }
       if (a2 != 0 && a3 != 0) {
@@ -7913,7 +7758,7 @@ int __cdecl sub_40633d(int a1)
   int v2;
   int v3;
   int v4;
-  int error_code;
+  int v5;
   int v6;
   int v7;
   int v8;
@@ -7931,23 +7776,23 @@ int __cdecl sub_40633d(int a1)
           v3 = sub_4084dd(a1);
           v4 = FlushFileBuffers(v3);
           if (v4 != 0) {
-            error_code = 0;
+            v5 = 0;
           }
           else {
-            error_code = GetLastError();
+            v5 = GetLastError();
           }
-          if (error_code == 0) {
+          if (v5 == 0) {
             sub_406405(a1);
-            return error_code;
+            return v5;
           }
           v6 = sub_4017e8();
-          *(int *)v6 = error_code;
+          *(int *)v6 = v5;
         }
         v7 = sub_40181c();
         *(int *)v7 = 9;
-        error_code = -1;
+        v5 = -1;
         sub_406405(a1);
-        return error_code;
+        return v5;
       }
     }
     v8 = sub_40181c();
@@ -7975,10 +7820,10 @@ int __cdecl sub_406e0c(int a1, unsigned int a2)
   int v1;
   int v2;
   int v3;
-  int error_code;
+  int v4;
   int v5;
   int v6;
-  int error_code2;
+  int v7;
   int v8;
   int v9;
 
@@ -8000,15 +7845,15 @@ int __cdecl sub_406e0c(int a1, unsigned int a2)
             continue;
           }
           v3 = sub_40181c();
-          error_code = GetLastError();
-          v5 = sub_40182f(error_code);
+          v4 = GetLastError();
+          v5 = sub_40182f(v4);
           *(int *)v3 = v5;
           v1 = 0;
           return v1;
         }
         v6 = sub_40181c();
-        error_code2 = GetLastError();
-        v8 = sub_40182f(error_code2);
+        v7 = GetLastError();
+        v8 = sub_40182f(v7);
         *(int *)v6 = v8;
       }
       return v1;
@@ -8321,7 +8166,7 @@ __int64 __cdecl sub_407836(int a1, int a2, int a3, int a4, int a5)
   int v1;
   int v2;
   int v3;
-  int error_code;
+  int v4;
   int v5;
   LocalFrame frame;
 
@@ -8336,8 +8181,8 @@ __int64 __cdecl sub_407836(int a1, int a2, int a3, int a4, int a5)
       *(_BYTE *)v3 &= 253;
       return *(__int64 *)&frame;
     }
-    error_code = GetLastError();
-    sub_4017fb(error_code);
+    v4 = GetLastError();
+    sub_4017fb(v4);
   }
   else {
     // never ran
@@ -8494,9 +8339,9 @@ int __cdecl sub_40856a(int a1, int a2, unsigned int a3, int a4)
   int v2;
   int v3;
   unsigned __int8 v4;
-  int length;
+  int v5;
   int v6;
-  int length2;
+  int v7;
   int v8;
   int v9;
   LocalFrame frame;
@@ -8515,9 +8360,9 @@ int __cdecl sub_40856a(int a1, int a2, unsigned int a3, int a4)
               v4 = a3 < (unsigned int)v3;
               goto LABEL_40860c;
             }
-            length = MultiByteToWideChar(*(int *)(v2 + 4), 9, a2,*(int *)(v2 + 116), a1,(unsigned int)(a1 != 0));
+            v5 = MultiByteToWideChar(*(int *)(v2 + 4), 9, a2,*(int *)(v2 + 116), a1,(unsigned int)(a1 != 0));
             v2 = frame.f_0;
-            if (length != 0) {
+            if (v5 != 0) {
               goto LABEL_408614;
             }
           }
@@ -8530,8 +8375,8 @@ LABEL_408614:
           v6 = *(int *)(v2 + 116);
           goto LABEL_40864a;
         }
-        length2 = MultiByteToWideChar(*(int *)(frame.f_0 + 4), 9, a2, 1, a1,(unsigned int)(a1 != 0));
-        if (length2 != 0) {
+        v7 = MultiByteToWideChar(*(int *)(frame.f_0 + 4), 9, a2, 1, a1,(unsigned int)(a1 != 0));
+        if (v7 != 0) {
           v6 = 1;
           goto LABEL_40864a;
         }
@@ -8596,11 +8441,11 @@ int __cdecl sub_408677(int a1, int a2)
 
 int __cdecl sub_408833(void)
 {
-  int file_handle;
+  int v1;
 
-  file_handle = CreateFileW(&byte_410d60, 0x40000000, 3, 0, 3, 0, 0);
-  dword_412d90 = file_handle;
-  return file_handle;
+  v1 = CreateFileW(&byte_410d60, 0x40000000, 3, 0, 3, 0, 0);
+  dword_412d90 = v1;
+  return v1;
 }
 
 

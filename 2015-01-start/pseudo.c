@@ -1,122 +1,4 @@
-#define AdjustTokenPrivileges AdjustTokenPrivileges_of_headers
-#define AllocateAndInitializeSid AllocateAndInitializeSid_of_headers
-#define COMCTL32_17 COMCTL32_17_of_headers
-#define CallWindowProcA CallWindowProcA_of_headers
-#define CharNextA CharNextA_of_headers
-#define CharPrevA CharPrevA_of_headers
-#define CharUpperA CharUpperA_of_headers
-#define CloseHandle CloseHandle_of_headers
-#define CreateDirectoryA CreateDirectoryA_of_headers
-#define CreateEventA CreateEventA_of_headers
-#define CreateFileA CreateFileA_of_headers
-#define CreateMutexA CreateMutexA_of_headers
-#define CreateProcessA CreateProcessA_of_headers
-#define DeleteFileA DeleteFileA_of_headers
-#define DialogBoxIndirectParamA DialogBoxIndirectParamA_of_headers
-#define EnableWindow EnableWindow_of_headers
-#define EndDialog EndDialog_of_headers
-#define EnumResourceLanguagesA EnumResourceLanguagesA_of_headers
-#define EqualSid EqualSid_of_headers
-#define ExitWindowsEx ExitWindowsEx_of_headers
-#define FindClose FindClose_of_headers
-#define FindFirstFileA FindFirstFileA_of_headers
-#define FindNextFileA FindNextFileA_of_headers
-#define FindResourceA FindResourceA_of_headers
-#define FormatMessageA FormatMessageA_of_headers
-#define FreeLibrary FreeLibrary_of_headers
-#define FreeResource FreeResource_of_headers
-#define FreeSid FreeSid_of_headers
-#define GetCurrentDirectoryA GetCurrentDirectoryA_of_headers
-#define GetCurrentProcess GetCurrentProcess_of_headers
-#define GetCurrentProcessId GetCurrentProcessId_of_headers
-#define GetCurrentThreadId GetCurrentThreadId_of_headers
-#define GetDC GetDC_of_headers
-#define GetDesktopWindow GetDesktopWindow_of_headers
-#define GetDeviceCaps GetDeviceCaps_of_headers
-#define GetDiskFreeSpaceA GetDiskFreeSpaceA_of_headers
-#define GetDlgItem GetDlgItem_of_headers
-#define GetDlgItemTextA GetDlgItemTextA_of_headers
-#define GetExitCodeProcess GetExitCodeProcess_of_headers
-#define GetFileAttributesA GetFileAttributesA_of_headers
-#define GetFileVersionInfoA GetFileVersionInfoA_of_headers
-#define GetFileVersionInfoSizeA GetFileVersionInfoSizeA_of_headers
-#define GetLastError GetLastError_of_headers
-#define GetModuleFileNameA GetModuleFileNameA_of_headers
-#define GetModuleHandleW GetModuleHandleW_of_headers
-#define GetProcAddress GetProcAddress_of_headers
-#define GetStartupInfoW GetStartupInfoW_of_headers
-#define GetSystemDirectoryA GetSystemDirectoryA_of_headers
-#define GetSystemMetrics GetSystemMetrics_of_headers
-#define GetSystemTimeAsFileTime GetSystemTimeAsFileTime_of_headers
-#define GetTempFileNameA GetTempFileNameA_of_headers
-#define GetTempPathA GetTempPathA_of_headers
-#define GetTickCount GetTickCount_of_headers
-#define GetTokenInformation GetTokenInformation_of_headers
-#define GetVersion GetVersion_of_headers
-#define GetVersionExA GetVersionExA_of_headers
-#define GetVolumeInformationA GetVolumeInformationA_of_headers
-#define GetWindowLongPtrA GetWindowLongPtrA_of_headers
-#define GetWindowRect GetWindowRect_of_headers
-#define GetWindowsDirectoryA GetWindowsDirectoryA_of_headers
-#define GlobalAlloc GlobalAlloc_of_headers
-#define GlobalFree GlobalFree_of_headers
-#define GlobalLock GlobalLock_of_headers
-#define GlobalUnlock GlobalUnlock_of_headers
-#define IsDBCSLeadByte IsDBCSLeadByte_of_headers
-#define LoadLibraryA LoadLibraryA_of_headers
-#define LoadResource LoadResource_of_headers
-#define LoadStringA LoadStringA_of_headers
-#define LocalAlloc LocalAlloc_of_headers
-#define LocalFree LocalFree_of_headers
-#define LockResource LockResource_of_headers
-#define LookupPrivilegeValueA LookupPrivilegeValueA_of_headers
-#define MessageBeep MessageBeep_of_headers
-#define MessageBoxA MessageBoxA_of_headers
-#define MulDiv MulDiv_of_headers
-#define OpenProcessToken OpenProcessToken_of_headers
-#define OutputDebugStringA OutputDebugStringA_of_headers
-#define QueryPerformanceCounter QueryPerformanceCounter_of_headers
-#define RegCloseKey RegCloseKey_of_headers
-#define RegCreateKeyExA RegCreateKeyExA_of_headers
-#define RegOpenKeyExA RegOpenKeyExA_of_headers
-#define RegQueryInfoKeyA RegQueryInfoKeyA_of_headers
-#define RegQueryValueExA RegQueryValueExA_of_headers
-#define RegSetValueExA RegSetValueExA_of_headers
-#define ReleaseDC ReleaseDC_of_headers
-#define RemoveDirectoryA RemoveDirectoryA_of_headers
-#define RtlCaptureContext RtlCaptureContext_of_headers
-#define RtlLookupFunctionEntry RtlLookupFunctionEntry_of_headers
-#define RtlVirtualUnwind RtlVirtualUnwind_of_headers
-#define SendDlgItemMessageA SendDlgItemMessageA_of_headers
-#define SendMessageA SendMessageA_of_headers
-#define SetCurrentDirectoryA SetCurrentDirectoryA_of_headers
-#define SetDlgItemTextA SetDlgItemTextA_of_headers
-#define SetEvent SetEvent_of_headers
-#define SetFileAttributesA SetFileAttributesA_of_headers
-#define SetForegroundWindow SetForegroundWindow_of_headers
-#define SetUnhandledExceptionFilter SetUnhandledExceptionFilter_of_headers
-#define SetWindowLongPtrA SetWindowLongPtrA_of_headers
-#define SetWindowPos SetWindowPos_of_headers
-#define SetWindowTextA SetWindowTextA_of_headers
-#define SizeofResource SizeofResource_of_headers
-#define Sleep Sleep_of_headers
-#define TerminateProcess TerminateProcess_of_headers
-#define UnhandledExceptionFilter UnhandledExceptionFilter_of_headers
-#define VerQueryValueA VerQueryValueA_of_headers
-#define WaitForSingleObject WaitForSingleObject_of_headers
-#define WritePrivateProfileStringA WritePrivateProfileStringA_of_headers
-#define __getmainargs __getmainargs_of_headers
-#define _amsg_exit _amsg_exit_of_headers
-#define _cexit _cexit_of_headers
-#define _initterm _initterm_of_headers
-#define _ismbblead _ismbblead_of_headers
-#define _lclose _lclose_of_headers
-#define _llseek _llseek_of_headers
-#define _lopen _lopen_of_headers
-#define _terminate__YAXXZ _terminate__YAXXZ_of_headers
 #define _vsnprintf _vsnprintf_of_headers
-#define lstrcmpA lstrcmpA_of_headers
-#define lstrlenA lstrlenA_of_headers
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdlib.h>
 #include <string.h>
@@ -125,125 +7,7 @@
 #include <stdbool.h>
 #include <stdint.h>
 
-#undef AdjustTokenPrivileges
-#undef AllocateAndInitializeSid
-#undef COMCTL32_17
-#undef CallWindowProcA
-#undef CharNextA
-#undef CharPrevA
-#undef CharUpperA
-#undef CloseHandle
-#undef CreateDirectoryA
-#undef CreateEventA
-#undef CreateFileA
-#undef CreateMutexA
-#undef CreateProcessA
-#undef DeleteFileA
-#undef DialogBoxIndirectParamA
-#undef EnableWindow
-#undef EndDialog
-#undef EnumResourceLanguagesA
-#undef EqualSid
-#undef ExitWindowsEx
-#undef FindClose
-#undef FindFirstFileA
-#undef FindNextFileA
-#undef FindResourceA
-#undef FormatMessageA
-#undef FreeLibrary
-#undef FreeResource
-#undef FreeSid
-#undef GetCurrentDirectoryA
-#undef GetCurrentProcess
-#undef GetCurrentProcessId
-#undef GetCurrentThreadId
-#undef GetDC
-#undef GetDesktopWindow
-#undef GetDeviceCaps
-#undef GetDiskFreeSpaceA
-#undef GetDlgItem
-#undef GetDlgItemTextA
-#undef GetExitCodeProcess
-#undef GetFileAttributesA
-#undef GetFileVersionInfoA
-#undef GetFileVersionInfoSizeA
-#undef GetLastError
-#undef GetModuleFileNameA
-#undef GetModuleHandleW
-#undef GetProcAddress
-#undef GetStartupInfoW
-#undef GetSystemDirectoryA
-#undef GetSystemMetrics
-#undef GetSystemTimeAsFileTime
-#undef GetTempFileNameA
-#undef GetTempPathA
-#undef GetTickCount
-#undef GetTokenInformation
-#undef GetVersion
-#undef GetVersionExA
-#undef GetVolumeInformationA
-#undef GetWindowLongPtrA
-#undef GetWindowRect
-#undef GetWindowsDirectoryA
-#undef GlobalAlloc
-#undef GlobalFree
-#undef GlobalLock
-#undef GlobalUnlock
-#undef IsDBCSLeadByte
-#undef LoadLibraryA
-#undef LoadResource
-#undef LoadStringA
-#undef LocalAlloc
-#undef LocalFree
-#undef LockResource
-#undef LookupPrivilegeValueA
-#undef MessageBeep
-#undef MessageBoxA
-#undef MulDiv
-#undef OpenProcessToken
-#undef OutputDebugStringA
-#undef QueryPerformanceCounter
-#undef RegCloseKey
-#undef RegCreateKeyExA
-#undef RegOpenKeyExA
-#undef RegQueryInfoKeyA
-#undef RegQueryValueExA
-#undef RegSetValueExA
-#undef ReleaseDC
-#undef RemoveDirectoryA
-#undef RtlCaptureContext
-#undef RtlLookupFunctionEntry
-#undef RtlVirtualUnwind
-#undef SendDlgItemMessageA
-#undef SendMessageA
-#undef SetCurrentDirectoryA
-#undef SetDlgItemTextA
-#undef SetEvent
-#undef SetFileAttributesA
-#undef SetForegroundWindow
-#undef SetUnhandledExceptionFilter
-#undef SetWindowLongPtrA
-#undef SetWindowPos
-#undef SetWindowTextA
-#undef SizeofResource
-#undef Sleep
-#undef TerminateProcess
-#undef UnhandledExceptionFilter
-#undef VerQueryValueA
-#undef WaitForSingleObject
-#undef WritePrivateProfileStringA
-#undef __getmainargs
-#undef _amsg_exit
-#undef _cexit
-#undef _initterm
-#undef _ismbblead
-#undef _lclose
-#undef _llseek
-#undef _lopen
-#undef _terminate__YAXXZ
 #undef _vsnprintf
-#undef lstrcmpA
-#undef lstrlenA
 typedef uint8_t _BYTE;
 typedef uint16_t _WORD;
 typedef uint32_t _DWORD;
@@ -287,11 +51,9 @@ struct struct_30 { // 136 bytes
   unsigned __int8 unknown_0[4];
   int f_4;
   int f_8;
-  unsigned __int8 unknown_c[16];
-  int f_1c;
+  unsigned __int8 unknown_c[20];
   int f_20;
-  unsigned __int8 unknown_24[16];
-  int f_34;
+  unsigned __int8 unknown_24[20];
   int f_38;
   unsigned __int8 unknown_3c[64];
   int f_7c;
@@ -559,7 +321,7 @@ __int64 sub_10000c73c();
 __int64 sub_10000c798();
 void sub_10000c7e4();
 void sub_10000c9c8();
-void sub_10000c9d4(void *a1, unsigned __int8 a2, _QWORD size);
+void sub_10000c9d4(void *a1, unsigned __int8 a2, _QWORD a3);
 __int64 sub_100001a58();
 __int64 sub_100001b10();
 __int64 sub_100001b7c();
@@ -631,8 +393,14 @@ __declspec(align(16)) struct data_10000f460 data_10000f460 = {
   1,
   "SHBrowseForFolder",
   2,
-  {83, 72, 71, 101, 116, 80, 97, 116, 104, 70, 114, 111, 109, 73, 68, 76, 105, 115, 116, 0, 0, 0, 0, 0, 68, 101, 102, 97, 117, 108, 116, 73, 
-  110, 115, 116, 97, 108, 108, 0, 0, 68, 101, 102, 97, 117, 108, 116, 73, 110, 115, 116, 97, 108, 108},
+  "SHGetPathFromIDList\000"
+  "\000"
+  "\000"
+  "\000"
+  "\000"
+  "DefaultInstall\000"
+  "\000"
+  "DefaultInstall",
 };
 struct data_10000f5c8 { // next to each other, as in the program
   unsigned __int8 byte_10000f5c8[56]; // its end is not proven
@@ -682,9 +450,8 @@ struct data_10000f5c8 data_10000f5c8 = {
   "wextract_cleanup%d",
   "System\\CurrentControlSet\\Control\\Session Manager\\FileRenameOperations",
   "%s /D:%s",
-  {114, 117, 110, 100, 108, 108, 51, 50, 46, 101, 120, 101, 32, 37, 115, 97, 100, 118, 112, 97, 99, 107, 46, 100, 108, 108, 44, 68, 101, 108, 
-  78, 111, 100, 101, 82, 117, 110, 68, 76, 76, 51, 50, 32, 34, 37, 115, 34, 0, 67, 111, 109, 109, 97, 110, 100, 46, 99, 111, 109, 32, 47, 99, 
-  32, 37, 115},
+  "rundll32.exe %sadvpack.dll,DelNodeRunDLL32 \"%s\"\000"
+  "Command.com /c %s",
 };
 __int64 qword_10000f770;
 struct data_10000f800 { // next to each other, as in the program
@@ -796,9 +563,9 @@ int dword_100011740[9];
 
 __int64 sub_100003458(_QWORD a1, _QWORD a2, _QWORD a3)
 {
-  __int64 version;
-  __int64 module;
-  __int64 procedure_address;
+  __int64 v1;
+  __int64 v2;
+  __int64 v3;
   __int64 v4;
   __int64 v5;
   unsigned int v6;
@@ -807,13 +574,13 @@ __int64 sub_100003458(_QWORD a1, _QWORD a2, _QWORD a3)
   __int64 v9;
   __int64 v10;
 
-  version = GetVersion();
-  if ((int)version >= 0 && (unsigned __int8)version >= 6) {
-    module = GetModuleHandleW(sub_100001728);
-    if (module != 0) {
-      procedure_address = GetProcAddress(module, sub_100001748);
-      if (procedure_address != 0) {
-        (*(code *)procedure_address)(0, 1, 0, 0);
+  v1 = GetVersion();
+  if ((int)v1 >= 0 && (unsigned __int8)v1 >= 6) {
+    v2 = GetModuleHandleW(sub_100001728);
+    if (v2 != 0) {
+      v3 = GetProcAddress(v2, sub_100001748);
+      if (v3 != 0) {
+        (*(code *)v3)(0, 1, 0, 0);
       }
     }
   }
@@ -879,12 +646,12 @@ __int64 sub_100003594(_QWORD a1, _QWORD a2)
     unsigned __int8 unknown_148[32];
   } LocalFrame;
   __int64 v1;
-  __int64 event;
+  __int64 v2;
   __int64 v3;
   unsigned int v4;
   __int64 v5;
-  __int64 mutex;
-  __int64 error_code;
+  __int64 v6;
+  __int64 v7;
   __int64 v8;
   __int64 v9;
   int v10;
@@ -907,9 +674,9 @@ __int64 sub_100003594(_QWORD a1, _QWORD a2)
   dword_100010878 = 1;
   v1 = sub_100005680(sub_10000175c,&byte_1000105d8, 127);
   if ((int)v1 != 0 && (unsigned int)v1 < 129) {
-    event = CreateEventA(0, 1, 1, 0);
-    qword_100010450 = event;
-    SetEvent(event);
+    v2 = CreateEventA(0, 1, 1, 0);
+    qword_100010450 = v2;
+    SetEvent(v2);
     v3 = sub_100005680(sub_100001768,&dword_100010ec4, 4);
     if ((int)v3 != 0) {
       v4 = dword_100010ec4[0];
@@ -920,12 +687,12 @@ __int64 sub_100003594(_QWORD a1, _QWORD a2)
           frame.f_28 = 0;
           goto LABEL_10000367e;
         }
-        mutex = CreateMutexA(0, 1,(__int64 *)&frame.f_30);
-        qword_100010458 = mutex;
-        if (mutex != 0) {
+        v6 = CreateMutexA(0, 1,(__int64 *)&frame.f_30);
+        qword_100010458 = v6;
+        if (v6 != 0) {
           // never ran
-          error_code = GetLastError();
-          if ((int)error_code == 183) {
+          v7 = GetLastError();
+          if ((int)v7 == 183) {
             if (*(char *)&dword_100010ec4 < 0) {
               frame.f_28 = 0;
               *(int *)((__int64)&frame + 0x20) = 16;
@@ -1042,7 +809,7 @@ __int64 sub_1000038a8(void)
   __int64 v3;
   __int64 v4;
   __int64 v5;
-  __int64 procedure_address;
+  __int64 v6;
   __int64 v7;
   int v8;
   __int64 v9;
@@ -1089,9 +856,9 @@ LABEL_1000038fc:
       sub_100007ddc((__int64 *)&frame.f_30, 261, sub_100001610);
       v5 = LoadLibraryA((__int64 *)&frame.f_30);
       if (v5 != 0) {
-        procedure_address = GetProcAddress(v5, sub_100001798);
-        if (procedure_address != 0) {
-          (*(code *)procedure_address)(&byte_100010670, 0, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50, frame.f_58);
+        v6 = GetProcAddress(v5, sub_100001798);
+        if (v6 != 0) {
+          (*(code *)v6)(&byte_100010670, 0, 0, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50, frame.f_58);
         }
       }
       FreeLibrary(v5);
@@ -2798,12 +2565,12 @@ __int64 sub_10000c73c(struct_54 *a1)
 
 __int64 sub_10000c798(unsigned int a1)
 {
-  __int64 module;
+  __int64 v1;
   struct_55 *v2;
 
-  module = GetModuleHandleW(0);
-  if (module != 0) {
-    v2 = sub_10000c73c(module);
+  v1 = GetModuleHandleW(0);
+  if (v1 != 0) {
+    v2 = sub_10000c73c(v1);
     if (v2 != (struct_55 *)0x0) {
       if (v2->f_5c == 2) {
         return 2;
@@ -2822,8 +2589,8 @@ void sub_10000c7e4(void)
 {
   unsigned __int64 v1;
   unsigned __int64 v2;
-  __int64 process_id;
-  __int64 thread_id;
+  __int64 v3;
+  __int64 v4;
   __int64 v5;
   unsigned __int64 v6;
   __int64 v7;
@@ -2836,10 +2603,10 @@ void sub_10000c7e4(void)
   if (v1 == 0x2b992ddfa232LL) {
     GetSystemTimeAsFileTime(auStack_res8);
     v2 = (unsigned __int64)auStack_res8[0];
-    process_id = GetCurrentProcessId();
-    thread_id = GetCurrentThreadId();
+    v3 = GetCurrentProcessId();
+    v4 = GetCurrentThreadId();
     v5 = GetTickCount();
-    v6 = v2 ^ (unsigned int)process_id ^ (unsigned __int64)(unsigned int)thread_id ^ (unsigned __int64)(unsigned int)v5;
+    v6 = v2 ^ (unsigned int)v3 ^ (unsigned __int64)(unsigned int)v4 ^ (unsigned __int64)(unsigned int)v5;
     QueryPerformanceCounter(auStack_res8 + 1);
     v7 = (auStack_res8[1] ^ (__int64)v6) & 0xffffffffffffULL;
     v8 = v7 == 0x2b992ddfa232LL ? 0x2b992ddfa233ULL : (unsigned __int64)v7;
@@ -2853,21 +2620,21 @@ void sub_10000c7e4(void)
 
 // function at 0xc9c8, read from the machine it runs on
 
-void sub_10000c9c8(void *a1, void *a2, _QWORD size)
+void sub_10000c9c8(void *a1, void *a2, _QWORD a3)
 {
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  memcpy(a1, a2, size);
+  memcpy(a1, a2, a3);
   return;
 }
 
 // function at 0xc9d4, read from the machine it runs on
 
-void sub_10000c9d4(void *a1, unsigned __int8 a2, _QWORD size)
+void sub_10000c9d4(void *a1, unsigned __int8 a2, _QWORD a3)
 {
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  memset(a1, a2, size);
+  memset(a1, a2, a3);
   return;
 }
 
@@ -3007,7 +2774,7 @@ __int64 sub_100001b7c(int *a1)
   } LocalFrame;
   __int64 v1;
   unsigned __int8 v2;
-  __int64 procedure_address;
+  __int64 v3;
   __int64 v4;
   unsigned __int64 v5;
   __int64 v6;
@@ -3022,8 +2789,8 @@ __int64 sub_100001b7c(int *a1)
   }
   else {
     // never ran
-    procedure_address = GetProcAddress(v1, sub_100001620);
-    if (procedure_address == 0) {
+    v3 = GetProcAddress(v1, sub_100001620);
+    if (v3 == 0) {
       v2 = 0;
     }
     else {
@@ -3037,7 +2804,7 @@ __int64 sub_100001b7c(int *a1)
       *a1 = 0;
       v4 = AllocateAndInitializeSid((int *)&frame.f_68, 2, 32, 544, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50);
       if ((int)v4 != 0) {
-        (*(code *)procedure_address)(0, frame.f_60, a1, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50, frame.f_58);
+        (*(code *)v3)(0, frame.f_60, a1, 0, frame.f_20, frame.f_28, frame.f_30, frame.f_38, frame.f_40, frame.f_48, frame.f_50, frame.f_58);
         FreeSid(frame.f_60);
       }
       v2 = 1;
@@ -3090,7 +2857,7 @@ __int64 sub_100001c80(void)
   __int64 v3;
   __int64 v4;
   __int64 v5;
-  __int64 error_code;
+  __int64 v6;
   struct_8 *v7;
   __int64 v8;
   __int64 v9;
@@ -3117,8 +2884,8 @@ __int64 sub_100001c80(void)
         frame.f_20 = (__int64)&frame + 0x64;
         v5 = GetTokenInformation(frame.f_68, 2, 0, 0,(int *)&frame.f_64);
         if ((int)v5 == 0) {
-          error_code = GetLastError();
-          if ((int)error_code == 122) {
+          v6 = GetLastError();
+          if ((int)v6 == 122) {
             v7 = (struct_8 *)LocalAlloc(0,(unsigned __int64)(unsigned int)frame.f_64);
             if (v7 != (struct_8 *)0x0) {
               frame.f_20 = (__int64)&frame + 0x64;
@@ -3330,7 +3097,7 @@ __int64 sub_100002564(void)
     frame.f_20 = 0;
     frame.f_38 = 1;
     frame.f_44 = 2;
-    v4 = AdjustTokenPrivileges(frame.f_30, 0,(int *)&frame.f_38, 0, 0LL);
+    v4 = AdjustTokenPrivileges(frame.f_30, 0,(int *)&frame.f_38, 0, 0LL, 0LL);
     CloseHandle(frame.f_30);
     if ((int)v4 == 0) {
       v3 = 1270;
@@ -3387,10 +3154,10 @@ __int64 sub_100002658(void)
   int v3;
   __int64 v4;
   __int64 v5;
-  __int64 procedure_address;
+  __int64 v6;
   __int64 v7;
   int v8;
-  __int64 length;
+  __int64 v9;
   __int64 v10;
   __int64 v11;
   __int64 v12;
@@ -3438,9 +3205,9 @@ LABEL_100002752:
       sub_100007ddc((__int64)&frame + 0x170, 260, sub_1000016b0);
       v5 = LoadLibraryA((__int64)&frame + 0x170);
       if (v5 != 0) {
-        procedure_address = GetProcAddress(v5, sub_1000016c0);
+        v6 = GetProcAddress(v5, sub_1000016c0);
         FreeLibrary(v5);
-        if (procedure_address != 0) {
+        if (v6 != 0) {
           v7 = GetSystemDirectoryA((__int64)&frame + 0x60, 260);
           if ((int)v7 == 0) {
             v8 = 1;
@@ -3451,8 +3218,8 @@ LABEL_100002752:
           goto LABEL_1000027ee;
         }
       }
-      length = GetModuleFileNameA((*(__int64 *)&qword_100010ee0),(__int64)&frame + 0x60, 260);
-      if ((int)length == 0) {
+      v9 = GetModuleFileNameA((*(__int64 *)&qword_100010ee0),(__int64)&frame + 0x60, 260);
+      if ((int)v9 == 0) {
         goto LABEL_10000285f;
       }
       v8 = 0;
@@ -4087,7 +3854,7 @@ __int64 sub_100003e00(_QWORD a1, int a2, __int64 a3)
   __int64 v1;
   __int64 v2;
   unsigned __int8 v3;
-  __int64 file_attributes;
+  __int64 v4;
   __int64 v5;
   __int64 v6;
   __int64 v7;
@@ -4122,8 +3889,8 @@ __int64 sub_100003e00(_QWORD a1, int a2, __int64 a3)
                 goto LABEL_100004011;
               }
             }
-            file_attributes = GetFileAttributesA(&byte_100010670);
-            if ((int)file_attributes == -1) {
+            v4 = GetFileAttributesA(&byte_100010670);
+            if ((int)v4 == -1) {
               v5 = sub_100005420(a1, 1354,&byte_100010670, 0, 32, 4);
               if ((int)v5 != 6) {
                 return 1;
@@ -4247,7 +4014,7 @@ __int64 sub_100004e24(_QWORD a1, _QWORD a2)
   frame.f_30 = 0;
   frame.f_28 = 32;
   *(int *)((__int64)&frame + 0x20) = 0;
-  v1 = CreateProcessA(0, a1, 0, 0, frame.f_20,*(__int64 *)((__int64)&frame + 0x28));
+  v1 = CreateProcessA(0, a1, 0, 0, frame.f_20,*(__int64 *)((__int64)&frame + 0x28), 0LL, 0LL, a2,(__int64 *)&frame.f_58);
   if ((int)v1 == 0) {
     // never ran
     v2 = sub_100007924();
@@ -4256,7 +4023,7 @@ __int64 sub_100004e24(_QWORD a1, _QWORD a2)
     frame.f_30 = 0;
     frame.f_28 = 512;
     frame.f_20 = (__int64)&frame + 0x70;
-    FormatMessageA(4096, 0,(unsigned __int64)(unsigned int)v3, 0,(__int64)&frame + 0x70);
+    FormatMessageA(4096, 0,(unsigned __int64)(unsigned int)v3, 0,(__int64)&frame + 0x70,*(__int64 *)((__int64)&frame + 0x28), 0LL);
     frame.f_28 = 0;
     *(int *)((__int64)&frame + 0x20) = 16;
     sub_100005420(0, 1220, a1,(__int64)&frame + 0x70,(int)frame.f_20,(int)*(__int64 *)((__int64)&frame + 0x28));
@@ -4372,9 +4139,9 @@ __int64 sub_100005100(_QWORD a1)
 {
   __int64 v1;
   int v2;
-  __int64 procedure_address;
-  __int64 procedure_address2;
-  __int64 procedure_address3;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
   __int64 v6;
   unsigned __int8 *v7;
   unsigned __int8 *v8;
@@ -4389,12 +4156,12 @@ __int64 sub_100005100(_QWORD a1)
   }
   else {
     // never ran
-    procedure_address = GetProcAddress(v1,&byte_10000f490);
-    if (procedure_address != 0) {
-      procedure_address2 = GetProcAddress(v1, 195);
-      if (procedure_address2 != 0) {
-        procedure_address3 = GetProcAddress(v1,&byte_10000f4a8);
-        if (procedure_address3 != 0) {
+    v3 = GetProcAddress(v1,&byte_10000f490);
+    if (v3 != 0) {
+      v4 = GetProcAddress(v1, 195);
+      if (v4 != 0) {
+        v5 = GetProcAddress(v1,&byte_10000f4a8);
+        if (v5 != 0) {
           if (byte_1000104a0[0] == 0) {
             GetTempPathA(260,&byte_1000104a0);
             v6 = lstrlenA(&byte_1000104a0);
@@ -4414,9 +4181,9 @@ __int64 sub_100005100(_QWORD a1)
           var_68.f_20 = 1;
           var_68.f_28 = sub_1000050d8;
           var_68.f_30 = &byte_1000104a0;
-          v9 = (*(code *)procedure_address)(&var_68);
+          v9 = (*(code *)v3)(&var_68);
           if (v9 != 0) {
-            (*(code *)procedure_address3)(v9,&byte_1000104a0);
+            (*(code *)v5)(v9,&byte_1000104a0);
             if (byte_1000104a0[0] != 0) {
               v10 = (_BYTE *)&byte_10000fcd0;
               while (-(__int64)v10 != -(__int64)&unk_10000fdd4) {
@@ -4434,7 +4201,7 @@ __int64 sub_100005100(_QWORD a1)
 LABEL_100005275:
               *v10 = 0;
             }
-            (*(code *)procedure_address2)(v9);
+            (*(code *)v4)(v9);
           }
           FreeLibrary(v1);
           return byte_10000fcd0[0] != 0;
@@ -4649,7 +4416,7 @@ __int64 sub_1000065cc(__int64 a1, unsigned __int8 *a2)
   __int64 v3;
   unsigned __int8 v4;
   __int64 v5;
-  __int64 file_attributes;
+  __int64 v6;
   __int64 v7;
   unsigned int v8;
   unsigned __int64 v9;
@@ -4687,8 +4454,8 @@ LABEL_100006643:
     *v2 = 0;
     sub_100007ddc(a2, 260,(__int64)var_158_1 + 0x20);
     RemoveDirectoryA(a2);
-    file_attributes = GetFileAttributesA(a2);
-    if ((int)file_attributes == -1) {
+    v6 = GetFileAttributesA(a2);
+    if ((int)v6 == -1) {
       break;
     }
     if (v1 + 1 < 400) {
@@ -4741,8 +4508,8 @@ __int64 sub_100006da4(__int64 a1)
   unsigned __int8 *v4;
   unsigned __int8 v5;
   __int64 v6;
-  __int64 file_handle;
-  unsigned __int64 file_attributes;
+  __int64 v7;
+  unsigned __int64 v8;
   __int64 v9;
 
   v1 = lstrlenA(a1);
@@ -4780,12 +4547,12 @@ LABEL_100006e55:
       }
     }
     sub_100007ddc(v3,(int)v1 + 20, sub_1000018b8);
-    file_handle = CreateFileA(v3, 0x40000000, 0, 0, 1LL, 0x4000080LL, 0LL);
+    v7 = CreateFileA(v3, 0x40000000, 0, 0, 1LL, 0x4000080LL, 0LL);
     LocalFree(v3);
-    if (file_handle != -1) {
-      CloseHandle(file_handle);
-      file_attributes = GetFileAttributesA(a1);
-      if ((int)file_attributes != -1 && (file_attributes & 0x10) != 0) {
+    if (v7 != -1) {
+      CloseHandle(v7);
+      v8 = GetFileAttributesA(a1);
+      if ((int)v8 != -1 && (v8 & 0x10) != 0) {
         dword_100010488 = 0;
         return 1;
       }
@@ -5047,10 +4814,10 @@ LABEL_10000726a:
 
 __int64 sub_100007924(void)
 {
-  __int64 error_code;
+  __int64 v1;
 
-  error_code = GetLastError();
-  return (unsigned __int64)((int)error_code < 1 ? (unsigned int)error_code : (unsigned int)(unsigned __int16)error_code | 0x80070000U);
+  v1 = GetLastError();
+  return (unsigned __int64)((int)v1 < 1 ? (unsigned int)v1 : (unsigned int)(unsigned __int16)v1 | 0x80070000U);
 }
 
 // function at 0x794c, read from the machine it runs on
@@ -5394,7 +5161,7 @@ __int64 sub_10000c3a8(void)
   var_548[166] = (void *)(qword_10000f100 ^ (__int64)var_548);
   RtlCaptureContext((__int64)var_548 + 0x60);
   v1 = (__int64)var_548[43];
-  v2 = RtlLookupFunctionEntry(v1,(__int64 *)(var_548 + 8), 0, 0, var_548[4], var_548[5], var_548[6]);
+  v2 = RtlLookupFunctionEntry(v1,(__int64 *)(var_548 + 8), 0, 0, var_548[4], var_548[5], var_548[6], var_548[7]);
   if (v2 == 0) {
     // never ran
     var_548[31] = (void *)((__int64)var_548 + 0x548);
@@ -5528,7 +5295,7 @@ __int64 sub_10000c8a0(_QWORD a1)
 {
   __int64 v1;
   __int64 v2;
-  __int64 process;
+  __int64 v3;
   __int64 var_48 [9];
   __int64 auStack_res8 [4];
 
@@ -5555,8 +5322,8 @@ __int64 sub_10000c8a0(_QWORD a1)
   var_48[6] = qword_10000f108;
   SetUnhandledExceptionFilter(0);
   UnhandledExceptionFilter(sub_100001598);
-  process = GetCurrentProcess();
-  return TerminateProcess(process, 0xc0000409LL);
+  v3 = GetCurrentProcess();
+  return TerminateProcess(v3, 0xc0000409LL);
 }
 
 // machine code of start.exe: 65 written of 75

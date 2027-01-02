@@ -1,23 +1,3 @@
-#define CloseHandle CloseHandle_of_headers
-#define CreateFileA CreateFileA_of_headers
-#define GetCurrentProcess GetCurrentProcess_of_headers
-#define GetCurrentProcessId GetCurrentProcessId_of_headers
-#define GetCurrentThreadId GetCurrentThreadId_of_headers
-#define GetFileSize GetFileSize_of_headers
-#define GetModuleHandleA GetModuleHandleA_of_headers
-#define GetProcessHeap GetProcessHeap_of_headers
-#define GetSystemTimeAsFileTime GetSystemTimeAsFileTime_of_headers
-#define GetTickCount GetTickCount_of_headers
-#define GetVersionExA GetVersionExA_of_headers
-#define HeapAlloc HeapAlloc_of_headers
-#define HeapFree HeapFree_of_headers
-#define LoadLibraryA LoadLibraryA_of_headers
-#define QueryPerformanceCounter QueryPerformanceCounter_of_headers
-#define ReadFile ReadFile_of_headers
-#define VirtualAlloc VirtualAlloc_of_headers
-#define VirtualFree VirtualFree_of_headers
-#define _controlfp _controlfp_of_headers
-#define _initterm _initterm_of_headers
 #define memcpy memcpy_of_headers
 #define memset memset_of_headers
 #define printf printf_of_headers
@@ -27,26 +7,6 @@
 #include <stdbool.h>
 #include <stdint.h>
 
-#undef CloseHandle
-#undef CreateFileA
-#undef GetCurrentProcess
-#undef GetCurrentProcessId
-#undef GetCurrentThreadId
-#undef GetFileSize
-#undef GetModuleHandleA
-#undef GetProcessHeap
-#undef GetSystemTimeAsFileTime
-#undef GetTickCount
-#undef GetVersionExA
-#undef HeapAlloc
-#undef HeapFree
-#undef LoadLibraryA
-#undef QueryPerformanceCounter
-#undef ReadFile
-#undef VirtualAlloc
-#undef VirtualFree
-#undef _controlfp
-#undef _initterm
 #undef memcpy
 #undef memset
 #undef printf
@@ -1057,16 +1017,16 @@ int __stdcall sub_100213c(int a1)
 
 int __cdecl sub_10021a2(int a1)
 {
-  int module;
+  int v1;
   int v2;
   unsigned __int16 v3;
 
-  module = GetModuleHandleA(0);
-  if (module == 0) {
+  v1 = GetModuleHandleA(0);
+  if (v1 == 0) {
     // never ran
     return a1;
   }
-  v2 = sub_100213c(module);
+  v2 = sub_100213c(v1);
   if (v2 == 0) {
     // never ran
     return a1;
@@ -1089,8 +1049,8 @@ int __cdecl sub_10021e1(void)
   unsigned int v1;
   unsigned int v2;
   unsigned int v3;
-  unsigned int process_id;
-  unsigned int thread_id;
+  unsigned int v4;
+  unsigned int v5;
   unsigned int v6;
   unsigned int v7;
   unsigned int v8;
@@ -1106,10 +1066,10 @@ int __cdecl sub_10021e1(void)
     GetSystemTimeAsFileTime(var_C);
     v2 = (unsigned int)var_C[1];
     v3 = (unsigned int)var_C[0];
-    process_id = GetCurrentProcessId();
-    thread_id = GetCurrentThreadId();
+    v4 = GetCurrentProcessId();
+    v5 = GetCurrentThreadId();
     v6 = GetTickCount();
-    v7 = v2 ^ v3 ^ process_id ^ thread_id ^ v6;
+    v7 = v2 ^ v3 ^ v4 ^ v5 ^ v6;
     QueryPerformanceCounter(var_14);
     v8 = (unsigned int)var_14[1] ^ (unsigned int)var_14[0];
     v9 = v7 ^ v8;
@@ -1194,7 +1154,7 @@ int __stdcall sub_1001410(int a1)
   int v2;
   int v3;
   int v4;
-  int backslash;
+  int v5;
   int v6;
   int v7;
   int v8;
@@ -1226,8 +1186,8 @@ int __stdcall sub_1001410(int a1)
     }
     frame.f_214 = v4 - 8;
     memcpy(&frame,*(int *)(v4 + 32),(unsigned int)*(_WORD *)(v4 + 30));
-    backslash = wcsrchr(&frame, 92);
-    v6 = backslash + 2;
+    v5 = wcsrchr(&frame, 92);
+    v6 = v5 + 2;
     frame.f_21c = v6;
     for (v7 = v6; *(_WORD *)v7 != 0; v7 += 2) {
     }
@@ -1261,7 +1221,7 @@ unsigned __int8 __cdecl sub_1001600(void)
   int v1;
   int v2;
   int v3;
-  int process;
+  int v4;
   int v5;
   int var_30 [2];
   int var_28;
@@ -1295,8 +1255,8 @@ unsigned __int8 __cdecl sub_1001600(void)
   sub_10012a0(var_30[1], 0x57405c3,&frame);
   if (frame.f_0 != 0) {
     // never ran
-    process = GetCurrentProcess();
-    v5 = (int)(*(unsigned __int64 (__fastcall *)(int, int, int, int, int, int, int))frame.f_0)(0, 0, process, 26, var_30, 4,&var_28);
+    v4 = GetCurrentProcess();
+    v5 = (int)(*(unsigned __int64 (__fastcall *)(int, int, int, int, int, int, int))frame.f_0)(0, 0, v4, 26, var_30, 4,&var_28);
     if (v5 == 0 && var_30[0] != 0) {
       frame.f_7 = 1;
     }
@@ -1327,7 +1287,7 @@ int __cdecl sub_10016f0(void)
 int __stdcall sub_1001740(unsigned int a1)
 {
   int v1;
-  unsigned int index;
+  unsigned int v2;
   int v3;
 
   v1 = sub_10016f0();
@@ -1335,9 +1295,9 @@ int __stdcall sub_1001740(unsigned int a1)
     // never ran
     return v1;
   }
-  for (index = 0; (*(_DWORD *)&dword_1003000) >> 2 > index; index++) {
+  for (v2 = 0; (*(_DWORD *)&dword_1003000) >> 2 > v2; v2++) {
     // never ran
-    v3 = v1 + (int)index * 4;
+    v3 = v1 + (int)v2 * 4;
     *(int *)v3 ^= a1;
   }
   _X64Call__YG_KPAX_Z();
@@ -1362,7 +1322,7 @@ unsigned __int8 __stdcall sub_1001910(int a1, int a2, int a3)
   } LocalFrame;
   int v1;
   int v2;
-  int heap;
+  int v3;
   int v4;
   int v5;
   LocalFrame frame;
@@ -1385,8 +1345,8 @@ unsigned __int8 __stdcall sub_1001910(int a1, int a2, int a3)
     v2 = GetFileSize(v1, 0);
     frame.f_c = v2;
     if (v2 != 0) {
-      heap = GetProcessHeap();
-      v4 = HeapAlloc(heap, 0, v2);
+      v3 = GetProcessHeap();
+      v4 = HeapAlloc(v3, 0, v2);
       frame.f_8 = v4;
       if (v4 != 0) {
         frame.f_0 = 0;
@@ -1408,13 +1368,13 @@ unsigned __int8 __stdcall sub_1001910(int a1, int a2, int a3)
 void __cdecl sub_1001a0d(int a1)
 {
   int v1;
-  int heap;
+  int v2;
 
   if (*(_BYTE *)(a1 - 25) == 0) {
     // never ran
     v1 = *(int *)(a1 - 36);
-    heap = GetProcessHeap();
-    HeapFree(heap, 0, v1);
+    v2 = GetProcessHeap();
+    HeapFree(v2, 0, v1);
   }
   if (*(int *)(a1 - 40) == 0) {
     // never ran
@@ -1577,26 +1537,26 @@ __int64 __cdecl sub_1001fc0(int a1, unsigned int a2)
   int v1;
   int v2;
   unsigned __int16 v3;
-  unsigned int count;
+  unsigned int v4;
   int v5;
-  unsigned int index;
+  unsigned int v6;
   int v7;
   unsigned int v8;
 
   v1 = *(int *)(a1 + 60);
   v2 = v1 + a1;
   v3 = *(_WORD *)(v2 + 20);
-  count = *(_WORD *)(v2 + 6);
+  v4 = *(_WORD *)(v2 + 6);
   v5 = v3 + v1 + a1;
-  for (index = 0; index < count; index++) {
+  for (v6 = 0; v6 < v4; v6++) {
     // never ran
-    v7 = v5 + (int)index * 40;
+    v7 = v5 + (int)v6 * 40;
     v8 = *(_DWORD *)(v7 + 36);
     if (a2 >= v8 && *(_DWORD *)(v7 + 32) + v8 > a2) {
-      return CONCAT44(index,(unsigned int)v7 + 24);
+      return CONCAT44(v6,(unsigned int)v7 + 24);
     }
   }
-  return CONCAT44(index, 0);
+  return CONCAT44(v6, 0);
 }
 
 

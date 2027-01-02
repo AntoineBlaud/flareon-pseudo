@@ -100,10 +100,10 @@ int __cdecl sub_4489f3(void)
 
 int __cdecl sub_448a23(int a1, int a2, int a3)
 {
-  int index;
+  int v1;
 
-  for (index = 0; a3 > index; index++) {
-    *(_BYTE *)(a1 + index) = *(_BYTE *)(a2 + index);
+  for (v1 = 0; a3 > v1; v1++) {
+    *(_BYTE *)(a1 + v1) = *(_BYTE *)(a2 + v1);
   }
   return a1;
 }
