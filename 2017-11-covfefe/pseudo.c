@@ -259,16 +259,6 @@ int __cdecl sub_401190(void)
   return 0;
 }
 
-// 0x11ea is the import printf
-
-// 0x11f0 is the import scanf
-
-// 0x11f6 is the import srand
-
-// 0x11fc is the import rand
-
-// 0x1202 is the import time
-
 // machine code of covfefe.exe: 3 written of 8
 //   not written: sub_11ea (printf): only jumps to the import printf
 //   not written: sub_11f0 (scanf): only jumps to the import scanf

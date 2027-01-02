@@ -1,3 +1,5 @@
+#define _CRT_SECURE_NO_WARNINGS
+#include <stdio.h>
 #include <intrin.h>
 #include <stdarg.h>
 #include <stdbool.h>
@@ -9,21 +11,11 @@ typedef uint32_t _DWORD;
 typedef uint64_t _QWORD;
 typedef uint64_t code(); // a function reached through an address: what it takes is not known
 
-typedef struct struct_1 struct_1;
-typedef struct struct_5 struct_5;
-typedef struct struct_6 struct_6;
-typedef struct struct_7 struct_7;
-typedef struct struct_8 struct_8;
 typedef struct struct_11 struct_11;
-typedef struct struct_12 struct_12;
-typedef struct struct_13 struct_13;
-typedef struct struct_14 struct_14;
 typedef struct struct_15 struct_15;
 typedef struct struct_16 struct_16;
 typedef struct struct_17 struct_17;
 typedef struct struct_18 struct_18;
-typedef struct struct_19 struct_19;
-typedef struct struct_20 struct_20;
 typedef struct struct_21 struct_21;
 typedef struct struct_22 struct_22;
 typedef struct struct_23 struct_23;
@@ -90,67 +82,76 @@ typedef struct struct_83 struct_83;
 typedef struct struct_84 struct_84;
 typedef struct struct_85 struct_85;
 typedef struct struct_86 struct_86;
+typedef struct struct_87 struct_87;
 typedef struct struct_88 struct_88;
 typedef struct struct_89 struct_89;
+typedef struct struct_90 struct_90;
 typedef struct struct_91 struct_91;
 typedef struct struct_92 struct_92;
 typedef struct struct_93 struct_93;
+typedef struct struct_94 struct_94;
+typedef struct struct_95 struct_95;
 typedef struct struct_96 struct_96;
+typedef struct struct_97 struct_97;
+typedef struct struct_98 struct_98;
+typedef struct struct_99 struct_99;
+typedef struct struct_100 struct_100;
+typedef struct struct_101 struct_101;
 
 #pragma pack(push, 1)
-struct struct_1 { // 64 bytes
+struct struct_11 { // 64 bytes
   unsigned __int16 f_0;
   unsigned __int8 unknown_2[58];
   int f_3c;
 };
 
-struct struct_5 { // 24 bytes
+struct struct_15 { // 24 bytes
   int f_0;
   unsigned __int8 unknown_4[4];
   __int64 f_8;
-  struct_5 *f_10;
+  struct_15 *f_10;
 };
 
-struct struct_6 { // 8 bytes
+struct struct_16 { // 8 bytes
   int f_0;
   int f_4;
 };
 
-struct struct_7 { // 32 bytes
+struct struct_17 { // 32 bytes
   __int64 f_0;
   __int64 f_8;
   __int64 f_10;
   __int64 f_18;
 };
 
-struct struct_8 { // 8 bytes
-  struct_8 *f_0;
+struct struct_18 { // 8 bytes
+  struct_18 *f_0;
 };
 
-struct struct_11 { // 72 bytes
-  struct_20 *f_0;
+struct struct_21 { // 72 bytes
+  struct_30 *f_0;
   unsigned __int8 unknown_8[56];
   __int64 f_40;
 };
 
-struct struct_12 { // 72 bytes
-  struct_91 *f_0;
+struct struct_22 { // 72 bytes
+  struct_96 *f_0;
   unsigned __int8 unknown_8[56];
   __int64 f_40;
 };
 
-struct struct_13 { // 72 bytes
+struct struct_23 { // 72 bytes
   unsigned __int8 unknown_0[64];
   __int64 f_40;
 };
 
-struct struct_14 { // 72 bytes
-  struct_39 *f_0;
+struct struct_24 { // 72 bytes
+  struct_49 *f_0;
   unsigned __int8 unknown_8[56];
   __int64 f_40;
 };
 
-struct struct_15 { // 440 bytes
+struct struct_25 { // 440 bytes
   __int64 f_0;
   __int64 f_8;
   __int64 f_10;
@@ -186,8 +187,8 @@ struct struct_15 { // 440 bytes
   unsigned __int8 unknown_100[184];
 };
 
-struct struct_16 { // 320 bytes
-  struct_17 *f_0;
+struct struct_26 { // 320 bytes
+  struct_27 *f_0;
   unsigned __int8 unknown_8[48];
   unsigned __int8 f_38;
   __int64 f_39;
@@ -225,65 +226,40 @@ struct struct_16 { // 320 bytes
   unsigned __int8 unknown_139[7];
 };
 
-struct struct_17 { // 64 bytes
+struct struct_27 { // 64 bytes
   unsigned __int8 unknown_0[56];
   __int64 f_38;
 };
 
-struct struct_18 { // 16 bytes
+struct struct_28 { // 16 bytes
   __int64 f_0;
   int f_8;
   unsigned __int8 unknown_c[4];
 };
 
-struct struct_19 { // 32 bytes
+struct struct_29 { // 32 bytes
   void *f_0;
   unsigned __int8 unknown_8[17];
   unsigned __int8 f_19[7];
 };
 
-struct struct_20 { // 56 bytes
+struct struct_30 { // 56 bytes
   unsigned __int8 unknown_0[48];
   code *f_30;
 };
 
-struct struct_21 { // 16 bytes
+struct struct_31 { // 16 bytes
   unsigned __int8 f_0;
   unsigned __int8 unknown_1[7];
-  struct_92 *f_8;
+  struct_97 *f_8;
 };
 
-struct struct_22 { // 24 bytes
+struct struct_32 { // 24 bytes
   unsigned __int8 unknown_0[16];
-  struct_23 *f_10;
+  struct_33 *f_10;
 };
 
-struct struct_23 { // 104 bytes
-  unsigned __int8 unknown_0[16];
-  void *f_10;
-  __int64 f_18;
-  unsigned __int8 unknown_20[1];
-  unsigned __int8 f_21;
-  unsigned __int8 f_22;
-  unsigned __int8 unknown_23[5];
-  void *f_28;
-  __int64 f_30;
-  void *f_38;
-  __int64 f_40;
-  void *f_48;
-  __int64 f_50;
-  int f_58;
-  int f_5c;
-  int f_60;
-  unsigned __int8 unknown_64[4];
-};
-
-struct struct_24 { // 24 bytes
-  unsigned __int8 unknown_0[16];
-  struct_25 *f_10;
-};
-
-struct struct_25 { // 104 bytes
+struct struct_33 { // 104 bytes
   unsigned __int8 unknown_0[16];
   void *f_10;
   __int64 f_18;
@@ -301,189 +277,214 @@ struct struct_25 { // 104 bytes
   int f_5c;
   int f_60;
   unsigned __int8 unknown_64[4];
-};
-
-struct struct_26 { // 24 bytes
-  unsigned __int8 unknown_0[16];
-  struct_27 *f_10;
-};
-
-struct struct_27 { // 104 bytes
-  unsigned __int8 unknown_0[16];
-  void *f_10;
-  __int64 f_18;
-  unsigned __int8 unknown_20[2];
-  int f_22;
-  unsigned __int8 unknown_26[2];
-  void *f_28;
-  __int64 f_30;
-  void *f_38;
-  __int64 f_40;
-  void *f_48;
-  __int64 f_50;
-  int f_58;
-  int f_5c;
-  int f_60;
-  unsigned __int16 f_64[2];
-};
-
-struct struct_28 { // 24 bytes
-  unsigned __int8 unknown_0[16];
-  struct_29 *f_10;
-};
-
-struct struct_29 { // 104 bytes
-  unsigned __int8 unknown_0[16];
-  void *f_10;
-  __int64 f_18;
-  unsigned __int8 unknown_20[2];
-  int f_22;
-  unsigned __int8 unknown_26[2];
-  void *f_28;
-  __int64 f_30;
-  void *f_38;
-  __int64 f_40;
-  void *f_48;
-  __int64 f_50;
-  int f_58;
-  int f_5c;
-  int f_60;
-  unsigned __int16 f_64[2];
-};
-
-struct struct_30 { // 392 bytes
-  unsigned __int8 unknown_0[16];
-  void *f_10;
-  void *f_18;
-  void *f_20;
-  void *f_28;
-  void *f_30;
-  void *f_38;
-  __int64 f_40;
-  void *f_48;
-  __int64 f_50;
-  void *f_58;
-  __int64 f_60;
-  void *f_68;
-  __int64 f_70;
-  void *f_78;
-  __int64 f_80;
-  void *f_88;
-  __int64 f_90;
-  void *f_98;
-  __int64 f_a0;
-  void *f_a8;
-  __int64 f_b0;
-  void *f_b8;
-  __int64 f_c0;
-  void *f_c8;
-  __int64 f_d0;
-  void *f_d8;
-  __int64 f_e0;
-  void *f_e8;
-  __int64 f_f0;
-  void *f_f8;
-  __int64 f_100;
-  void *f_108;
-  __int64 f_110;
-  void *f_118;
-  __int64 f_120;
-  void *f_128;
-  __int64 f_130;
-  void *f_138;
-  __int64 f_140;
-  void *f_148;
-  __int64 f_150;
-  void *f_158;
-  __int64 f_160;
-  void *f_168;
-  __int64 f_170;
-  void *f_178;
-  void *f_180;
-};
-
-struct struct_31 { // 40 bytes
-  void *f_0;
-  int f_8;
-  unsigned __int8 unknown_c[4];
-  struct_30 *f_10;
-  unsigned __int8 unknown_18[8];
-  __int64 f_20;
-};
-
-struct struct_32 { // 392 bytes
-  unsigned __int8 unknown_0[16];
-  void *f_10;
-  void *f_18;
-  void *f_20;
-  void *f_28;
-  void *f_30;
-  void *f_38;
-  __int64 f_40;
-  void *f_48;
-  __int64 f_50;
-  void *f_58;
-  __int64 f_60;
-  void *f_68;
-  __int64 f_70;
-  void *f_78;
-  __int64 f_80;
-  void *f_88;
-  __int64 f_90;
-  void *f_98;
-  __int64 f_a0;
-  void *f_a8;
-  __int64 f_b0;
-  void *f_b8;
-  __int64 f_c0;
-  void *f_c8;
-  __int64 f_d0;
-  void *f_d8;
-  __int64 f_e0;
-  void *f_e8;
-  __int64 f_f0;
-  void *f_f8;
-  __int64 f_100;
-  void *f_108;
-  __int64 f_110;
-  void *f_118;
-  __int64 f_120;
-  void *f_128;
-  __int64 f_130;
-  void *f_138;
-  __int64 f_140;
-  void *f_148;
-  __int64 f_150;
-  void *f_158;
-  __int64 f_160;
-  void *f_168;
-  __int64 f_170;
-  void *f_178;
-  void *f_180;
-};
-
-struct struct_33 { // 40 bytes
-  void *f_0;
-  int f_8;
-  unsigned __int8 unknown_c[4];
-  struct_32 *f_10;
-  unsigned __int8 unknown_18[8];
-  __int64 f_20;
 };
 
 struct struct_34 { // 24 bytes
+  unsigned __int8 unknown_0[16];
+  struct_35 *f_10;
+};
+
+struct struct_35 { // 104 bytes
+  unsigned __int8 unknown_0[16];
+  void *f_10;
+  __int64 f_18;
+  unsigned __int8 unknown_20[1];
+  unsigned __int8 f_21;
+  unsigned __int8 f_22;
+  unsigned __int8 unknown_23[5];
+  void *f_28;
+  __int64 f_30;
+  void *f_38;
+  __int64 f_40;
+  void *f_48;
+  __int64 f_50;
+  int f_58;
+  int f_5c;
+  int f_60;
+  unsigned __int8 unknown_64[4];
+};
+
+struct struct_36 { // 24 bytes
+  unsigned __int8 unknown_0[16];
+  struct_37 *f_10;
+};
+
+struct struct_37 { // 104 bytes
+  unsigned __int8 unknown_0[16];
+  void *f_10;
+  __int64 f_18;
+  unsigned __int8 unknown_20[2];
+  int f_22;
+  unsigned __int8 unknown_26[2];
+  void *f_28;
+  __int64 f_30;
+  void *f_38;
+  __int64 f_40;
+  void *f_48;
+  __int64 f_50;
+  int f_58;
+  int f_5c;
+  int f_60;
+  unsigned __int16 f_64[2];
+};
+
+struct struct_38 { // 24 bytes
+  unsigned __int8 unknown_0[16];
+  struct_39 *f_10;
+};
+
+struct struct_39 { // 104 bytes
+  unsigned __int8 unknown_0[16];
+  void *f_10;
+  __int64 f_18;
+  unsigned __int8 unknown_20[2];
+  int f_22;
+  unsigned __int8 unknown_26[2];
+  void *f_28;
+  __int64 f_30;
+  void *f_38;
+  __int64 f_40;
+  void *f_48;
+  __int64 f_50;
+  int f_58;
+  int f_5c;
+  int f_60;
+  unsigned __int16 f_64[2];
+};
+
+struct struct_40 { // 392 bytes
+  unsigned __int8 unknown_0[16];
+  void *f_10;
+  void *f_18;
+  void *f_20;
+  void *f_28;
+  void *f_30;
+  void *f_38;
+  __int64 f_40;
+  void *f_48;
+  __int64 f_50;
+  void *f_58;
+  __int64 f_60;
+  void *f_68;
+  __int64 f_70;
+  void *f_78;
+  __int64 f_80;
+  void *f_88;
+  __int64 f_90;
+  void *f_98;
+  __int64 f_a0;
+  void *f_a8;
+  __int64 f_b0;
+  void *f_b8;
+  __int64 f_c0;
+  void *f_c8;
+  __int64 f_d0;
+  void *f_d8;
+  __int64 f_e0;
+  void *f_e8;
+  __int64 f_f0;
+  void *f_f8;
+  __int64 f_100;
+  void *f_108;
+  __int64 f_110;
+  void *f_118;
+  __int64 f_120;
+  void *f_128;
+  __int64 f_130;
+  void *f_138;
+  __int64 f_140;
+  void *f_148;
+  __int64 f_150;
+  void *f_158;
+  __int64 f_160;
+  void *f_168;
+  __int64 f_170;
+  void *f_178;
+  void *f_180;
+};
+
+struct struct_41 { // 40 bytes
+  void *f_0;
+  int f_8;
+  unsigned __int8 unknown_c[4];
+  struct_40 *f_10;
+  unsigned __int8 unknown_18[8];
+  __int64 f_20;
+};
+
+struct struct_42 { // 392 bytes
+  unsigned __int8 unknown_0[16];
+  void *f_10;
+  void *f_18;
+  void *f_20;
+  void *f_28;
+  void *f_30;
+  void *f_38;
+  __int64 f_40;
+  void *f_48;
+  __int64 f_50;
+  void *f_58;
+  __int64 f_60;
+  void *f_68;
+  __int64 f_70;
+  void *f_78;
+  __int64 f_80;
+  void *f_88;
+  __int64 f_90;
+  void *f_98;
+  __int64 f_a0;
+  void *f_a8;
+  __int64 f_b0;
+  void *f_b8;
+  __int64 f_c0;
+  void *f_c8;
+  __int64 f_d0;
+  void *f_d8;
+  __int64 f_e0;
+  void *f_e8;
+  __int64 f_f0;
+  void *f_f8;
+  __int64 f_100;
+  void *f_108;
+  __int64 f_110;
+  void *f_118;
+  __int64 f_120;
+  void *f_128;
+  __int64 f_130;
+  void *f_138;
+  __int64 f_140;
+  void *f_148;
+  __int64 f_150;
+  void *f_158;
+  __int64 f_160;
+  void *f_168;
+  __int64 f_170;
+  void *f_178;
+  void *f_180;
+};
+
+struct struct_43 { // 40 bytes
+  void *f_0;
+  int f_8;
+  unsigned __int8 unknown_c[4];
+  struct_42 *f_10;
+  unsigned __int8 unknown_18[8];
+  __int64 f_20;
+};
+
+struct struct_44 { // 24 bytes
   __int64 f_0;
   __int64 f_8;
   __int64 f_10;
 };
 
-struct struct_35 { // 16 bytes
+struct struct_45 { // 16 bytes
   __int64 f_0;
   unsigned __int8 f_8;
   unsigned __int8 unknown_9[7];
 };
 
-struct struct_36 { // 200 bytes
+struct struct_46 { // 200 bytes
   void *f_0;
   __int64 f_8;
   __int64 f_10;
@@ -491,7 +492,7 @@ struct struct_36 { // 200 bytes
   __int64 f_20;
   __int64 f_28;
   __int64 f_30;
-  struct_37 *f_38;
+  struct_47 *f_38;
   int f_40;
   unsigned __int8 unknown_44[4];
   __int64 f_48;
@@ -513,29 +514,29 @@ struct struct_36 { // 200 bytes
   __int64 f_c0;
 };
 
-struct struct_37 { // 16 bytes
+struct struct_47 { // 16 bytes
   unsigned __int8 unknown_0[8];
   __int64 *f_8;
 };
 
-struct struct_38 { // 32 bytes
+struct struct_48 { // 32 bytes
   void *f_0;
   unsigned __int8 unknown_8[17];
   unsigned __int8 f_19[7];
 };
 
-struct struct_39 { // 56 bytes
+struct struct_49 { // 56 bytes
   unsigned __int8 unknown_0[48];
   code *f_30;
 };
 
-struct struct_40 { // 16 bytes
+struct struct_50 { // 16 bytes
   unsigned __int8 f_0;
   unsigned __int8 unknown_1[7];
   void **f_8;
 };
 
-struct struct_41 { // 480 bytes
+struct struct_51 { // 480 bytes
   void *f_0;
   __int64 f_8;
   unsigned __int8 unknown_10[200];
@@ -550,35 +551,7 @@ struct struct_41 { // 480 bytes
   __int64 f_1d8;
 };
 
-struct struct_42 { // 224 bytes
-  void *f_0;
-  __int64 f_8;
-  void *f_10;
-  unsigned __int8 unknown_18[192];
-  void *f_d8;
-};
-
-struct struct_43 { // 576 bytes
-  __int64 f_0;
-  int f_8;
-  unsigned __int8 unknown_c[12];
-  unsigned __int8 f_18;
-  unsigned __int8 unknown_19[7];
-  __int64 f_20;
-  __int64 f_28;
-  __int64 f_30;
-  unsigned __int8 f_38;
-  __int64 f_39;
-  unsigned __int8 unknown_41[240];
-  __int64 f_131;
-  __int64 f_139;
-  unsigned __int8 unknown_141[240];
-  __int64 f_231;
-  unsigned __int8 f_239;
-  unsigned __int8 unknown_23a[6];
-};
-
-struct struct_44 { // 704 bytes
+struct struct_52 { // 704 bytes
   void *f_0;
   int f_8;
   unsigned __int8 unknown_c[4];
@@ -589,7 +562,7 @@ struct struct_44 { // 704 bytes
   unsigned __int8 unknown_29a[38];
 };
 
-struct struct_45 { // 48 bytes
+struct struct_53 { // 48 bytes
   __int64 f_0;
   void *f_8;
   __int64 f_10;
@@ -598,13 +571,13 @@ struct struct_45 { // 48 bytes
   void *f_28;
 };
 
-struct struct_46 { // 16 bytes
+struct struct_54 { // 16 bytes
   unsigned __int8 unknown_0[8];
   int f_8;
   unsigned __int8 unknown_c[4];
 };
 
-struct struct_47 { // 40 bytes
+struct struct_55 { // 40 bytes
   int f_0;
   unsigned __int8 unknown_4[4];
   void **f_8;
@@ -613,122 +586,35 @@ struct struct_47 { // 40 bytes
   void *f_20;
 };
 
-struct struct_48 { // 8 bytes
+struct struct_56 { // 8 bytes
   unsigned __int8 f_0;
   unsigned __int8 f_1;
   unsigned __int8 unknown_2[6];
 };
 
-struct struct_49 { // 24 bytes
-  unsigned __int8 unknown_0[16];
-  struct_50 *f_10;
-};
-
-struct struct_50 { // 104 bytes
-  unsigned __int8 unknown_0[16];
-  void *f_10;
-  __int64 f_18;
-  unsigned __int8 unknown_20[1];
-  unsigned __int8 f_21;
-  unsigned __int8 f_22;
-  unsigned __int8 unknown_23[5];
-  void *f_28;
-  __int64 f_30;
-  void *f_38;
-  __int64 f_40;
-  void *f_48;
-  __int64 f_50;
-  int f_58;
-  int f_5c;
-  int f_60;
-  unsigned __int8 unknown_64[4];
-};
-
-struct struct_51 { // 24 bytes
-  unsigned __int8 unknown_0[16];
-  struct_52 *f_10;
-};
-
-struct struct_52 { // 104 bytes
-  unsigned __int8 unknown_0[16];
-  void *f_10;
-  __int64 f_18;
-  unsigned __int8 unknown_20[1];
-  unsigned __int8 f_21;
-  unsigned __int8 f_22;
-  unsigned __int8 unknown_23[5];
-  void *f_28;
-  __int64 f_30;
-  void *f_38;
-  __int64 f_40;
-  void *f_48;
-  __int64 f_50;
-  int f_58;
-  int f_5c;
-  int f_60;
-  unsigned __int8 unknown_64[4];
-};
-
-struct struct_53 { // 24 bytes
-  unsigned __int8 unknown_0[16];
-  struct_54 *f_10;
-};
-
-struct struct_54 { // 104 bytes
-  unsigned __int8 unknown_0[16];
-  void *f_10;
-  __int64 f_18;
-  unsigned __int8 unknown_20[2];
-  int f_22;
-  unsigned __int8 unknown_26[2];
-  void *f_28;
-  __int64 f_30;
-  void *f_38;
-  __int64 f_40;
-  void *f_48;
-  __int64 f_50;
-  int f_58;
-  int f_5c;
-  int f_60;
-  unsigned __int16 f_64[2];
-};
-
-struct struct_55 { // 24 bytes
-  unsigned __int8 unknown_0[16];
-  struct_56 *f_10;
-};
-
-struct struct_56 { // 104 bytes
-  unsigned __int8 unknown_0[16];
-  void *f_10;
-  __int64 f_18;
-  unsigned __int8 unknown_20[2];
-  int f_22;
-  unsigned __int8 unknown_26[2];
-  void *f_28;
-  __int64 f_30;
-  void *f_38;
-  __int64 f_40;
-  void *f_48;
-  __int64 f_50;
-  int f_58;
-  int f_5c;
-  int f_60;
-  unsigned __int16 f_64[2];
-};
-
 struct struct_57 { // 24 bytes
-  void *f_0;
-  int f_8;
-  unsigned __int8 unknown_c[4];
-  __int64 f_10;
+  unsigned __int8 unknown_0[16];
+  struct_58 *f_10;
 };
 
-struct struct_58 { // 24 bytes
-  void *f_0;
-  int f_8;
-  unsigned __int8 unknown_c[4];
-  __int64 f_10;
+struct struct_58 { // 104 bytes
+  unsigned __int8 unknown_0[16];
+  void *f_10;
+  __int64 f_18;
+  unsigned __int8 unknown_20[1];
+  unsigned __int8 f_21;
+  unsigned __int8 f_22;
+  unsigned __int8 unknown_23[5];
+  void *f_28;
+  __int64 f_30;
+  void *f_38;
+  __int64 f_40;
+  void *f_48;
+  __int64 f_50;
+  int f_58;
+  int f_5c;
+  int f_60;
+  unsigned __int8 unknown_64[4];
 };
 
 struct struct_59 { // 24 bytes
@@ -736,7 +622,94 @@ struct struct_59 { // 24 bytes
   struct_60 *f_10;
 };
 
-struct struct_60 { // 80 bytes
+struct struct_60 { // 104 bytes
+  unsigned __int8 unknown_0[16];
+  void *f_10;
+  __int64 f_18;
+  unsigned __int8 unknown_20[1];
+  unsigned __int8 f_21;
+  unsigned __int8 f_22;
+  unsigned __int8 unknown_23[5];
+  void *f_28;
+  __int64 f_30;
+  void *f_38;
+  __int64 f_40;
+  void *f_48;
+  __int64 f_50;
+  int f_58;
+  int f_5c;
+  int f_60;
+  unsigned __int8 unknown_64[4];
+};
+
+struct struct_61 { // 24 bytes
+  unsigned __int8 unknown_0[16];
+  struct_62 *f_10;
+};
+
+struct struct_62 { // 104 bytes
+  unsigned __int8 unknown_0[16];
+  void *f_10;
+  __int64 f_18;
+  unsigned __int8 unknown_20[2];
+  int f_22;
+  unsigned __int8 unknown_26[2];
+  void *f_28;
+  __int64 f_30;
+  void *f_38;
+  __int64 f_40;
+  void *f_48;
+  __int64 f_50;
+  int f_58;
+  int f_5c;
+  int f_60;
+  unsigned __int16 f_64[2];
+};
+
+struct struct_63 { // 24 bytes
+  unsigned __int8 unknown_0[16];
+  struct_64 *f_10;
+};
+
+struct struct_64 { // 104 bytes
+  unsigned __int8 unknown_0[16];
+  void *f_10;
+  __int64 f_18;
+  unsigned __int8 unknown_20[2];
+  int f_22;
+  unsigned __int8 unknown_26[2];
+  void *f_28;
+  __int64 f_30;
+  void *f_38;
+  __int64 f_40;
+  void *f_48;
+  __int64 f_50;
+  int f_58;
+  int f_5c;
+  int f_60;
+  unsigned __int16 f_64[2];
+};
+
+struct struct_65 { // 24 bytes
+  void *f_0;
+  int f_8;
+  unsigned __int8 unknown_c[4];
+  __int64 f_10;
+};
+
+struct struct_66 { // 24 bytes
+  void *f_0;
+  int f_8;
+  unsigned __int8 unknown_c[4];
+  __int64 f_10;
+};
+
+struct struct_67 { // 24 bytes
+  unsigned __int8 unknown_0[16];
+  struct_68 *f_10;
+};
+
+struct struct_68 { // 80 bytes
   unsigned __int8 unknown_0[16];
   void *f_10;
   __int64 f_18;
@@ -751,12 +724,12 @@ struct struct_60 { // 80 bytes
   unsigned __int8 unknown_4a[6];
 };
 
-struct struct_61 { // 24 bytes
+struct struct_69 { // 24 bytes
   unsigned __int8 unknown_0[16];
-  struct_62 *f_10;
+  struct_70 *f_10;
 };
 
-struct struct_62 { // 152 bytes
+struct struct_70 { // 152 bytes
   unsigned __int8 unknown_0[16];
   void *f_10;
   __int64 f_18;
@@ -771,21 +744,31 @@ struct struct_62 { // 152 bytes
   unsigned __int16 f_94[2];
 };
 
-struct struct_63 { // 24 bytes
+struct struct_71 { // 24 bytes
   void *f_0;
   int f_8;
   unsigned __int8 unknown_c[4];
   __int64 f_10;
 };
 
-struct struct_64 { // 24 bytes
+struct struct_72 { // 24 bytes
   void *f_0;
   int f_8;
   unsigned __int8 unknown_c[4];
   __int64 f_10;
 };
 
-struct struct_65 { // 80 bytes
+struct struct_73 { // 48 bytes
+  unsigned __int8 unknown_0[40];
+  __int64 f_28;
+};
+
+struct struct_74 { // 48 bytes
+  unsigned __int8 unknown_0[40];
+  __int64 f_28;
+};
+
+struct struct_75 { // 80 bytes
   __int64 f_0;
   __int64 f_8;
   __int64 f_10;
@@ -799,7 +782,7 @@ struct struct_65 { // 80 bytes
   unsigned __int8 unknown_4c[4];
 };
 
-struct struct_66 { // 80 bytes
+struct struct_76 { // 80 bytes
   __int64 f_0;
   __int64 f_8;
   __int64 f_10;
@@ -813,7 +796,7 @@ struct struct_66 { // 80 bytes
   unsigned __int8 unknown_4c[4];
 };
 
-struct struct_67 { // 80 bytes
+struct struct_77 { // 80 bytes
   __int64 f_0;
   __int64 f_8;
   __int64 f_10;
@@ -825,251 +808,6 @@ struct struct_67 { // 80 bytes
   __int64 f_40;
   int f_48;
   unsigned __int8 unknown_4c[4];
-};
-
-struct struct_68 { // 272 bytes
-  __int64 f_0;
-  void *f_8;
-  __int64 f_10;
-  __int64 f_18;
-  __int64 f_20;
-  int f_28;
-  unsigned __int8 unknown_2c[4];
-  __int64 f_30;
-  __int64 f_38;
-  int f_40;
-  unsigned __int8 unknown_44[4];
-  __int64 f_48;
-  int f_50;
-  unsigned __int8 unknown_54[116];
-  int f_c8;
-  unsigned __int8 unknown_cc[4];
-  void *f_d0;
-  __int64 f_d8;
-  __int64 f_e0;
-  unsigned __int16 f_e8;
-  unsigned __int8 unknown_ea[6];
-  __int64 f_f0;
-  __int64 f_f8;
-  __int64 f_100;
-  __int64 f_108;
-};
-
-struct struct_69 { // 280 bytes
-  __int64 f_0;
-  __int64 f_8;
-  void *f_10;
-  __int64 f_18;
-  __int64 f_20;
-  __int64 f_28;
-  int f_30;
-  unsigned __int8 unknown_34[4];
-  __int64 f_38;
-  __int64 f_40;
-  int f_48;
-  unsigned __int8 unknown_4c[4];
-  __int64 f_50;
-  int f_58;
-  unsigned __int8 unknown_5c[116];
-  int f_d0;
-  unsigned __int8 unknown_d4[4];
-  void *f_d8;
-  __int64 f_e0;
-  struct_68 *f_e8;
-  unsigned __int16 f_f0;
-  unsigned __int8 unknown_f2[6];
-  __int64 f_f8;
-  __int64 f_100;
-  __int64 f_108;
-  __int64 f_110;
-};
-
-struct struct_70 { // 272 bytes
-  __int64 f_0;
-  void *f_8;
-  __int64 f_10;
-  __int64 f_18;
-  int f_20;
-  unsigned __int8 unknown_24[4];
-  int f_28;
-  unsigned __int8 unknown_2c[4];
-  __int64 f_30;
-  __int64 f_38;
-  int f_40;
-  unsigned __int8 unknown_44[4];
-  __int64 f_48;
-  int f_50;
-  unsigned __int8 unknown_54[116];
-  int f_c8;
-  unsigned __int8 unknown_cc[4];
-  void *f_d0;
-  __int64 f_d8;
-  struct_68 *f_e0;
-  unsigned __int16 f_e8;
-  unsigned __int8 unknown_ea[6];
-  __int64 f_f0;
-  __int64 f_f8;
-  __int64 f_100;
-  __int64 f_108;
-};
-
-struct struct_71 { // 272 bytes
-  __int64 f_0;
-  void *f_8;
-  __int64 f_10;
-  __int64 f_18;
-  __int64 f_20;
-  int f_28;
-  unsigned __int8 unknown_2c[4];
-  __int64 f_30;
-  __int64 f_38;
-  int f_40;
-  unsigned __int8 unknown_44[4];
-  __int64 f_48;
-  int f_50;
-  unsigned __int8 unknown_54[116];
-  int f_c8;
-  unsigned __int8 unknown_cc[4];
-  void *f_d0;
-  __int64 f_d8;
-  __int64 f_e0;
-  unsigned __int16 f_e8;
-  unsigned __int8 unknown_ea[6];
-  __int64 f_f0;
-  __int64 f_f8;
-  __int64 f_100;
-  __int64 f_108;
-};
-
-struct struct_72 { // 80 bytes
-  __int64 f_0;
-  __int64 f_8;
-  __int64 f_10;
-  __int64 f_18;
-  __int64 f_20;
-  __int64 f_28;
-  __int64 f_30;
-  __int64 f_38;
-  __int64 f_40;
-  unsigned __int16 f_48;
-  unsigned __int8 unknown_4a[6];
-};
-
-struct struct_73 { // 80 bytes
-  __int64 f_0;
-  __int64 f_8;
-  __int64 f_10;
-  __int64 f_18;
-  __int64 f_20;
-  __int64 f_28;
-  __int64 f_30;
-  __int64 f_38;
-  __int64 f_40;
-  unsigned __int16 f_48;
-  unsigned __int8 unknown_4a[6];
-};
-
-struct struct_74 { // 80 bytes
-  __int64 f_0;
-  __int64 f_8;
-  __int64 f_10;
-  __int64 f_18;
-  __int64 f_20;
-  __int64 f_28;
-  __int64 f_30;
-  __int64 f_38;
-  __int64 f_40;
-  unsigned __int16 f_48;
-  unsigned __int8 unknown_4a[6];
-};
-
-struct struct_75 { // 272 bytes
-  __int64 f_0;
-  void *f_8;
-  __int64 f_10;
-  __int64 f_18;
-  __int64 f_20;
-  int f_28;
-  unsigned __int8 unknown_2c[4];
-  __int64 f_30;
-  __int64 f_38;
-  int f_40;
-  unsigned __int8 unknown_44[4];
-  __int64 f_48;
-  int f_50;
-  unsigned __int8 unknown_54[116];
-  int f_c8;
-  unsigned __int8 unknown_cc[4];
-  void *f_d0;
-  __int64 f_d8;
-  __int64 f_e0;
-  unsigned __int16 f_e8;
-  unsigned __int8 f_ea;
-  unsigned __int8 unknown_eb[5];
-  __int64 f_f0;
-  __int64 f_f8;
-  __int64 f_100;
-  __int64 f_108;
-};
-
-struct struct_76 { // 280 bytes
-  __int64 f_0;
-  __int64 f_8;
-  void *f_10;
-  __int64 f_18;
-  __int64 f_20;
-  __int64 f_28;
-  int f_30;
-  unsigned __int8 unknown_34[4];
-  __int64 f_38;
-  __int64 f_40;
-  int f_48;
-  unsigned __int8 unknown_4c[4];
-  __int64 f_50;
-  int f_58;
-  unsigned __int8 unknown_5c[116];
-  int f_d0;
-  unsigned __int8 unknown_d4[4];
-  void *f_d8;
-  __int64 f_e0;
-  struct_75 *f_e8;
-  unsigned __int16 f_f0;
-  unsigned __int8 f_f2;
-  unsigned __int8 unknown_f3[5];
-  __int64 f_f8;
-  __int64 f_100;
-  __int64 f_108;
-  __int64 f_110;
-};
-
-struct struct_77 { // 272 bytes
-  __int64 f_0;
-  void *f_8;
-  __int64 f_10;
-  __int64 f_18;
-  int f_20;
-  unsigned __int8 unknown_24[4];
-  int f_28;
-  unsigned __int8 unknown_2c[4];
-  __int64 f_30;
-  __int64 f_38;
-  int f_40;
-  unsigned __int8 unknown_44[4];
-  __int64 f_48;
-  int f_50;
-  unsigned __int8 unknown_54[116];
-  int f_c8;
-  unsigned __int8 unknown_cc[4];
-  void *f_d0;
-  __int64 f_d8;
-  struct_75 *f_e0;
-  unsigned __int16 f_e8;
-  unsigned __int8 f_ea;
-  unsigned __int8 unknown_eb[5];
-  __int64 f_f0;
-  __int64 f_f8;
-  __int64 f_100;
-  __int64 f_108;
 };
 
 struct struct_78 { // 272 bytes
@@ -1093,6 +831,162 @@ struct struct_78 { // 272 bytes
   __int64 f_d8;
   __int64 f_e0;
   unsigned __int16 f_e8;
+  unsigned __int8 unknown_ea[6];
+  __int64 f_f0;
+  __int64 f_f8;
+  __int64 f_100;
+  __int64 f_108;
+};
+
+struct struct_79 { // 280 bytes
+  __int64 f_0;
+  __int64 f_8;
+  void *f_10;
+  __int64 f_18;
+  __int64 f_20;
+  __int64 f_28;
+  int f_30;
+  unsigned __int8 unknown_34[4];
+  __int64 f_38;
+  __int64 f_40;
+  int f_48;
+  unsigned __int8 unknown_4c[4];
+  __int64 f_50;
+  int f_58;
+  unsigned __int8 unknown_5c[116];
+  int f_d0;
+  unsigned __int8 unknown_d4[4];
+  void *f_d8;
+  __int64 f_e0;
+  struct_78 *f_e8;
+  unsigned __int16 f_f0;
+  unsigned __int8 unknown_f2[6];
+  __int64 f_f8;
+  __int64 f_100;
+  __int64 f_108;
+  __int64 f_110;
+};
+
+struct struct_80 { // 272 bytes
+  __int64 f_0;
+  void *f_8;
+  __int64 f_10;
+  __int64 f_18;
+  int f_20;
+  unsigned __int8 unknown_24[4];
+  int f_28;
+  unsigned __int8 unknown_2c[4];
+  __int64 f_30;
+  __int64 f_38;
+  int f_40;
+  unsigned __int8 unknown_44[4];
+  __int64 f_48;
+  int f_50;
+  unsigned __int8 unknown_54[116];
+  int f_c8;
+  unsigned __int8 unknown_cc[4];
+  void *f_d0;
+  __int64 f_d8;
+  struct_78 *f_e0;
+  unsigned __int16 f_e8;
+  unsigned __int8 unknown_ea[6];
+  __int64 f_f0;
+  __int64 f_f8;
+  __int64 f_100;
+  __int64 f_108;
+};
+
+struct struct_81 { // 272 bytes
+  __int64 f_0;
+  void *f_8;
+  __int64 f_10;
+  __int64 f_18;
+  __int64 f_20;
+  int f_28;
+  unsigned __int8 unknown_2c[4];
+  __int64 f_30;
+  __int64 f_38;
+  int f_40;
+  unsigned __int8 unknown_44[4];
+  __int64 f_48;
+  int f_50;
+  unsigned __int8 unknown_54[116];
+  int f_c8;
+  unsigned __int8 unknown_cc[4];
+  void *f_d0;
+  __int64 f_d8;
+  __int64 f_e0;
+  unsigned __int16 f_e8;
+  unsigned __int8 unknown_ea[6];
+  __int64 f_f0;
+  __int64 f_f8;
+  __int64 f_100;
+  __int64 f_108;
+};
+
+struct struct_82 { // 80 bytes
+  __int64 f_0;
+  __int64 f_8;
+  __int64 f_10;
+  __int64 f_18;
+  __int64 f_20;
+  __int64 f_28;
+  __int64 f_30;
+  __int64 f_38;
+  __int64 f_40;
+  unsigned __int16 f_48;
+  unsigned __int8 unknown_4a[6];
+};
+
+struct struct_83 { // 80 bytes
+  __int64 f_0;
+  __int64 f_8;
+  __int64 f_10;
+  __int64 f_18;
+  __int64 f_20;
+  __int64 f_28;
+  __int64 f_30;
+  __int64 f_38;
+  __int64 f_40;
+  unsigned __int16 f_48;
+  unsigned __int8 unknown_4a[6];
+};
+
+struct struct_84 { // 80 bytes
+  __int64 f_0;
+  __int64 f_8;
+  __int64 f_10;
+  __int64 f_18;
+  __int64 f_20;
+  __int64 f_28;
+  __int64 f_30;
+  __int64 f_38;
+  __int64 f_40;
+  unsigned __int16 f_48;
+  unsigned __int8 unknown_4a[6];
+};
+
+struct struct_85 { // 272 bytes
+  __int64 f_0;
+  void *f_8;
+  __int64 f_10;
+  __int64 f_18;
+  __int64 f_20;
+  int f_28;
+  unsigned __int8 unknown_2c[4];
+  __int64 f_30;
+  __int64 f_38;
+  int f_40;
+  unsigned __int8 unknown_44[4];
+  __int64 f_48;
+  int f_50;
+  unsigned __int8 unknown_54[116];
+  int f_c8;
+  unsigned __int8 unknown_cc[4];
+  void *f_d0;
+  __int64 f_d8;
+  __int64 f_e0;
+  unsigned __int16 f_e8;
   unsigned __int8 f_ea;
   unsigned __int8 unknown_eb[5];
   __int64 f_f0;
@@ -1101,53 +995,115 @@ struct struct_78 { // 272 bytes
   __int64 f_108;
 };
 
-struct struct_79 { // 208 bytes
-  void *f_0;
+struct struct_86 { // 280 bytes
+  __int64 f_0;
   __int64 f_8;
+  void *f_10;
+  __int64 f_18;
+  __int64 f_20;
+  __int64 f_28;
+  int f_30;
+  unsigned __int8 unknown_34[4];
+  __int64 f_38;
+  __int64 f_40;
+  int f_48;
+  unsigned __int8 unknown_4c[4];
+  __int64 f_50;
+  int f_58;
+  unsigned __int8 unknown_5c[116];
+  int f_d0;
+  unsigned __int8 unknown_d4[4];
+  void *f_d8;
+  __int64 f_e0;
+  struct_85 *f_e8;
+  unsigned __int16 f_f0;
+  unsigned __int8 f_f2;
+  unsigned __int8 unknown_f3[5];
+  __int64 f_f8;
+  __int64 f_100;
+  __int64 f_108;
+  __int64 f_110;
+};
+
+struct struct_87 { // 272 bytes
+  __int64 f_0;
+  void *f_8;
   __int64 f_10;
   __int64 f_18;
   int f_20;
   unsigned __int8 unknown_24[4];
-  __int64 f_28;
+  int f_28;
+  unsigned __int8 unknown_2c[4];
   __int64 f_30;
-  int f_38;
-  unsigned __int8 unknown_3c[4];
-  __int64 f_40;
-  int f_48;
-  unsigned __int8 unknown_4c[116];
-  int f_c0;
-  unsigned __int8 unknown_c4[4];
-  void *f_c8;
+  __int64 f_38;
+  int f_40;
+  unsigned __int8 unknown_44[4];
+  __int64 f_48;
+  int f_50;
+  unsigned __int8 unknown_54[116];
+  int f_c8;
+  unsigned __int8 unknown_cc[4];
+  void *f_d0;
+  __int64 f_d8;
+  struct_85 *f_e0;
+  unsigned __int16 f_e8;
+  unsigned __int8 f_ea;
+  unsigned __int8 unknown_eb[5];
+  __int64 f_f0;
+  __int64 f_f8;
+  __int64 f_100;
+  __int64 f_108;
 };
 
-struct struct_80 { // 208 bytes
-  void *f_0;
-  unsigned __int8 unknown_8[32];
-  __int64 f_28;
-  unsigned __int8 unknown_30[152];
-  void *f_c8;
+struct struct_88 { // 272 bytes
+  __int64 f_0;
+  void *f_8;
+  __int64 f_10;
+  __int64 f_18;
+  __int64 f_20;
+  int f_28;
+  unsigned __int8 unknown_2c[4];
+  __int64 f_30;
+  __int64 f_38;
+  int f_40;
+  unsigned __int8 unknown_44[4];
+  __int64 f_48;
+  int f_50;
+  unsigned __int8 unknown_54[116];
+  int f_c8;
+  unsigned __int8 unknown_cc[4];
+  void *f_d0;
+  __int64 f_d8;
+  __int64 f_e0;
+  unsigned __int16 f_e8;
+  unsigned __int8 f_ea;
+  unsigned __int8 unknown_eb[5];
+  __int64 f_f0;
+  __int64 f_f8;
+  __int64 f_100;
+  __int64 f_108;
 };
 
-struct struct_81 { // 24 bytes
+struct struct_89 { // 24 bytes
   void *f_0;
   int f_8;
   unsigned __int8 unknown_c[4];
   __int64 f_10;
 };
 
-struct struct_82 { // 24 bytes
+struct struct_90 { // 24 bytes
   void *f_0;
   int f_8;
   unsigned __int8 unknown_c[4];
   __int64 f_10;
 };
 
-struct struct_83 { // 24 bytes
+struct struct_91 { // 24 bytes
   unsigned __int8 unknown_0[16];
-  struct_84 *f_10;
+  struct_92 *f_10;
 };
 
-struct struct_84 { // 80 bytes
+struct struct_92 { // 80 bytes
   unsigned __int8 unknown_0[16];
   void *f_10;
   __int64 f_18;
@@ -1162,12 +1118,12 @@ struct struct_84 { // 80 bytes
   unsigned __int8 unknown_4a[6];
 };
 
-struct struct_85 { // 24 bytes
+struct struct_93 { // 24 bytes
   unsigned __int8 unknown_0[16];
-  struct_86 *f_10;
+  struct_94 *f_10;
 };
 
-struct struct_86 { // 152 bytes
+struct struct_94 { // 152 bytes
   unsigned __int8 unknown_0[16];
   void *f_10;
   __int64 f_18;
@@ -1182,25 +1138,7 @@ struct struct_86 { // 152 bytes
   unsigned __int16 f_94[2];
 };
 
-struct struct_88 { // 264 bytes
-  unsigned __int8 unknown_0[8];
-  __int64 f_8;
-  __int64 f_10;
-  int f_18;
-  int f_1c;
-  int f_20;
-  unsigned __int8 unknown_24[180];
-  __int64 f_d8;
-  unsigned __int16 f_e0;
-  unsigned __int8 f_e2;
-  unsigned __int8 unknown_e3[5];
-  __int64 f_e8;
-  __int64 f_f0;
-  __int64 f_f8;
-  __int64 f_100;
-};
-
-struct struct_89 { // 240 bytes
+struct struct_95 { // 240 bytes
   unsigned __int8 unknown_0[28];
   int f_1c;
   int f_20;
@@ -1208,24 +1146,38 @@ struct struct_89 { // 240 bytes
   __int64 f_e8;
 };
 
-struct struct_91 { // 104 bytes
+struct struct_96 { // 104 bytes
   unsigned __int8 unknown_0[96];
   code *f_60;
 };
 
-struct struct_92 { // 32 bytes
+struct struct_97 { // 32 bytes
   void *f_0;
   unsigned __int8 unknown_8[17];
   unsigned __int8 f_19[7];
 };
 
-struct struct_93 { // 16 bytes
+struct struct_98 { // 16 bytes
   unsigned __int8 unknown_0[8];
   int f_8;
   unsigned __int8 unknown_c[4];
 };
 
-struct struct_96 { // 16 bytes
+struct struct_99 { // 72 bytes
+  struct_100 *f_0;
+  unsigned __int8 unknown_8[48];
+  unsigned __int8 f_38;
+  unsigned __int8 unknown_39[10];
+  char f_43;
+  unsigned __int8 unknown_44[4];
+};
+
+struct struct_100 { // 56 bytes
+  unsigned __int8 unknown_0[48];
+  __int64 f_30;
+};
+
+struct struct_101 { // 16 bytes
   __int64 f_0;
   __int64 f_8;
 };
@@ -1237,10 +1189,14 @@ static __inline long long low_of_128(__m128i v) { long long r; _mm_storel_epi64(
 #define _mm_cvtsi128_si64(v) low_of_128(v)
 #define _mm_cvtsi64_si128(x) _mm_set_epi64x(0, (x))
 #endif
+static unsigned long long second_result; // the second value a function gives back, in rdx
 static void UNRECOVERED_here(void) { for (;;) __debugbreak(); }
 void *memset(void *, int, size_t);
 #ifndef CONCAT22
 #define CONCAT22(high, low) ((uint32_t)((uint32_t)(high) << 16 | ((uint16_t)(low))))
+#endif
+#ifndef SECOND_GIVEN
+#define SECOND_GIVEN() second_result
 #endif
 #ifndef UNRECOVERED
 #define UNRECOVERED() UNRECOVERED_here() // what the program does there is not known: it stops
@@ -1249,10 +1205,21 @@ void *memset(void *, int, size_t);
 #define packuswb(low, high) ((uint64_t)_mm_cvtsi128_si64(_mm_packus_epi16(_mm_set_epi64x(high, low), _mm_setzero_si128())))
 #endif
 
+// of the libraries linked into the program: known by their code, not written here
+uint64_t std_basic_ifstream_destroy_basic_ifstream(), std_basic_ios_init_bf580(), std_basic_ios_init_bfe40(), std_ctype_ctype(), std_ios_base_ios_base(), std_locale_id__M_id();
+uint64_t std_locale_locale();
+
+// called, and not written here: they stop the program
+uint64_t sub_7ff635690290() { for (;;) __debugbreak(); }
+uint64_t sub_7ff635700aa0() { for (;;) __debugbreak(); }
+
 __int64 sub_7ff635681010();
 void sub_7ff635681130();
+void sub_7ff635681180();
+void sub_7ff6356813f0();
 void sub_7ff635681410();
 void sub_7ff635681440();
+__int64 sub_7ff635681e87();
 void sub_7ff635682638();
 void sub_7ff635682656();
 __int64 sub_7ff63568ffc0();
@@ -1272,7 +1239,6 @@ __int64 sub_7ff635692200();
 __int64 sub_7ff63569b9c0();
 __int64 sub_7ff63569b9d0();
 void sub_7ff63569bac0();
-__int64 sub_7ff63569bad0();
 __int64 sub_7ff63569bff8();
 void sub_7ff63569c008();
 __int64 sub_7ff63569c010();
@@ -1307,7 +1273,6 @@ __int64 sub_7ff6356ab930();
 __int64 sub_7ff6356ab940();
 __int64 sub_7ff6356ab950();
 __int64 sub_7ff6356ab960();
-__int64 sub_7ff6356abc40();
 void sub_7ff6356fedf0();
 void sub_7ff6356ff730();
 void sub_7ff635700c80();
@@ -1327,15 +1292,12 @@ void sub_7ff6357093a0();
 __int64 sub_7ff635709430();
 void sub_7ff635709440();
 void sub_7ff635709ef0();
-void sub_7ff635709f00();
 __int64 sub_7ff635711970();
 __int64 sub_7ff635711db0();
 void sub_7ff6357132e0();
 void sub_7ff63571ba40();
 void sub_7ff63571bf80();
 void sub_7ff63571e480();
-void sub_7ff63571ee50();
-__int64 sub_7ff63572bb10();
 void sub_7ff63572be20();
 void sub_7ff63572bf70();
 void sub_7ff63572c000();
@@ -1346,8 +1308,6 @@ __int64 sub_7ff63572ecf0();
 __int64 sub_7ff63572ed00();
 void sub_7ff63572ed80();
 void sub_7ff63572edb0();
-void sub_7ff63572f0a0();
-void sub_7ff63572f180();
 void sub_7ff63572f1e0();
 void sub_7ff63572f870();
 void sub_7ff635730300();
@@ -1363,19 +1323,14 @@ void sub_7ff63573bc50();
 void sub_7ff63573d5b0();
 void sub_7ff63573d650();
 void sub_7ff63573d6c0();
-void sub_7ff63573df20();
-void sub_7ff63573e500();
 void sub_7ff63573e690();
 void sub_7ff63573e850();
 void sub_7ff63573e9c0();
 void sub_7ff63573edc0();
-void sub_7ff63573f450();
-void sub_7ff63573f580();
 void sub_7ff63573f750();
-void sub_7ff63573fd40();
-void sub_7ff63573fe40();
 void sub_7ff635743080();
 __int64 sub_7ff635744220();
+void sub_7ff6357458c0();
 void sub_7ff635745de0();
 __int64 sub_7ff635747680();
 __int64 sub_7ff635747d60();
@@ -1387,10 +1342,7 @@ void sub_7ff63574aa60();
 void sub_7ff63574aa70();
 void sub_7ff63574aab0();
 void sub_7ff63574ace0();
-void sub_7ff63574ad20();
-void sub_7ff63574b260();
 void sub_7ff63574b4c0();
-void sub_7ff63574b820();
 void sub_7ff63574b8b0();
 void sub_7ff63574b8c0();
 void sub_7ff635681430();
@@ -1404,11 +1356,17 @@ __int64 sub_7ff63569c158();
 __int64 sub_7ff63572bd20();
 void sub_7ff63572f060();
 void sub_7ff63573ddf0();
-void sub_7ff63573e5e0();
 
 // variables of the program, as they are when it starts: their name says where they are
 #pragma pack(push, 1)
 extern unsigned __int8 byte_7ff635681000[16];
+struct data_7ff635690830 { // next to each other, as in the program
+  unsigned __int8 byte_7ff635690830[5008]; // its end is not proven
+  unsigned __int8 byte_7ff635691bc0[40720]; // its end is not proven
+};
+extern struct data_7ff635690830 data_7ff635690830;
+#define byte_7ff635690830 data_7ff635690830.byte_7ff635690830
+#define byte_7ff635691bc0 data_7ff635690830.byte_7ff635691bc0
 struct data_7ff6356ab5c0 { // next to each other, as in the program
   unsigned __int8 byte_7ff6356ab5c0[48]; // its end is not proven
   unsigned __int8 byte_7ff6356ab5f0[65537]; // its end is not proven
@@ -1428,16 +1386,7 @@ extern struct data_7ff635755cc0 data_7ff635755cc0;
 struct data_7ff635755d40 { // next to each other, as in the program
   unsigned __int8 byte_7ff635755d40[560]; // its end is not proven
   void *more_7ff635755f70[1];
-  unsigned __int8 more_7ff635755f78[152];
-  unsigned __int8 byte_7ff635756010;
-  unsigned __int8 unnamed_7ff635756011[15];
-  unsigned __int8 byte_7ff635756020;
-};
-extern struct data_7ff635755d40 data_7ff635755d40;
-#define byte_7ff635755d40 data_7ff635755d40.byte_7ff635755d40
-#define byte_7ff635756010 data_7ff635755d40.byte_7ff635756010
-#define byte_7ff635756020 data_7ff635755d40.byte_7ff635756020
-struct data_7ff635756320 { // next to each other, as in the program
+  unsigned __int8 more_7ff635755f78[936];
   void *off_7ff635756320[1]; // its end is not proven
   unsigned __int8 more_7ff635756328[24];
   void *off_7ff635756340[1]; // its end is not proven
@@ -1531,68 +1480,69 @@ struct data_7ff635756320 { // next to each other, as in the program
   __int64 qword_7ff635756640;
   unsigned __int16 word_7ff635756648;
 };
-extern struct data_7ff635756320 data_7ff635756320;
-#define off_7ff635756320 data_7ff635756320.off_7ff635756320
-#define off_7ff635756340 data_7ff635756320.off_7ff635756340
-#define off_7ff635756360 data_7ff635756320.off_7ff635756360
-#define dword_7ff635756368 data_7ff635756320.dword_7ff635756368
-#define qword_7ff635756370 data_7ff635756320.qword_7ff635756370
-#define off_7ff635756380 data_7ff635756320.off_7ff635756380
-#define dword_7ff635756388 data_7ff635756320.dword_7ff635756388
-#define qword_7ff635756390 data_7ff635756320.qword_7ff635756390
-#define off_7ff6357563a0 data_7ff635756320.off_7ff6357563a0
-#define dword_7ff6357563a8 data_7ff635756320.dword_7ff6357563a8
-#define off_7ff6357563b0 data_7ff635756320.off_7ff6357563b0
-#define dword_7ff6357563b8 data_7ff635756320.dword_7ff6357563b8
-#define off_7ff6357563c0 data_7ff635756320.off_7ff6357563c0
-#define dword_7ff6357563c8 data_7ff635756320.dword_7ff6357563c8
-#define off_7ff6357563d0 data_7ff635756320.off_7ff6357563d0
-#define dword_7ff6357563d8 data_7ff635756320.dword_7ff6357563d8
-#define off_7ff6357563e0 data_7ff635756320.off_7ff6357563e0
-#define dword_7ff6357563e8 data_7ff635756320.dword_7ff6357563e8
-#define off_7ff6357563f0 data_7ff635756320.off_7ff6357563f0
-#define dword_7ff6357563f8 data_7ff635756320.dword_7ff6357563f8
-#define off_7ff635756400 data_7ff635756320.off_7ff635756400
-#define dword_7ff635756408 data_7ff635756320.dword_7ff635756408
-#define off_7ff635756410 data_7ff635756320.off_7ff635756410
-#define dword_7ff635756418 data_7ff635756320.dword_7ff635756418
-#define off_7ff635756420 data_7ff635756320.off_7ff635756420
-#define dword_7ff635756428 data_7ff635756320.dword_7ff635756428
-#define off_7ff635756430 data_7ff635756320.off_7ff635756430
-#define dword_7ff635756438 data_7ff635756320.dword_7ff635756438
-#define off_7ff635756440 data_7ff635756320.off_7ff635756440
-#define off_7ff635756480 data_7ff635756320.off_7ff635756480
-#define byte_7ff6357564e0 data_7ff635756320.byte_7ff6357564e0
-#define off_7ff635756520 data_7ff635756320.off_7ff635756520
-#define dword_7ff635756528 data_7ff635756320.dword_7ff635756528
-#define qword_7ff635756530 data_7ff635756320.qword_7ff635756530
-#define off_7ff635756540 data_7ff635756320.off_7ff635756540
-#define dword_7ff635756548 data_7ff635756320.dword_7ff635756548
-#define qword_7ff635756550 data_7ff635756320.qword_7ff635756550
-#define off_7ff635756560 data_7ff635756320.off_7ff635756560
-#define dword_7ff635756568 data_7ff635756320.dword_7ff635756568
-#define qword_7ff635756570 data_7ff635756320.qword_7ff635756570
-#define off_7ff635756580 data_7ff635756320.off_7ff635756580
-#define dword_7ff635756588 data_7ff635756320.dword_7ff635756588
-#define qword_7ff635756590 data_7ff635756320.qword_7ff635756590
-#define off_7ff6357565a0 data_7ff635756320.off_7ff6357565a0
-#define dword_7ff6357565a8 data_7ff635756320.dword_7ff6357565a8
-#define off_7ff6357565b0 data_7ff635756320.off_7ff6357565b0
-#define dword_7ff6357565b8 data_7ff635756320.dword_7ff6357565b8
-#define byte_7ff6357565c0 data_7ff635756320.byte_7ff6357565c0
-#define qword_7ff6357565e8 data_7ff635756320.qword_7ff6357565e8
-#define qword_7ff6357565f0 data_7ff635756320.qword_7ff6357565f0
-#define qword_7ff6357565f8 data_7ff635756320.qword_7ff6357565f8
-#define off_7ff635756600 data_7ff635756320.off_7ff635756600
-#define dword_7ff635756608 data_7ff635756320.dword_7ff635756608
-#define qword_7ff635756610 data_7ff635756320.qword_7ff635756610
-#define qword_7ff635756618 data_7ff635756320.qword_7ff635756618
-#define byte_7ff635756620 data_7ff635756320.byte_7ff635756620
-#define qword_7ff635756628 data_7ff635756320.qword_7ff635756628
-#define qword_7ff635756630 data_7ff635756320.qword_7ff635756630
-#define qword_7ff635756638 data_7ff635756320.qword_7ff635756638
-#define qword_7ff635756640 data_7ff635756320.qword_7ff635756640
-#define word_7ff635756648 data_7ff635756320.word_7ff635756648
+extern struct data_7ff635755d40 data_7ff635755d40;
+#define byte_7ff635755d40 data_7ff635755d40.byte_7ff635755d40
+#define off_7ff635756320 data_7ff635755d40.off_7ff635756320
+#define off_7ff635756340 data_7ff635755d40.off_7ff635756340
+#define off_7ff635756360 data_7ff635755d40.off_7ff635756360
+#define dword_7ff635756368 data_7ff635755d40.dword_7ff635756368
+#define qword_7ff635756370 data_7ff635755d40.qword_7ff635756370
+#define off_7ff635756380 data_7ff635755d40.off_7ff635756380
+#define dword_7ff635756388 data_7ff635755d40.dword_7ff635756388
+#define qword_7ff635756390 data_7ff635755d40.qword_7ff635756390
+#define off_7ff6357563a0 data_7ff635755d40.off_7ff6357563a0
+#define dword_7ff6357563a8 data_7ff635755d40.dword_7ff6357563a8
+#define off_7ff6357563b0 data_7ff635755d40.off_7ff6357563b0
+#define dword_7ff6357563b8 data_7ff635755d40.dword_7ff6357563b8
+#define off_7ff6357563c0 data_7ff635755d40.off_7ff6357563c0
+#define dword_7ff6357563c8 data_7ff635755d40.dword_7ff6357563c8
+#define off_7ff6357563d0 data_7ff635755d40.off_7ff6357563d0
+#define dword_7ff6357563d8 data_7ff635755d40.dword_7ff6357563d8
+#define off_7ff6357563e0 data_7ff635755d40.off_7ff6357563e0
+#define dword_7ff6357563e8 data_7ff635755d40.dword_7ff6357563e8
+#define off_7ff6357563f0 data_7ff635755d40.off_7ff6357563f0
+#define dword_7ff6357563f8 data_7ff635755d40.dword_7ff6357563f8
+#define off_7ff635756400 data_7ff635755d40.off_7ff635756400
+#define dword_7ff635756408 data_7ff635755d40.dword_7ff635756408
+#define off_7ff635756410 data_7ff635755d40.off_7ff635756410
+#define dword_7ff635756418 data_7ff635755d40.dword_7ff635756418
+#define off_7ff635756420 data_7ff635755d40.off_7ff635756420
+#define dword_7ff635756428 data_7ff635755d40.dword_7ff635756428
+#define off_7ff635756430 data_7ff635755d40.off_7ff635756430
+#define dword_7ff635756438 data_7ff635755d40.dword_7ff635756438
+#define off_7ff635756440 data_7ff635755d40.off_7ff635756440
+#define off_7ff635756480 data_7ff635755d40.off_7ff635756480
+#define byte_7ff6357564e0 data_7ff635755d40.byte_7ff6357564e0
+#define off_7ff635756520 data_7ff635755d40.off_7ff635756520
+#define dword_7ff635756528 data_7ff635755d40.dword_7ff635756528
+#define qword_7ff635756530 data_7ff635755d40.qword_7ff635756530
+#define off_7ff635756540 data_7ff635755d40.off_7ff635756540
+#define dword_7ff635756548 data_7ff635755d40.dword_7ff635756548
+#define qword_7ff635756550 data_7ff635755d40.qword_7ff635756550
+#define off_7ff635756560 data_7ff635755d40.off_7ff635756560
+#define dword_7ff635756568 data_7ff635755d40.dword_7ff635756568
+#define qword_7ff635756570 data_7ff635755d40.qword_7ff635756570
+#define off_7ff635756580 data_7ff635755d40.off_7ff635756580
+#define dword_7ff635756588 data_7ff635755d40.dword_7ff635756588
+#define qword_7ff635756590 data_7ff635755d40.qword_7ff635756590
+#define off_7ff6357565a0 data_7ff635755d40.off_7ff6357565a0
+#define dword_7ff6357565a8 data_7ff635755d40.dword_7ff6357565a8
+#define off_7ff6357565b0 data_7ff635755d40.off_7ff6357565b0
+#define dword_7ff6357565b8 data_7ff635755d40.dword_7ff6357565b8
+#define byte_7ff6357565c0 data_7ff635755d40.byte_7ff6357565c0
+#define qword_7ff6357565e8 data_7ff635755d40.qword_7ff6357565e8
+#define qword_7ff6357565f0 data_7ff635755d40.qword_7ff6357565f0
+#define qword_7ff6357565f8 data_7ff635755d40.qword_7ff6357565f8
+#define off_7ff635756600 data_7ff635755d40.off_7ff635756600
+#define dword_7ff635756608 data_7ff635755d40.dword_7ff635756608
+#define qword_7ff635756610 data_7ff635755d40.qword_7ff635756610
+#define qword_7ff635756618 data_7ff635755d40.qword_7ff635756618
+#define byte_7ff635756620 data_7ff635755d40.byte_7ff635756620
+#define qword_7ff635756628 data_7ff635755d40.qword_7ff635756628
+#define qword_7ff635756630 data_7ff635755d40.qword_7ff635756630
+#define qword_7ff635756638 data_7ff635755d40.qword_7ff635756638
+#define qword_7ff635756640 data_7ff635755d40.qword_7ff635756640
+#define word_7ff635756648 data_7ff635755d40.word_7ff635756648
 struct data_7ff6357566a0 { // next to each other, as in the program
   void *off_7ff6357566a0[1];
   int dword_7ff6357566a8;
@@ -2335,7 +2285,10 @@ struct data_7ff635758a40 { // next to each other, as in the program
   void *off_7ff635758c80[2]; // its end is not proven
   void *more_7ff635758c90[34];
   unsigned __int8 byte_7ff635758da0[224]; // its end is not proven
-  unsigned __int8 byte_7ff635758e80[1742];
+  unsigned __int8 byte_7ff635758e80[1328]; // its end is not proven
+  unsigned __int8 byte_7ff6357593b0[25];
+  unsigned __int8 byte_7ff6357593c9[12];
+  unsigned __int8 byte_7ff6357593d5[377];
   unsigned __int8 byte_7ff63575954e[3890]; // its end is not proven
   __int64 qword_7ff63575a480;
   __int64 qword_7ff63575a488;
@@ -2347,6 +2300,9 @@ extern struct data_7ff635758a40 data_7ff635758a40;
 #define off_7ff635758c80 data_7ff635758a40.off_7ff635758c80
 #define byte_7ff635758da0 data_7ff635758a40.byte_7ff635758da0
 #define byte_7ff635758e80 data_7ff635758a40.byte_7ff635758e80
+#define byte_7ff6357593b0 data_7ff635758a40.byte_7ff6357593b0
+#define byte_7ff6357593c9 data_7ff635758a40.byte_7ff6357593c9
+#define byte_7ff6357593d5 data_7ff635758a40.byte_7ff6357593d5
 #define byte_7ff63575954e data_7ff635758a40.byte_7ff63575954e
 #define qword_7ff63575a480 data_7ff635758a40.qword_7ff63575a480
 #define qword_7ff63575a488 data_7ff635758a40.qword_7ff63575a488
@@ -2671,7 +2627,9 @@ extern struct data_7ff63575d630 data_7ff63575d630;
 #define byte_7ff63575ded6 data_7ff63575d630.byte_7ff63575ded6
 #define byte_7ff63575dee9 data_7ff63575d630.byte_7ff63575dee9
 #define dword_7ff63575def0 data_7ff63575d630.dword_7ff63575def0
-struct data_7ff63575e680 { // next to each other, as in the program
+struct data_7ff63575e2e0 { // next to each other, as in the program
+  void *off_7ff63575e2e0[1]; // its end is not proven
+  unsigned __int8 more_7ff63575e2e8[920];
   unsigned __int8 byte_7ff63575e680[6];
   unsigned __int8 byte_7ff63575e686[6];
   unsigned __int8 byte_7ff63575e68c[6];
@@ -2687,20 +2645,21 @@ struct data_7ff63575e680 { // next to each other, as in the program
   unsigned __int16 word_7ff63575e6e8[4];
   void *more_7ff63575e6f0[206];
 };
-extern struct data_7ff63575e680 data_7ff63575e680;
-#define byte_7ff63575e680 data_7ff63575e680.byte_7ff63575e680
-#define byte_7ff63575e686 data_7ff63575e680.byte_7ff63575e686
-#define byte_7ff63575e68c data_7ff63575e680.byte_7ff63575e68c
-#define byte_7ff63575e692 data_7ff63575e680.byte_7ff63575e692
-#define byte_7ff63575e698 data_7ff63575e680.byte_7ff63575e698
-#define byte_7ff63575e69e data_7ff63575e680.byte_7ff63575e69e
-#define byte_7ff63575e6a4 data_7ff63575e680.byte_7ff63575e6a4
-#define byte_7ff63575e6aa data_7ff63575e680.byte_7ff63575e6aa
-#define byte_7ff63575e6b0 data_7ff63575e680.byte_7ff63575e6b0
-#define byte_7ff63575e6b6 data_7ff63575e680.byte_7ff63575e6b6
-#define byte_7ff63575e6bc data_7ff63575e680.byte_7ff63575e6bc
-#define qword_7ff63575e6e0 data_7ff63575e680.qword_7ff63575e6e0
-#define word_7ff63575e6e8 data_7ff63575e680.word_7ff63575e6e8
+extern struct data_7ff63575e2e0 data_7ff63575e2e0;
+#define off_7ff63575e2e0 data_7ff63575e2e0.off_7ff63575e2e0
+#define byte_7ff63575e680 data_7ff63575e2e0.byte_7ff63575e680
+#define byte_7ff63575e686 data_7ff63575e2e0.byte_7ff63575e686
+#define byte_7ff63575e68c data_7ff63575e2e0.byte_7ff63575e68c
+#define byte_7ff63575e692 data_7ff63575e2e0.byte_7ff63575e692
+#define byte_7ff63575e698 data_7ff63575e2e0.byte_7ff63575e698
+#define byte_7ff63575e69e data_7ff63575e2e0.byte_7ff63575e69e
+#define byte_7ff63575e6a4 data_7ff63575e2e0.byte_7ff63575e6a4
+#define byte_7ff63575e6aa data_7ff63575e2e0.byte_7ff63575e6aa
+#define byte_7ff63575e6b0 data_7ff63575e2e0.byte_7ff63575e6b0
+#define byte_7ff63575e6b6 data_7ff63575e2e0.byte_7ff63575e6b6
+#define byte_7ff63575e6bc data_7ff63575e2e0.byte_7ff63575e6bc
+#define qword_7ff63575e6e0 data_7ff63575e2e0.qword_7ff63575e6e0
+#define word_7ff63575e6e8 data_7ff63575e2e0.word_7ff63575e6e8
 struct data_7ff63575fcc0 { // next to each other, as in the program
   unsigned __int8 byte_7ff63575fcc0[1104]; // its end is not proven
   unsigned __int8 byte_7ff635760110[1];
@@ -2781,59 +2740,6 @@ struct data_7ff63575fcc0 { // next to each other, as in the program
   unsigned __int8 byte_7ff635767bb0[16]; // its end is not proven
   unsigned __int8 byte_7ff635767bc0[16]; // its end is not proven
   unsigned __int8 byte_7ff635767bd0[1856]; // its end is not proven
-  unsigned __int8 byte_7ff635768310[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768320[48]; // its end is not proven
-  void *more_7ff635768350[2];
-  unsigned __int8 more_7ff635768360[32];
-  unsigned __int8 byte_7ff635768380[112]; // its end is not proven
-  unsigned __int8 byte_7ff6357683f0[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768400[80]; // its end is not proven
-  unsigned __int8 byte_7ff635768450[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768460[80]; // its end is not proven
-  unsigned __int8 byte_7ff6357684b0[16]; // its end is not proven
-  unsigned __int8 byte_7ff6357684c0[80]; // its end is not proven
-  unsigned __int8 byte_7ff635768510[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768520[96]; // its end is not proven
-  unsigned __int8 byte_7ff635768580[96]; // its end is not proven
-  unsigned __int8 byte_7ff6357685e0[80]; // its end is not proven
-  unsigned __int8 byte_7ff635768630[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768640[48]; // its end is not proven
-  unsigned __int8 byte_7ff635768670[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768680[48]; // its end is not proven
-  unsigned __int8 byte_7ff6357686b0[16]; // its end is not proven
-  unsigned __int8 byte_7ff6357686c0[112]; // its end is not proven
-  unsigned __int8 byte_7ff635768730[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768740[112]; // its end is not proven
-  unsigned __int8 byte_7ff6357687b0[16]; // its end is not proven
-  unsigned __int8 byte_7ff6357687c0[80]; // its end is not proven
-  unsigned __int8 byte_7ff635768810[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768820[144]; // its end is not proven
-  unsigned __int8 byte_7ff6357688b0[32]; // its end is not proven
-  unsigned __int8 byte_7ff6357688d0[64]; // its end is not proven
-  unsigned __int8 byte_7ff635768910[48]; // its end is not proven
-  unsigned __int8 byte_7ff635768940[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768950[64]; // its end is not proven
-  unsigned __int8 byte_7ff635768990[16]; // its end is not proven
-  unsigned __int8 byte_7ff6357689a0[64]; // its end is not proven
-  unsigned __int8 byte_7ff6357689e0[16]; // its end is not proven
-  unsigned __int8 byte_7ff6357689f0[64]; // its end is not proven
-  unsigned __int8 byte_7ff635768a30[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768a40[64]; // its end is not proven
-  unsigned __int8 byte_7ff635768a80[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768a90[32]; // its end is not proven
-  unsigned __int8 byte_7ff635768ab0[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768ac0[80]; // its end is not proven
-  unsigned __int8 byte_7ff635768b10[112]; // its end is not proven
-  unsigned __int8 byte_7ff635768b80[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768b90[32]; // its end is not proven
-  unsigned __int8 byte_7ff635768bb0[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768bc0[32]; // its end is not proven
-  unsigned __int8 byte_7ff635768be0[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768bf0[32]; // its end is not proven
-  unsigned __int8 byte_7ff635768c10[16]; // its end is not proven
-  unsigned __int8 byte_7ff635768c20[96]; // its end is not proven
-  unsigned __int8 byte_7ff635768c80[5408]; // its end is not proven
-  unsigned __int8 byte_7ff63576a1a0[112]; // its end is not proven
 };
 extern struct data_7ff63575fcc0 data_7ff63575fcc0;
 #define byte_7ff63575fcc0 data_7ff63575fcc0.byte_7ff63575fcc0
@@ -2914,70 +2820,133 @@ extern struct data_7ff63575fcc0 data_7ff63575fcc0;
 #define byte_7ff635767bb0 data_7ff63575fcc0.byte_7ff635767bb0
 #define byte_7ff635767bc0 data_7ff63575fcc0.byte_7ff635767bc0
 #define byte_7ff635767bd0 data_7ff63575fcc0.byte_7ff635767bd0
-#define byte_7ff635768310 data_7ff63575fcc0.byte_7ff635768310
-#define byte_7ff635768320 data_7ff63575fcc0.byte_7ff635768320
-#define byte_7ff635768380 data_7ff63575fcc0.byte_7ff635768380
-#define byte_7ff6357683f0 data_7ff63575fcc0.byte_7ff6357683f0
-#define byte_7ff635768400 data_7ff63575fcc0.byte_7ff635768400
-#define byte_7ff635768450 data_7ff63575fcc0.byte_7ff635768450
-#define byte_7ff635768460 data_7ff63575fcc0.byte_7ff635768460
-#define byte_7ff6357684b0 data_7ff63575fcc0.byte_7ff6357684b0
-#define byte_7ff6357684c0 data_7ff63575fcc0.byte_7ff6357684c0
-#define byte_7ff635768510 data_7ff63575fcc0.byte_7ff635768510
-#define byte_7ff635768520 data_7ff63575fcc0.byte_7ff635768520
-#define byte_7ff635768580 data_7ff63575fcc0.byte_7ff635768580
-#define byte_7ff6357685e0 data_7ff63575fcc0.byte_7ff6357685e0
-#define byte_7ff635768630 data_7ff63575fcc0.byte_7ff635768630
-#define byte_7ff635768640 data_7ff63575fcc0.byte_7ff635768640
-#define byte_7ff635768670 data_7ff63575fcc0.byte_7ff635768670
-#define byte_7ff635768680 data_7ff63575fcc0.byte_7ff635768680
-#define byte_7ff6357686b0 data_7ff63575fcc0.byte_7ff6357686b0
-#define byte_7ff6357686c0 data_7ff63575fcc0.byte_7ff6357686c0
-#define byte_7ff635768730 data_7ff63575fcc0.byte_7ff635768730
-#define byte_7ff635768740 data_7ff63575fcc0.byte_7ff635768740
-#define byte_7ff6357687b0 data_7ff63575fcc0.byte_7ff6357687b0
-#define byte_7ff6357687c0 data_7ff63575fcc0.byte_7ff6357687c0
-#define byte_7ff635768810 data_7ff63575fcc0.byte_7ff635768810
-#define byte_7ff635768820 data_7ff63575fcc0.byte_7ff635768820
-#define byte_7ff6357688b0 data_7ff63575fcc0.byte_7ff6357688b0
-#define byte_7ff6357688d0 data_7ff63575fcc0.byte_7ff6357688d0
-#define byte_7ff635768910 data_7ff63575fcc0.byte_7ff635768910
-#define byte_7ff635768940 data_7ff63575fcc0.byte_7ff635768940
-#define byte_7ff635768950 data_7ff63575fcc0.byte_7ff635768950
-#define byte_7ff635768990 data_7ff63575fcc0.byte_7ff635768990
-#define byte_7ff6357689a0 data_7ff63575fcc0.byte_7ff6357689a0
-#define byte_7ff6357689e0 data_7ff63575fcc0.byte_7ff6357689e0
-#define byte_7ff6357689f0 data_7ff63575fcc0.byte_7ff6357689f0
-#define byte_7ff635768a30 data_7ff63575fcc0.byte_7ff635768a30
-#define byte_7ff635768a40 data_7ff63575fcc0.byte_7ff635768a40
-#define byte_7ff635768a80 data_7ff63575fcc0.byte_7ff635768a80
-#define byte_7ff635768a90 data_7ff63575fcc0.byte_7ff635768a90
-#define byte_7ff635768ab0 data_7ff63575fcc0.byte_7ff635768ab0
-#define byte_7ff635768ac0 data_7ff63575fcc0.byte_7ff635768ac0
-#define byte_7ff635768b10 data_7ff63575fcc0.byte_7ff635768b10
-#define byte_7ff635768b80 data_7ff63575fcc0.byte_7ff635768b80
-#define byte_7ff635768b90 data_7ff63575fcc0.byte_7ff635768b90
-#define byte_7ff635768bb0 data_7ff63575fcc0.byte_7ff635768bb0
-#define byte_7ff635768bc0 data_7ff63575fcc0.byte_7ff635768bc0
-#define byte_7ff635768be0 data_7ff63575fcc0.byte_7ff635768be0
-#define byte_7ff635768bf0 data_7ff63575fcc0.byte_7ff635768bf0
-#define byte_7ff635768c10 data_7ff63575fcc0.byte_7ff635768c10
-#define byte_7ff635768c20 data_7ff63575fcc0.byte_7ff635768c20
-#define byte_7ff635768c80 data_7ff63575fcc0.byte_7ff635768c80
-#define byte_7ff63576a1a0 data_7ff63575fcc0.byte_7ff63576a1a0
+struct data_7ff635768320 { // next to each other, as in the program
+  unsigned __int8 byte_7ff635768320[48]; // its end is not proven
+  void *more_7ff635768350[2];
+  unsigned __int8 more_7ff635768360[32];
+  unsigned __int8 byte_7ff635768380[112]; // its end is not proven
+  unsigned __int8 byte_7ff6357683f0[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768400[80]; // its end is not proven
+  unsigned __int8 byte_7ff635768450[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768460[80]; // its end is not proven
+  unsigned __int8 byte_7ff6357684b0[16]; // its end is not proven
+  unsigned __int8 byte_7ff6357684c0[80]; // its end is not proven
+  unsigned __int8 byte_7ff635768510[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768520[96]; // its end is not proven
+  unsigned __int8 byte_7ff635768580[96]; // its end is not proven
+  unsigned __int8 byte_7ff6357685e0[80]; // its end is not proven
+  unsigned __int8 byte_7ff635768630[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768640[48]; // its end is not proven
+  unsigned __int8 byte_7ff635768670[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768680[48]; // its end is not proven
+  unsigned __int8 byte_7ff6357686b0[16]; // its end is not proven
+  unsigned __int8 byte_7ff6357686c0[112]; // its end is not proven
+  unsigned __int8 byte_7ff635768730[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768740[112]; // its end is not proven
+  unsigned __int8 byte_7ff6357687b0[16]; // its end is not proven
+  unsigned __int8 byte_7ff6357687c0[80]; // its end is not proven
+  unsigned __int8 byte_7ff635768810[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768820[144]; // its end is not proven
+  unsigned __int8 byte_7ff6357688b0[32]; // its end is not proven
+  unsigned __int8 byte_7ff6357688d0[64]; // its end is not proven
+  unsigned __int8 byte_7ff635768910[48]; // its end is not proven
+  unsigned __int8 byte_7ff635768940[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768950[64]; // its end is not proven
+  unsigned __int8 byte_7ff635768990[16]; // its end is not proven
+  unsigned __int8 byte_7ff6357689a0[64]; // its end is not proven
+  unsigned __int8 byte_7ff6357689e0[16]; // its end is not proven
+  unsigned __int8 byte_7ff6357689f0[64]; // its end is not proven
+  unsigned __int8 byte_7ff635768a30[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768a40[64]; // its end is not proven
+  unsigned __int8 byte_7ff635768a80[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768a90[32]; // its end is not proven
+  unsigned __int8 byte_7ff635768ab0[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768ac0[80]; // its end is not proven
+};
+extern struct data_7ff635768320 data_7ff635768320;
+#define byte_7ff635768320 data_7ff635768320.byte_7ff635768320
+#define byte_7ff635768380 data_7ff635768320.byte_7ff635768380
+#define byte_7ff6357683f0 data_7ff635768320.byte_7ff6357683f0
+#define byte_7ff635768400 data_7ff635768320.byte_7ff635768400
+#define byte_7ff635768450 data_7ff635768320.byte_7ff635768450
+#define byte_7ff635768460 data_7ff635768320.byte_7ff635768460
+#define byte_7ff6357684b0 data_7ff635768320.byte_7ff6357684b0
+#define byte_7ff6357684c0 data_7ff635768320.byte_7ff6357684c0
+#define byte_7ff635768510 data_7ff635768320.byte_7ff635768510
+#define byte_7ff635768520 data_7ff635768320.byte_7ff635768520
+#define byte_7ff635768580 data_7ff635768320.byte_7ff635768580
+#define byte_7ff6357685e0 data_7ff635768320.byte_7ff6357685e0
+#define byte_7ff635768630 data_7ff635768320.byte_7ff635768630
+#define byte_7ff635768640 data_7ff635768320.byte_7ff635768640
+#define byte_7ff635768670 data_7ff635768320.byte_7ff635768670
+#define byte_7ff635768680 data_7ff635768320.byte_7ff635768680
+#define byte_7ff6357686b0 data_7ff635768320.byte_7ff6357686b0
+#define byte_7ff6357686c0 data_7ff635768320.byte_7ff6357686c0
+#define byte_7ff635768730 data_7ff635768320.byte_7ff635768730
+#define byte_7ff635768740 data_7ff635768320.byte_7ff635768740
+#define byte_7ff6357687b0 data_7ff635768320.byte_7ff6357687b0
+#define byte_7ff6357687c0 data_7ff635768320.byte_7ff6357687c0
+#define byte_7ff635768810 data_7ff635768320.byte_7ff635768810
+#define byte_7ff635768820 data_7ff635768320.byte_7ff635768820
+#define byte_7ff6357688b0 data_7ff635768320.byte_7ff6357688b0
+#define byte_7ff6357688d0 data_7ff635768320.byte_7ff6357688d0
+#define byte_7ff635768910 data_7ff635768320.byte_7ff635768910
+#define byte_7ff635768940 data_7ff635768320.byte_7ff635768940
+#define byte_7ff635768950 data_7ff635768320.byte_7ff635768950
+#define byte_7ff635768990 data_7ff635768320.byte_7ff635768990
+#define byte_7ff6357689a0 data_7ff635768320.byte_7ff6357689a0
+#define byte_7ff6357689e0 data_7ff635768320.byte_7ff6357689e0
+#define byte_7ff6357689f0 data_7ff635768320.byte_7ff6357689f0
+#define byte_7ff635768a30 data_7ff635768320.byte_7ff635768a30
+#define byte_7ff635768a40 data_7ff635768320.byte_7ff635768a40
+#define byte_7ff635768a80 data_7ff635768320.byte_7ff635768a80
+#define byte_7ff635768a90 data_7ff635768320.byte_7ff635768a90
+#define byte_7ff635768ab0 data_7ff635768320.byte_7ff635768ab0
+#define byte_7ff635768ac0 data_7ff635768320.byte_7ff635768ac0
+struct data_7ff635768b80 { // next to each other, as in the program
+  unsigned __int8 byte_7ff635768b80[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768b90[32]; // its end is not proven
+  unsigned __int8 byte_7ff635768bb0[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768bc0[32]; // its end is not proven
+  unsigned __int8 byte_7ff635768be0[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768bf0[32]; // its end is not proven
+  unsigned __int8 byte_7ff635768c10[16]; // its end is not proven
+  unsigned __int8 byte_7ff635768c20[96]; // its end is not proven
+  unsigned __int8 byte_7ff635768c80[5408]; // its end is not proven
+  unsigned __int8 byte_7ff63576a1a0[112]; // its end is not proven
+  unsigned __int8 byte_7ff63576a210[8]; // its end is not proven
+  void *more_7ff63576a218[1];
+  unsigned __int8 byte_7ff63576a220[8];
+  unsigned __int8 byte_7ff63576a228[8];
+  void *more_7ff63576a230[1];
+  unsigned __int8 byte_7ff63576a238[16]; // its end is not proven
+  void *more_7ff63576a248[2];
+  unsigned __int8 more_7ff63576a258[65505];
+};
+extern struct data_7ff635768b80 data_7ff635768b80;
+#define byte_7ff635768b80 data_7ff635768b80.byte_7ff635768b80
+#define byte_7ff635768b90 data_7ff635768b80.byte_7ff635768b90
+#define byte_7ff635768bb0 data_7ff635768b80.byte_7ff635768bb0
+#define byte_7ff635768bc0 data_7ff635768b80.byte_7ff635768bc0
+#define byte_7ff635768be0 data_7ff635768b80.byte_7ff635768be0
+#define byte_7ff635768bf0 data_7ff635768b80.byte_7ff635768bf0
+#define byte_7ff635768c10 data_7ff635768b80.byte_7ff635768c10
+#define byte_7ff635768c20 data_7ff635768b80.byte_7ff635768c20
+#define byte_7ff635768c80 data_7ff635768b80.byte_7ff635768c80
+#define byte_7ff63576a1a0 data_7ff635768b80.byte_7ff63576a1a0
+#define byte_7ff63576a210 data_7ff635768b80.byte_7ff63576a210
+#define byte_7ff63576a220 data_7ff635768b80.byte_7ff63576a220
+#define byte_7ff63576a228 data_7ff635768b80.byte_7ff63576a228
+#define byte_7ff63576a238 data_7ff635768b80.byte_7ff63576a238
 struct data_7ff635789018 { // next to each other, as in the program
-  unsigned __int8 byte_7ff635789018[8]; // its end is not proven
-  unsigned __int8 byte_7ff635789020[8];
-  unsigned __int8 byte_7ff635789028[40024]; // its end is not proven
+  __int64 qword_7ff635789018[1]; // its end is not proven
+  __int64 qword_7ff635789020[1];
+  int dword_7ff635789028[10006]; // its end is not proven
   unsigned __int8 byte_7ff635792c80[32]; // its end is not proven
   int dword_7ff635792ca0;
-};
-#define byte_7ff635789018 data_7ff635789018.byte_7ff635789018
-#define byte_7ff635789020 data_7ff635789018.byte_7ff635789020
-#define byte_7ff635789028 data_7ff635789018.byte_7ff635789028
-#define byte_7ff635792c80 data_7ff635789018.byte_7ff635792c80
-#define dword_7ff635792ca0 data_7ff635789018.dword_7ff635792ca0
-struct data_7ff635792cc0 { // next to each other, as in the program
+  unsigned __int8 unnamed_7ff635792ca4[12];
+  unsigned __int8 byte_7ff635792cb0[8];
+  unsigned __int8 byte_7ff635792cb8[8]; // its end is not proven
   unsigned __int8 byte_7ff635792cc0[16]; // its end is not proven
   unsigned __int8 byte_7ff635792cd0[16]; // its end is not proven
   unsigned __int8 byte_7ff635792ce0[16]; // its end is not proven
@@ -2987,16 +2956,33 @@ struct data_7ff635792cc0 { // next to each other, as in the program
   int dword_7ff635792d14;
   __int64 qword_7ff635792d18;
 };
-extern struct data_7ff635792cc0 data_7ff635792cc0;
-#define byte_7ff635792cc0 data_7ff635792cc0.byte_7ff635792cc0
-#define byte_7ff635792cd0 data_7ff635792cc0.byte_7ff635792cd0
-#define byte_7ff635792ce0 data_7ff635792cc0.byte_7ff635792ce0
-#define byte_7ff635792cf0 data_7ff635792cc0.byte_7ff635792cf0
-#define byte_7ff635792d00 data_7ff635792cc0.byte_7ff635792d00
-#define dword_7ff635792d10 data_7ff635792cc0.dword_7ff635792d10
-#define dword_7ff635792d14 data_7ff635792cc0.dword_7ff635792d14
-#define qword_7ff635792d18 data_7ff635792cc0.qword_7ff635792d18
-extern unsigned __int8 byte_7ff635792d30[16];
+extern struct data_7ff635789018 data_7ff635789018;
+#define qword_7ff635789018 data_7ff635789018.qword_7ff635789018
+#define qword_7ff635789020 data_7ff635789018.qword_7ff635789020
+#define dword_7ff635789028 data_7ff635789018.dword_7ff635789028
+#define byte_7ff635792c80 data_7ff635789018.byte_7ff635792c80
+#define dword_7ff635792ca0 data_7ff635789018.dword_7ff635792ca0
+#define byte_7ff635792cb0 data_7ff635789018.byte_7ff635792cb0
+#define byte_7ff635792cb8 data_7ff635789018.byte_7ff635792cb8
+#define byte_7ff635792cc0 data_7ff635789018.byte_7ff635792cc0
+#define byte_7ff635792cd0 data_7ff635789018.byte_7ff635792cd0
+#define byte_7ff635792ce0 data_7ff635789018.byte_7ff635792ce0
+#define byte_7ff635792cf0 data_7ff635789018.byte_7ff635792cf0
+#define byte_7ff635792d00 data_7ff635789018.byte_7ff635792d00
+#define dword_7ff635792d10 data_7ff635789018.dword_7ff635792d10
+#define dword_7ff635792d14 data_7ff635789018.dword_7ff635792d14
+#define qword_7ff635792d18 data_7ff635789018.qword_7ff635792d18
+struct data_7ff635792d30 { // next to each other, as in the program
+  unsigned __int8 byte_7ff635792d30[16]; // its end is not proven
+  unsigned __int8 byte_7ff635792d40[32]; // its end is not proven
+  __int64 qword_7ff635792d60;
+  int dword_7ff635792d68;
+};
+extern struct data_7ff635792d30 data_7ff635792d30;
+#define byte_7ff635792d30 data_7ff635792d30.byte_7ff635792d30
+#define byte_7ff635792d40 data_7ff635792d30.byte_7ff635792d40
+#define qword_7ff635792d60 data_7ff635792d30.qword_7ff635792d60
+#define dword_7ff635792d68 data_7ff635792d30.dword_7ff635792d68
 struct data_7ff635792d80 { // next to each other, as in the program
   unsigned __int8 byte_7ff635792d80[128]; // its end is not proven
   unsigned __int64 qword_7ff635792e00;
@@ -3011,6 +2997,15 @@ struct data_7ff635792e20 { // next to each other, as in the program
 };
 #define byte_7ff635792e20 data_7ff635792e20.byte_7ff635792e20
 #define unk_7ff635793850 data_7ff635792e20.unk_7ff635793850
+struct data_7ff635794578 { // next to each other, as in the program
+  unsigned __int8 byte_7ff635794578[8]; // its end is not proven
+  __int64 qword_7ff635794580;
+  __int64 qword_7ff635794588;
+};
+extern struct data_7ff635794578 data_7ff635794578;
+#define byte_7ff635794578 data_7ff635794578.byte_7ff635794578
+#define qword_7ff635794580 data_7ff635794578.qword_7ff635794580
+#define qword_7ff635794588 data_7ff635794578.qword_7ff635794588
 struct data_7ff6357945b0 { // next to each other, as in the program
   unsigned __int8 byte_7ff6357945b0[32]; // its end is not proven
   unsigned __int8 byte_7ff6357945d0[24];
@@ -3037,7 +3032,1372 @@ extern struct data_7ff6357945b0 data_7ff6357945b0;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 unsigned __int8 byte_7ff635681000[16]; // its end is not proven
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
-unsigned __int8 byte_7ff635691bc0[40720] = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+unsigned __int8 byte_7ff635681406[60602] = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 72, 131, 236, 40, 232, 95, 172, 1, 0, 72, 131, 248, 1, 25, 192, 72, 131, 196, 40, 195, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 72, 141, 13, 9, 0, 0, 0, 233, 212, 255, 255, 255, 0, 0, 0, 0, 195, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 85, 83, 72, 129, 236, 120, 3, 0, 0, 72, 141, 172, 36, 128, 0, 0, 0, 
+  232, 243, 225, 0, 0, 72, 141, 5, 12, 117, 13, 0, 72, 137, 194, 72, 139, 5, 194, 212, 13, 0, 72, 137, 193, 232, 202, 87, 12, 0, 72, 137, 193, 
+  72, 139, 5, 192, 212, 13, 0, 72, 137, 194, 232, 120, 10, 8, 0, 186, 2, 0, 0, 0, 185, 4, 0, 0, 0, 232, 137, 94, 12, 0, 137, 194, 72, 141, 69, 
+  112, 65, 137, 208, 72, 141, 21, 226, 116, 13, 0, 72, 137, 193, 232, 145, 197, 9, 0, 72, 141, 133, 80, 2, 0, 0, 72, 141, 85, 112, 72, 137, 
+  193, 232, 238, 206, 7, 0, 72, 141, 133, 80, 2, 0, 0, 72, 137, 193, 232, 15, 140, 2, 0, 137, 133, 224, 2, 0, 0, 129, 189, 224, 2, 0, 0, 32, 
+  48, 5, 0, 116, 53, 72, 141, 5, 171, 116, 13, 0, 72, 137, 194, 72, 139, 5, 60, 212, 13, 0, 72, 137, 193, 232, 68, 87, 12, 0, 72, 137, 193, 72, 
+  139, 5, 58, 212, 13, 0, 72, 137, 194, 232, 242, 9, 8, 0, 187, 1, 0, 0, 0, 233, 247, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 72, 141, 69, 112, 72, 137, 193, 232, 245, 202, 9, 0, 137, 216, 235, 72, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 72, 129, 196, 120, 3, 0, 0, 91, 93, 195, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 85, 72, 137, 229, 72, 131, 236, 32, 72, 141, 5, 57, 6, 17, 0, 72, 137, 193, 232, 33, 210, 
+  10, 0, 144, 72, 131, 196, 32, 93, 195, 85, 72, 137, 229, 72, 131, 236, 32, 72, 141, 5, 211, 255, 255, 255, 72, 137, 193, 232, 163, 237, 255, 
+  255, 144, 72, 131, 196, 32, 93, 195, 85, 72, 137, 229, 72, 131, 236, 32, 232, 213, 255, 255, 255, 144, 72, 131, 196, 32, 93, 195, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 72, 131, 236, 40, 72, 139, 5, 213, 92, 12, 0, 72, 139, 0, 72, 133, 192, 116, 42, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 72, 131, 196, 40, 195, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  86, 83, 72, 131, 236, 40, 72, 139, 21, 243, 248, 12, 0, 72, 139, 2, 137, 193, 131, 248, 255, 116, 57, 133, 201, 116, 32, 137, 200, 131, 233, 
+  1, 72, 141, 28, 194, 72, 41, 200, 72, 141, 116, 194, 248, 15, 31, 64, 0, 255, 19, 72, 131, 235, 8, 72, 57, 243, 117, 245, 72, 141, 13, 110, 
+  255, 255, 255, 72, 131, 196, 40, 91, 94, 233, 179, 19, 255, 255, 0, 0, 0, 49, 192, 102, 102, 46, 15, 31, 132, 0, 0, 0, 0, 0, 15, 31, 0, 68, 
+  141, 64, 1, 137, 193, 74, 131, 60, 194, 0, 76, 137, 192, 117, 240, 235, 165, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 139, 5, 10, 44, 16, 0, 
+  133, 192, 116, 6, 195, 0, 0, 0, 0, 0, 199, 5, 246, 43, 16, 0, 1, 0, 0, 0, 233, 97, 255, 255, 255, 0, 49, 192, 195}; // its end is not proven
+// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
+__declspec(align(16)) struct data_7ff635690830 data_7ff635690830 = {
+  {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 87, 86, 83, 72, 131, 236, 32, 139, 5, 219, 34, 16, 0, 
+  137, 207, 72, 137, 214, 133, 192, 117, 10, 49, 192, 72, 131, 196, 32, 91, 94, 95, 195, 186, 24, 0, 0, 0, 185, 1, 0, 0, 0, 232, 233, 181, 0, 
+  0, 72, 137, 195, 72, 133, 192, 116, 51, 72, 137, 112, 8, 72, 141, 53, 190, 34, 16, 0, 137, 56, 72, 137, 241, 255, 21, 67, 57, 16, 0, 72, 139, 
+  5, 140, 34, 16, 0, 72, 137, 241, 72, 137, 29, 130, 34, 16, 0, 72, 137, 67, 16, 255, 21, 128, 57, 16, 0, 235, 172, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 83, 72, 131, 236, 32, 131, 250, 2, 15, 132, 194, 0, 0, 0, 119, 48, 133, 210, 116, 76, 139, 5, 
+  190, 33, 16, 0, 133, 192, 15, 132, 206, 0, 0, 0, 199, 5, 172, 33, 16, 0, 1, 0, 0, 0, 184, 1, 0, 0, 0, 72, 131, 196, 32, 91, 195, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 72, 141, 13, 249, 32, 
+  16, 0, 255, 21, 203, 55, 16, 0, 233, 32, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 72, 139, 5, 217, 234, 12, 0, 49, 201, 102, 129, 56, 77, 90, 
+  117, 15, 72, 99, 80, 60, 72, 1, 208, 129, 56, 80, 69, 0, 0, 116, 9, 0, 0, 0, 0, 0, 0, 0, 0, 0, 102, 129, 120, 24, 11, 2, 117, 239, 15, 183, 
+  72, 6, 137, 200, 195, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 81, 80, 72, 
+  61, 0, 16, 0, 0, 72, 141, 76, 36, 24, 114, 25, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 72, 41, 193, 72, 
+  131, 9, 0, 88, 89, 195, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 86, 83, 72, 131, 236, 40, 72, 137, 203, 
+  139, 9, 133, 201, 116, 17, 49, 192, 72, 131, 196, 40, 91, 94, 195, 0, 0, 0, 0, 0, 0, 0, 0, 240, 131, 67, 4, 1, 116, 57, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 255, 210, 199, 3, 1, 0, 0, 0, 235, 165, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 72, 255, 37, 
+  33, 48, 16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 72, 255, 37, 193, 47, 16},
+  {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 87, 86, 83, 72, 131, 236, 32, 72, 139, 
   113, 8, 72, 139, 57, 72, 137, 203, 72, 131, 254, 8, 119, 57, 72, 141, 79, 8, 232, 248, 164, 0, 0, 72, 133, 192, 116, 109, 72, 139, 83, 24, 
   72, 137, 0, 76, 141, 72, 8, 73, 137, 248, 72, 133, 210, 116, 66, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
@@ -3910,7 +5270,8 @@ unsigned __int8 byte_7ff635691bc0[40720] = {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 72, 137, 200, 72, 135, 5, 134, 125, 15, 0, 195}; // its end is not proven
+  0, 0, 0, 0, 0, 0, 0, 0, 72, 137, 200, 72, 135, 5, 134, 125, 15, 0, 195},
+};
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __declspec(align(16)) struct data_7ff6356ab5c0 data_7ff6356ab5c0 = {
   {0},
@@ -3963,40 +5324,24 @@ __declspec(align(16)) struct data_7ff635755cc0 data_7ff635755cc0 = {
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __declspec(align(16)) struct data_7ff635755d40 data_7ff635755d40 = {
   {0},
-  {(void *)sub_7ff63569bad0},
-  {0},
-  1,
-  {0},
-  1,
-};
-unsigned __int8 byte_7ff635756050 = 1;
-unsigned __int8 byte_7ff635756070 = 1;
-unsigned __int8 byte_7ff635756080 = 1;
-unsigned __int8 byte_7ff635756090 = 1;
-unsigned __int8 byte_7ff6357560a0 = 1;
-unsigned __int8 byte_7ff6357560b0 = 1;
-unsigned __int8 byte_7ff6357560c0 = 1;
-unsigned __int8 byte_7ff6357560d0 = 1;
-unsigned __int8 byte_7ff6357560e0 = 1;
-unsigned __int8 byte_7ff6357560f0 = 1;
-unsigned __int8 byte_7ff635756100 = 1;
-unsigned __int8 byte_7ff635756110 = 1;
-unsigned __int8 byte_7ff635756120 = 1;
-unsigned __int8 byte_7ff635756130 = 1;
-unsigned __int8 byte_7ff635756140 = 1;
-unsigned __int8 byte_7ff635756150 = 1;
-unsigned __int8 byte_7ff635756160 = 1;
-unsigned __int8 byte_7ff635756170 = 1;
-unsigned __int8 byte_7ff635756190 = 1;
-unsigned __int8 byte_7ff6357561b0 = 1;
-unsigned __int8 byte_7ff6357561d0 = 1;
-unsigned __int8 byte_7ff6357561f0 = 1;
-unsigned __int8 byte_7ff635756210 = 1;
-unsigned __int8 byte_7ff635756230 = 1;
-unsigned __int8 byte_7ff635756250 = 1;
-unsigned __int8 byte_7ff635756270 = 1;
-// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
-__declspec(align(16)) struct data_7ff635756320 data_7ff635756320 = {
+  {(void *)__acrt_iob_func},
+  {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1},
   {(void *)&byte_7ff635766680},
   {0},
   {(void *)&byte_7ff6357666c0},
@@ -4566,44 +5911,16 @@ __declspec(align(16)) struct data_7ff635758a40 data_7ff635758a40 = {
   {(void *)0x6ULL, 0, (void *)0x1002ULL, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, (char *)&off_7ff635758c80 + 72, 
   (void *)&byte_7ff6357564e0, 0, 0, (void *)&off_7ff635757860, (void *)&off_7ff635756f40, (void *)&off_7ff635757640, (void *)&off_7ff635757620},
   {0},
-  {16, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 99, 104, 101, 99, 107, 105, 110, 103, 32, 108, 105, 99, 101, 110, 115, 101, 32, 102, 105, 108, 101, 46, 
-  46, 46, 0, 108, 105, 99, 101, 110, 115, 101, 46, 98, 105, 110, 0, 105, 110, 118, 97, 108, 105, 100, 32, 108, 105, 99, 101, 110, 115, 101, 32, 
-  102, 105, 108, 101, 0, 95, 90, 53, 99, 104, 101},
+  {16, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 1},
+  "checking license file...",
+  "license.bin",
+  "invalid license file\000"
+  "_Z5che",
   {0},
   (__int64)(void *)&off_7ff635756600,
   (__int64)(void *)&off_7ff635756b40,
   (__int64)(void *)&off_7ff635756bc0,
 };
-__int64 qword_7ff63575d620 = 6LL;
-__int64 qword_7ff63575d628;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __declspec(align(16)) struct data_7ff63575d630 data_7ff63575d630 = {
   {45, 43, 120, 88, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 97, 98, 99, 100, 101, 102, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 65, 66, 67, 68, 
@@ -4771,7 +6088,9 @@ __declspec(align(16)) struct data_7ff63575d630 data_7ff63575d630 = {
   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -730624},
 };
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
-__declspec(align(16)) struct data_7ff63575e680 data_7ff63575e680 = {
+__declspec(align(16)) struct data_7ff63575e2e0 data_7ff63575e2e0 = {
+  {(void *)sub_7ff6356900f0},
+  {0},
   "alnum",
   "alpha",
   "cntrl",
@@ -4791,20 +6110,20 @@ __declspec(align(16)) struct data_7ff63575e680 data_7ff63575e680 = {
 };
 void *off_7ff63575ed60 = (void *)&byte_7ff635755cc0;
 void *off_7ff63575ed70 = (void *)&byte_7ff635755d40;
-struct_66 *off_7ff63575eda0 = (void *)&off_7ff635757680;
-struct_67 *off_7ff63575edb0 = (void *)&off_7ff6357576e0;
-struct_65 *off_7ff63575edc0 = (void *)&off_7ff635757740;
-struct_73 *off_7ff63575edd0 = (void *)&off_7ff6357577a0;
-struct_74 *off_7ff63575ede0 = (void *)&off_7ff635757800;
-struct_72 *off_7ff63575edf0 = (void *)&off_7ff635757860;
+struct_76 *off_7ff63575eda0 = (void *)&off_7ff635757680;
+struct_77 *off_7ff63575edb0 = (void *)&off_7ff6357576e0;
+struct_75 *off_7ff63575edc0 = (void *)&off_7ff635757740;
+struct_83 *off_7ff63575edd0 = (void *)&off_7ff6357577a0;
+struct_84 *off_7ff63575ede0 = (void *)&off_7ff635757800;
+struct_82 *off_7ff63575edf0 = (void *)&off_7ff635757860;
 void *off_7ff63575ee80 = (void *)&off_7ff635757e40;
 void *off_7ff63575ee90 = (void *)&off_7ff635757e50;
 void *off_7ff63575eeb0 = (void *)&byte_7ff63575fcc0;
 void *off_7ff63575eec0 = (void *)&off_7ff635757e60;
-__int64 qword_7ff63575eed0 = (__int64)(void *)&byte_7ff635757e70;
-__int64 qword_7ff63575eee0 = (__int64)(void *)&byte_7ff635757e80;
-__int64 qword_7ff63575eef0 = (__int64)(void *)&byte_7ff635757e90;
-__int64 qword_7ff63575ef00 = (__int64)(void *)&byte_7ff635757ea0;
+void *off_7ff63575eed0 = (void *)&byte_7ff635757e70;
+void *off_7ff63575eee0 = (void *)&byte_7ff635757e80;
+void *off_7ff63575eef0 = (void *)&byte_7ff635757e90;
+void *off_7ff63575ef00 = (void *)&byte_7ff635757ea0;
 __int64 qword_7ff63575ef10 = (__int64)(void *)&byte_7ff635757eb0;
 __int64 qword_7ff63575ef20 = (__int64)(void *)&byte_7ff635757ec0;
 __int64 qword_7ff63575f010 = (__int64)(void *)&byte_7ff635758180;
@@ -4820,7 +6139,7 @@ __int64 qword_7ff63575f0c0 = (__int64)(void *)&byte_7ff635758240;
 __int64 qword_7ff63575f0d0 = (__int64)(void *)&byte_7ff635758250;
 __int64 qword_7ff63575f0e0 = (__int64)(void *)&byte_7ff635758260;
 __int64 qword_7ff63575f0f0 = (__int64)(void *)&byte_7ff635758270;
-__int64 qword_7ff63575f100 = (__int64)(void *)&byte_7ff635758280;
+void *off_7ff63575f100 = (void *)&byte_7ff635758280;
 __int64 qword_7ff63575f110 = (__int64)(void *)&byte_7ff635758290;
 __int64 qword_7ff63575f120 = (__int64)(void *)&byte_7ff6357582a0;
 __int64 qword_7ff63575f130 = (__int64)(void *)&byte_7ff6357582b0;
@@ -4832,36 +6151,36 @@ __int64 qword_7ff63575f180 = (__int64)(void *)&byte_7ff635758300;
 __int64 qword_7ff63575f190 = (__int64)(void *)&byte_7ff635758310;
 __int64 qword_7ff63575f1a0 = (__int64)(void *)&byte_7ff635758320;
 __int64 qword_7ff63575f1b0 = (__int64)(void *)&byte_7ff635758330;
-__int64 qword_7ff63575f1c0 = (__int64)(void *)&byte_7ff635758340;
+void *off_7ff63575f1c0 = (void *)&byte_7ff635758340;
 __int64 qword_7ff63575f1d0 = (__int64)(void *)&byte_7ff635758350;
-__int64 qword_7ff63575f1e0 = (__int64)(void *)&byte_7ff635758360;
-__int64 qword_7ff63575f1f0 = (__int64)(void *)&byte_7ff635758370;
+void *off_7ff63575f1e0 = (void *)&byte_7ff635758360;
+void *off_7ff63575f1f0 = (void *)&byte_7ff635758370;
 __int64 qword_7ff63575f200 = (__int64)(void *)&byte_7ff635758380;
 __int64 qword_7ff63575f210 = (__int64)(void *)&byte_7ff635758390;
 __int64 qword_7ff63575f220 = (__int64)(void *)&byte_7ff6357583a0;
 __int64 qword_7ff63575f230 = (__int64)(void *)&byte_7ff6357583b0;
 void *off_7ff63575f250 = (void *)&byte_7ff6357583c0;
 void *off_7ff63575f260 = (void *)&byte_7ff6357583d0;
-__int64 qword_7ff63575f270 = (__int64)(void *)&byte_7ff6357583e0;
-__int64 qword_7ff63575f280 = (__int64)(void *)&byte_7ff6357583f0;
-__int64 qword_7ff63575f290 = (__int64)(void *)&byte_7ff635758400;
-__int64 qword_7ff63575f2a0 = (__int64)(void *)&byte_7ff635758410;
-__int64 qword_7ff63575f2b0 = (__int64)(void *)&byte_7ff635758420;
-__int64 qword_7ff63575f2c0 = (__int64)(void *)&byte_7ff635758430;
+void *off_7ff63575f270 = (void *)&byte_7ff6357583e0;
+void *off_7ff63575f280 = (void *)&byte_7ff6357583f0;
+void *off_7ff63575f290 = (void *)&byte_7ff635758400;
+void *off_7ff63575f2a0 = (void *)&byte_7ff635758410;
+void *off_7ff63575f2b0 = (void *)&byte_7ff635758420;
+void *off_7ff63575f2c0 = (void *)&byte_7ff635758430;
 __int64 qword_7ff63575f2d0 = (__int64)(void *)&byte_7ff635758440;
 __int64 qword_7ff63575f2e0 = (__int64)(void *)&byte_7ff635758450;
-__int64 qword_7ff63575f300 = (__int64)(void *)&byte_7ff635758460;
-__int64 qword_7ff63575f310 = (__int64)(void *)&byte_7ff635758470;
-__int64 qword_7ff63575f320 = (__int64)(void *)&byte_7ff635758480;
-__int64 qword_7ff63575f330 = (__int64)(void *)&byte_7ff635758490;
-struct_69 *off_7ff63575f340 = (void *)&off_7ff6357584a0;
-struct_70 *off_7ff63575f350 = (void *)&off_7ff6357585c0;
-struct_71 *off_7ff63575f360 = (void *)&off_7ff6357586e0;
-struct_68 *off_7ff63575f370 = (void *)&off_7ff635758800;
-struct_76 *off_7ff63575f390 = (void *)&off_7ff635758920;
-struct_77 *off_7ff63575f3a0 = (void *)&off_7ff635758a40;
-struct_78 *off_7ff63575f3b0 = (void *)&off_7ff635758b60;
-struct_75 *off_7ff63575f3c0 = (void *)&off_7ff635758c80;
+void *off_7ff63575f300 = (void *)&byte_7ff635758460;
+void *off_7ff63575f310 = (void *)&byte_7ff635758470;
+void *off_7ff63575f320 = (void *)&byte_7ff635758480;
+void *off_7ff63575f330 = (void *)&byte_7ff635758490;
+struct_79 *off_7ff63575f340 = (void *)&off_7ff6357584a0;
+struct_80 *off_7ff63575f350 = (void *)&off_7ff6357585c0;
+struct_81 *off_7ff63575f360 = (void *)&off_7ff6357586e0;
+__int64 qword_7ff63575f370 = (__int64)(void *)&off_7ff635758800;
+struct_86 *off_7ff63575f390 = (void *)&off_7ff635758920;
+struct_87 *off_7ff63575f3a0 = (void *)&off_7ff635758a40;
+struct_88 *off_7ff63575f3b0 = (void *)&off_7ff635758b60;
+struct_85 *off_7ff63575f3c0 = (void *)&off_7ff635758c80;
 __int64 qword_7ff63575f400 = (__int64)(void *)&byte_7ff635765410;
 __int64 qword_7ff63575f410 = (__int64)(void *)&byte_7ff635765490;
 __int64 qword_7ff63575f420 = (__int64)(void *)&byte_7ff635766010;
@@ -4896,7 +6215,6 @@ __int64 qword_7ff63575f700 = (__int64)(void *)&byte_7ff635767b60;
 __int64 qword_7ff63575f710 = (__int64)(void *)&byte_7ff635767b80;
 __int64 qword_7ff63575f720 = (__int64)(void *)&byte_7ff635767ba0;
 __int64 qword_7ff63575f730 = (__int64)(void *)&byte_7ff635767bc0;
-__int64 qword_7ff63575f780 = (__int64)(void *)&byte_7ff635768310;
 __int64 qword_7ff63575f790 = (__int64)(void *)&byte_7ff6357683f0;
 __int64 qword_7ff63575f7a0 = (__int64)(void *)&byte_7ff635768450;
 __int64 qword_7ff63575f7b0 = (__int64)(void *)&byte_7ff6357684b0;
@@ -4913,24 +6231,33 @@ __int64 qword_7ff63575f860 = (__int64)(void *)&byte_7ff6357689e0;
 __int64 qword_7ff63575f870 = (__int64)(void *)&byte_7ff635768a30;
 __int64 qword_7ff63575f880 = (__int64)(void *)&byte_7ff635768a80;
 __int64 qword_7ff63575f890 = (__int64)(void *)&byte_7ff635768ab0;
-__int64 qword_7ff63575f8b0 = (__int64)(void *)&byte_7ff635768b10;
 __int64 qword_7ff63575f8d0 = (__int64)(void *)&byte_7ff635768b80;
 __int64 qword_7ff63575f8e0 = (__int64)(void *)&byte_7ff635768bb0;
 __int64 qword_7ff63575f8f0 = (__int64)(void *)&byte_7ff635768be0;
 __int64 qword_7ff63575f900 = (__int64)(void *)&byte_7ff635768c10;
 void *off_7ff63575f910 = (void *)&byte_7ff63576a1a0;
-struct_1 *off_7ff63575f920 = (void *)0x7ff635680000ULL;
+struct_11 *off_7ff63575f920 = (void *)0x7ff635680000ULL;
 __int64 qword_7ff63575f930 = (__int64)(void *)&byte_7ff63576a1a0;
 __int64 qword_7ff63575f940 = (__int64)(void *)&byte_7ff63576a1a0;
+void *off_7ff63575f960 = (void *)&off_7ff63575e2e0;
+void *off_7ff63575f980 = (void *)&byte_7ff635794578;
 void *off_7ff63575f990 = (void *)&byte_7ff6357945b0;
 void *off_7ff63575f9a0 = (void *)&byte_7ff6357945d0;
 void *off_7ff63575f9b0 = (void *)&byte_7ff635792d00;
 void *off_7ff63575f9c0 = (char *)&byte_7ff635792ce0 + 8;
 void *off_7ff63575f9d0 = (char *)&byte_7ff635792ce0 + 4;
 void *off_7ff63575f9e0 = (void *)&byte_7ff635792ce0;
+void *off_7ff63575f9f0 = (void *)&byte_7ff635792d40;
+void *off_7ff63575fa00 = (void *)&byte_7ff635792cb0;
+void *off_7ff63575fa10 = (void *)&byte_7ff635792cb8;
+__int64 qword_7ff63575fa40 = (__int64)(void *)&byte_7ff63576a210;
+__int64 qword_7ff63575fa50 = (__int64)(void *)&byte_7ff63576a220;
+__int64 qword_7ff63575fa60 = (__int64)(void *)&byte_7ff63576a228;
+__int64 qword_7ff63575fa70 = (__int64)(void *)&byte_7ff63576a238;
 void *off_7ff63575fa80 = (void *)&byte_7ff635792cf0;
 void *off_7ff63575fa90 = (void *)&byte_7ff635792cc0;
 void *off_7ff63575faa0 = (void *)&byte_7ff635792d30;
+__int64 qword_7ff63575fab0 = (__int64)(void *)&byte_7ff635690830;
 void *off_7ff63575fad0 = (void *)&byte_7ff635792cd0;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __declspec(align(16)) struct data_7ff63575fcc0 data_7ff63575fcc0 = {
@@ -4994,69 +6321,14 @@ __declspec(align(16)) struct data_7ff63575fcc0 data_7ff63575fcc0 = {
   {8},
   {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 216},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
+};
+// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
+__declspec(align(16)) struct data_7ff635768320 data_7ff635768320 = {
   {0},
   {(void *)&byte_7ff6356ab5f0, (void *)&byte_7ff6356ab5c0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
-  {0},
+};
+// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
+__declspec(align(16)) struct data_7ff635768b80 data_7ff635768b80 = {
   {0},
   {0},
   {0},
@@ -5067,19 +6339,27 @@ __declspec(align(16)) struct data_7ff63575fcc0 data_7ff63575fcc0 = {
   {0},
   {0},
   {255, 255, 255, 255, 255, 255, 255, 255},
+  {0},
+  {(void *)sub_7ff635681130},
+  {0},
+  {0},
+  {(void *)sub_7ff635681010},
+  {0},
+  {(void *)sub_7ff6356900f0, (void *)sub_7ff6356900c0},
 };
 int dword_7ff635789004;
 int dword_7ff63578900c;
+int dword_7ff635789010 = 1;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 struct data_7ff635789018 data_7ff635789018 = {
-  {96, 25, 222, 63, 28, 2},
-  {144, 22, 222, 63, 28, 2},
+  {0x21c3fde1960LL},
+  {0x21c3fde1690LL},
   {1},
   {0},
   1,
-};
-// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
-__declspec(align(16)) struct data_7ff635792cc0 data_7ff635792cc0 = {
+  {0},
+  {0},
+  {2},
   {0},
   {0},
   {1, 0, 0, 0, 1, 0, 0, 0, 1},
@@ -5090,9 +6370,12 @@ __declspec(align(16)) struct data_7ff635792cc0 data_7ff635792cc0 = {
   0x82ba9ff950LL,
 };
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
-unsigned __int8 byte_7ff635792d30[16]; // its end is not proven
-__int64 qword_7ff635792d60 = 0x21c3fde53e0LL;
-int dword_7ff635792d68 = 1;
+__declspec(align(16)) struct data_7ff635792d30 data_7ff635792d30 = {
+  {0},
+  {0},
+  0x21c3fde53e0LL,
+  1,
+};
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __declspec(align(16)) struct data_7ff635792d80 data_7ff635792d80 = {
   {255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 208, 7, 0, 2},
@@ -5118,6 +6401,8 @@ __int64 qword_7ff635794498;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __int64 qword_7ff6357944c8;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
+__int64 qword_7ff6357944d0;
+// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __int64 qword_7ff6357944f0;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __int64 qword_7ff635794500;
@@ -5130,9 +6415,9 @@ __int64 qword_7ff635794560;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __int64 qword_7ff635794570;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
-__int64 qword_7ff635794580;
-// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
-__int64 qword_7ff635794588;
+struct data_7ff635794578 data_7ff635794578 = {
+  {168, 248, 2, 85, 255, 127},
+};
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __declspec(align(16)) struct data_7ff6357945b0 data_7ff6357945b0 = {
   {168, 2, 3, 85, 255, 127},
@@ -5165,7 +6450,7 @@ __int64 qword_7ff635794730;
 
 __int64 sub_7ff635681010(_QWORD a1, __int64 a2, _QWORD a3, _QWORD a4)
 {
-  struct_1 *v1;
+  struct_11 *v1;
   int v2;
   unsigned __int16 v3;
   unsigned __int8 v4;
@@ -5229,7 +6514,7 @@ void sub_7ff635681130(void)
 {
 
   dword_7ff635789004 = *(int *)off_7ff63575fad0;
-  sub_7ff63569c008(&byte_7ff635789028,&byte_7ff635789020,&byte_7ff635789018,(unsigned __int64)*(_DWORD *)off_7ff63575fa90);
+  sub_7ff63569c008(&dword_7ff635789028,&qword_7ff635789020,&qword_7ff635789018,(unsigned __int64)*(_DWORD *)off_7ff63575fa90);
   return;
 }
 
@@ -5240,12 +6525,152 @@ void sub_7ff635681130(void)
 // a way not written: code nobody can read, at 0x1337
 // a way not written: code nobody can read, at 0x110af
 // a way not written: code nobody can read, at 0x10511
-// a way not written: code nobody can read, at 0x13c0
 // a way not written: code nobody can read, at 0x1302
 // a way not written: code nobody can read, at 0x13cf
 // a way not written: code nobody can read, at 0x1f58
-// a way not written: it depends on what nobody knows
-// UNRECOVERED
+// a way not written: code nobody can read, at 0x13c0
+
+void sub_7ff635681180(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+{
+  typedef struct {
+    unsigned __int8 unknown_0[504];
+    __int64 f_1f8;
+    unsigned __int8 unknown_200[88];
+    __int64 *f_258;
+    int *f_260;
+    __int64 f_268;
+    int f_270;
+    unsigned __int8 unknown_274[20];
+    __int64 f_288;
+    unsigned __int8 *f_290;
+    unsigned __int8 unknown_298[40];
+    __int64 f_2c0;
+    __int64 f_2c8;
+    __int64 f_2d0;
+    __int64 f_2d8;
+    __int64 f_2e0;
+  } LocalFrame;
+  __int64 *v1;
+  __int64 v2;
+  int *v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  unsigned __int64 v7;
+  __int64 v8;
+  int v9;
+  unsigned __int8 *v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 *v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  unsigned int v17;
+  __int64 v18;
+  __int64 v19;
+  __int64 v20;
+  __int64 v21;
+  __int64 v22;
+  LocalFrame frame;
+
+  // how many arguments the function at 0x7ff635690290 takes could not be read: it is given what the registers hold
+  // how many arguments the function at 0x7ff635690e40 takes could not be read: it is given what the registers hold
+  // how many arguments the function at 0x7ff63571e480 takes could not be read: it is given what the registers hold
+  // how many arguments the function at 0x7ff635747680 takes could not be read: it is given what the registers hold
+  // the parameters after the first 0 are for the way not written: what it reads there could not be told apart
+  v1 = (__int64 *)off_7ff63575fa00;
+  v2 = _InterlockedCompareExchange64((__int64 *)v1,*(__int64 *)(__readgsqword(48) + 8), 0);
+  if (v2 != 0) {
+    UNRECOVERED();
+  }
+  v3 = (int *)off_7ff63575fa10;
+  if (*v3 == 1) {
+    UNRECOVERED();
+  }
+  if (*v3 != 0) {
+    UNRECOVERED();
+  }
+  v4 = qword_7ff63575fa70;
+  v5 = qword_7ff63575fa60;
+  *v3 = 1;
+  sub_7ff63569c068(v5, v4);
+  if (*v3 != 1) {
+    UNRECOVERED();
+  }
+  sub_7ff63569c068(qword_7ff63575fa40, qword_7ff63575fa50);
+  *v3 = 2;
+  _InterlockedExchange64((__int64 *)v1, 0);
+  if (*(__int64 *)off_7ff63575f960 != 0) {
+    sub_7ff6356900f0(0, 2, 0);
+  }
+  frame.f_268 = 0;
+  frame.f_260 = v3;
+  frame.f_258 = v1;
+  if (dword_7ff635792d10 == 0) {
+    dword_7ff635792d10 = 1;
+    v6 = sub_7ff635690e40(0, 0, 0, 0);
+    v7 = (unsigned __int64)(int)v6 * 40 + 15 & 0xfffffffffffffff0ULL;
+    frame.f_1f8 = v7;
+    if (v7 >= 4096) {
+      UNRECOVERED();
+    }
+    dword_7ff635792d14 = 0;
+    qword_7ff635792d18 = (__int64)&frame + 0x240 - frame.f_1f8;
+    if (qword_7ff63575f930 - qword_7ff63575f940 >= 8) {
+      UNRECOVERED();
+    }
+  }
+  v8 = (*(code *)qword_7ff6357944d0)(qword_7ff63575fab0, 0, 0, 0, frame.f_2c0, frame.f_2c8, frame.f_2d0, frame.f_2d8, frame.f_2e0);
+  *(__int64 *)off_7ff63575f9f0 = v8;
+  sub_7ff63569bac0(&byte_7ff635681000);
+  sub_7ff635690290();
+  v9 = dword_7ff635789028[0];
+  v10 = sub_7ff63569c128((__int64)(v9 + 1) << 3);
+  v11 = qword_7ff635789020[0];
+  if (v9 < 1) {
+    UNRECOVERED();
+  }
+  v12 = 0;
+  do {
+    v13 = (__int64 *)(v11 + v12);
+    v14 = sub_7ff63569c1b0(*v13);
+    v15 = v14 + 1;
+    v16 = sub_7ff63569c128(v15);
+    *(__int64 *)(v10 + v12) = v16;
+    v12 += 8;
+    sub_7ff63569c140(v16,*v13, v15);
+  } while (((__int64)(v9 + 1) << 3) - 8 != v12);
+  *(__int64 *)(v10 + (__int64)(v9 + 1) * 8 - 8) = 0;
+  qword_7ff635789020[0] = (__int64)v10;
+  sub_7ff635690090(0, 0);
+  v17 = (unsigned int)dword_7ff635789028[0];
+  *(__int64 *)*(void **)off_7ff63575f980 = qword_7ff635789018[0];
+  frame.f_290 = v10;
+  frame.f_288 = v12;
+  sub_7ff635690090((unsigned __int64)v17, qword_7ff635789020[0]);
+  v18 = (__int64)sub_7ff635747680(qword_7ff63575f370,&byte_7ff6357593b0, 0, 0);
+  sub_7ff6357458c0(v18, sub_7ff6357458c0, 0, 0);
+  v19 = sub_7ff635747d60(4, 2);
+  sub_7ff63571e480(&frame,&byte_7ff6357593c9,(int)v19, 0);
+  sub_7ff6356fedf0((__int64)&frame + 0x1e0,&frame, 0, 0);
+  v20 = sub_7ff6356aab20((__int64)&frame + 0x1e0);
+  frame.f_270 = (int)v20;
+  if ((int)v20 == 340000) {
+    UNRECOVERED();
+  }
+  v21 = (__int64)sub_7ff635747680(qword_7ff63575f370,&byte_7ff6357593d5, 0, 0);
+  sub_7ff6357458c0(v21, sub_7ff6357458c0, 0, 0);
+  v22 = (__int64)SECOND_GIVEN();
+  std_basic_ifstream_destroy_basic_ifstream(&frame, v22, 0, 0);
+  dword_7ff635789010 = 1;
+  if (dword_7ff63578900c == 0) {
+    sub_7ff63569c0a0(1);
+    UNRECOVERED();
+  }
+  UNRECOVERED();
+}
+
 // function at 0x13f0, read from the machine it runs on
 // a way not written: code nobody can read, at 0x11b0
 // a way not written: code nobody can read, at 0x11e7
@@ -5253,11 +6678,156 @@ void sub_7ff635681130(void)
 // a way not written: code nobody can read, at 0x1337
 // a way not written: code nobody can read, at 0x110af
 // a way not written: code nobody can read, at 0x10511
-// a way not written: code nobody can read, at 0x13c0
 // a way not written: code nobody can read, at 0x1302
 // a way not written: code nobody can read, at 0x1f58
-// a way not written: it depends on what nobody knows
-// UNRECOVERED
+// a way not written: code nobody can read, at 0x13c0
+
+void sub_7ff6356813f0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+{
+  typedef struct {
+    unsigned __int8 unknown_0[504];
+    __int64 f_1f8;
+    unsigned __int8 unknown_200[88];
+    __int64 *f_258;
+    int *f_260;
+    __int64 f_268;
+    int f_270;
+    unsigned __int8 unknown_274[20];
+    __int64 f_288;
+    unsigned __int8 *f_290;
+    unsigned __int8 unknown_298[40];
+    __int64 f_2c0;
+    __int64 f_2c8;
+    __int64 f_2d0;
+    __int64 f_2d8;
+    __int64 f_2e0;
+    unsigned __int8 unknown_2e8[8];
+    __int64 f_2f0;
+    __int64 f_2f8;
+    unsigned __int8 unknown_300[24];
+  } LocalFrame;
+  __int64 *v1;
+  __int64 v2;
+  int *v3;
+  __int64 v4;
+  __int64 v5;
+  __int64 v6;
+  unsigned __int64 v7;
+  __int64 v8;
+  int v9;
+  unsigned __int8 *v10;
+  __int64 v11;
+  __int64 v12;
+  __int64 *v13;
+  __int64 v14;
+  __int64 v15;
+  __int64 v16;
+  unsigned int v17;
+  __int64 v18;
+  __int64 v19;
+  __int64 v20;
+  __int64 v21;
+  __int64 v22;
+  LocalFrame frame;
+
+  // the run never went where it says UNRECOVERED, and the recording does not have what is there
+  // how many arguments the function at 0x7ff635690290 takes could not be read: it is given what the registers hold
+  // how many arguments the function at 0x7ff635690e40 takes could not be read: it is given what the registers hold
+  // how many arguments the function at 0x7ff63571e480 takes could not be read: it is given what the registers hold
+  // how many arguments the function at 0x7ff635747680 takes could not be read: it is given what the registers hold
+  // the parameters after the first 0 are for the way not written: what it reads there could not be told apart
+  *(int *)off_7ff63575f9b0 = 0;
+  v1 = (__int64 *)off_7ff63575fa00;
+  v2 = _InterlockedCompareExchange64((__int64 *)v1,*(__int64 *)(__readgsqword(48) + 8), 0);
+  if (v2 != 0) {
+    UNRECOVERED();
+  }
+  v3 = (int *)off_7ff63575fa10;
+  if (*v3 == 1) {
+    UNRECOVERED();
+  }
+  if (*v3 != 0) {
+    UNRECOVERED();
+  }
+  v4 = qword_7ff63575fa70;
+  v5 = qword_7ff63575fa60;
+  *v3 = 1;
+  sub_7ff63569c068(v5, v4);
+  if (*v3 != 1) {
+    UNRECOVERED();
+  }
+  sub_7ff63569c068(qword_7ff63575fa40, qword_7ff63575fa50);
+  *v3 = 2;
+  _InterlockedExchange64((__int64 *)v1, 0);
+  if (*(__int64 *)off_7ff63575f960 != 0) {
+    sub_7ff6356900f0(0, 2, 0);
+  }
+  frame.f_268 = 0;
+  frame.f_260 = v3;
+  frame.f_258 = v1;
+  if (dword_7ff635792d10 == 0) {
+    dword_7ff635792d10 = 1;
+    v6 = sub_7ff635690e40(0, 0, 0, 0);
+    v7 = (unsigned __int64)(int)v6 * 40 + 15 & 0xfffffffffffffff0ULL;
+    frame.f_1f8 = v7;
+    if (v7 >= 4096) {
+      UNRECOVERED();
+    }
+    dword_7ff635792d14 = 0;
+    qword_7ff635792d18 = (__int64)&frame + 0x240 - frame.f_1f8;
+    if (qword_7ff63575f930 - qword_7ff63575f940 >= 8) {
+      UNRECOVERED();
+    }
+  }
+  v8 = (*(code *)qword_7ff6357944d0)(qword_7ff63575fab0, 0, 0, 0, frame.f_2c0, frame.f_2c8, frame.f_2d0, frame.f_2d8, frame.f_2e0,&byte_7ff635681406, frame.f_2f0, frame.f_2f8);
+  *(__int64 *)off_7ff63575f9f0 = v8;
+  sub_7ff63569bac0(&byte_7ff635681000);
+  sub_7ff635690290();
+  v9 = dword_7ff635789028[0];
+  v10 = sub_7ff63569c128((__int64)(v9 + 1) << 3);
+  v11 = qword_7ff635789020[0];
+  if (v9 < 1) {
+    UNRECOVERED();
+  }
+  v12 = 0;
+  do {
+    v13 = (__int64 *)(v11 + v12);
+    v14 = sub_7ff63569c1b0(*v13);
+    v15 = v14 + 1;
+    v16 = sub_7ff63569c128(v15);
+    *(__int64 *)(v10 + v12) = v16;
+    v12 += 8;
+    sub_7ff63569c140(v16,*v13, v15);
+  } while (((__int64)(v9 + 1) << 3) - 8 != v12);
+  *(__int64 *)(v10 + (__int64)(v9 + 1) * 8 - 8) = 0;
+  qword_7ff635789020[0] = (__int64)v10;
+  sub_7ff635690090(0, 0);
+  v17 = (unsigned int)dword_7ff635789028[0];
+  *(__int64 *)*(void **)off_7ff63575f980 = qword_7ff635789018[0];
+  frame.f_290 = v10;
+  frame.f_288 = v12;
+  sub_7ff635690090((unsigned __int64)v17, qword_7ff635789020[0]);
+  v18 = (__int64)sub_7ff635747680(qword_7ff63575f370,&byte_7ff6357593b0, 0, 0);
+  sub_7ff6357458c0(v18, sub_7ff6357458c0, 0, 0);
+  v19 = sub_7ff635747d60(4, 2);
+  sub_7ff63571e480(&frame,&byte_7ff6357593c9,(int)v19, 0);
+  sub_7ff6356fedf0((__int64)&frame + 0x1e0,&frame, 0, 0);
+  v20 = sub_7ff6356aab20((__int64)&frame + 0x1e0);
+  frame.f_270 = (int)v20;
+  if ((int)v20 == 340000) {
+    UNRECOVERED();
+  }
+  v21 = (__int64)sub_7ff635747680(qword_7ff63575f370,&byte_7ff6357593d5, 0, 0);
+  sub_7ff6357458c0(v21, sub_7ff6357458c0, 0, 0);
+  v22 = (__int64)SECOND_GIVEN();
+  std_basic_ifstream_destroy_basic_ifstream(&frame, v22, 0, 0);
+  dword_7ff635789010 = 1;
+  if (dword_7ff63578900c == 0) {
+    UNRECOVERED();
+  }
+  UNRECOVERED();
+}
+
 // function at 0x1410, read from the machine it runs on
 
 void sub_7ff635681410(_QWORD a1)
@@ -5278,8 +6848,42 @@ void sub_7ff635681440(void)
 
 // function at 0x1e87, read from the machine it runs on
 // a way not written: code nobody can read, at 0x1f58
-// a way not written: it depends on what nobody knows
-// UNRECOVERED
+
+__int64 sub_7ff635681e87(_QWORD a1, _QWORD a2, unsigned __int64 a3, unsigned __int64 a4)
+{
+  typedef struct {
+    unsigned __int8 unknown_0[624];
+    int f_270;
+    unsigned __int8 unknown_274[36];
+  } LocalFrame;
+  __int64 v1;
+  __int64 v2;
+  __int64 v3;
+  __int64 v4;
+  __int64 v5;
+  LocalFrame frame;
+
+  // how many arguments the function at 0x7ff63571e480 takes could not be read: it is given what the registers hold
+  // how many arguments the function at 0x7ff635747680 takes could not be read: it is given what the registers hold
+  // the parameters after the first 2 are for the way not written: what it reads there could not be told apart
+  sub_7ff635690090(a1, a2);
+  v1 = (__int64)sub_7ff635747680(qword_7ff63575f370,&byte_7ff6357593b0, 0, 0);
+  sub_7ff6357458c0(v1, sub_7ff6357458c0, 0, 0);
+  v2 = sub_7ff635747d60(4, 2);
+  sub_7ff63571e480(&frame,&byte_7ff6357593c9,(int)v2, 0);
+  sub_7ff6356fedf0((__int64)&frame + 0x1e0,&frame, 0, 0);
+  v3 = sub_7ff6356aab20((__int64)&frame + 0x1e0);
+  frame.f_270 = (int)v3;
+  if ((int)v3 == 340000) {
+    UNRECOVERED();
+  }
+  v4 = (__int64)sub_7ff635747680(qword_7ff63575f370,&byte_7ff6357593d5, 0, 0);
+  sub_7ff6357458c0(v4, sub_7ff6357458c0, 0, 0);
+  v5 = (__int64)SECOND_GIVEN();
+  std_basic_ifstream_destroy_basic_ifstream(&frame, v5, 0, 0);
+  return 1;
+}
+
 // function at 0x2638, read from the machine it runs on
 
 void sub_7ff635682638(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
@@ -5354,7 +6958,12 @@ __int64 sub_7ff6356900c0(_QWORD a1, int a2, unsigned __int64 a3, unsigned __int6
 // a way not written: code nobody can read, at 0x10bd0
 // a way not written: code nobody can read, at 0x10bf0
 
-__int64 sub_7ff6356900f0(_QWORD a1, __int64 a2, _QWORD a3, _QWORD a4)
+__int64 sub_7ff6356900f0(a1, a2, a3, a4)
+_QWORD a1;
+__int64 a2;
+_QWORD a3;
+_QWORD a4;
+
 {
 
   if (*(int *)off_7ff63575ed60 != 2) {
@@ -5384,7 +6993,7 @@ __int64 sub_7ff6356900f0(_QWORD a1, __int64 a2, _QWORD a3, _QWORD a4)
 
 __int64 sub_7ff635690480(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_1 *v1;
+  struct_11 *v1;
   int v2;
   unsigned __int16 v3;
   __int64 v4;
@@ -5450,7 +7059,7 @@ __int64 sub_7ff635690b90(_QWORD a1, __int64 a2, _QWORD a3, _QWORD a4)
 
 __int64 sub_7ff635690e40(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_1 *v1;
+  struct_11 *v1;
   int v2;
 
   // the parameters after the first 0 are for the way not written: what it reads there could not be told apart
@@ -5476,7 +7085,7 @@ __int64 sub_7ff635690e40(unsigned __int64 a1, unsigned __int64 a2, unsigned __in
 // a way not written: code nobody can read, at 0x11317
 
 __int64 sub_7ff6356912f0(a1, a2, a3, a4)
-struct_6 *a1;
+struct_16 *a1;
 _QWORD a2;
 unsigned __int64 a3;
 unsigned __int64 a4;
@@ -5522,10 +7131,10 @@ void sub_7ff635691440(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // a way not written: code nobody can read, at 0x11c48
 // a way not written: code nobody can read, at 0x11ca2
 
-__int64 sub_7ff635691c10(struct_7 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+__int64 sub_7ff635691c10(struct_17 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   __int64 v1;
-  struct_8 *v2;
+  struct_18 *v2;
   __int64 v3;
   void **v4;
   __int64 v5;
@@ -5536,7 +7145,7 @@ __int64 sub_7ff635691c10(struct_7 *a1, unsigned __int64 a2, unsigned __int64 a3,
     UNRECOVERED();
   }
   v2 = sub_7ff63569c128(v1 + 8);
-  if (v2 == (struct_8 *)0x0) {
+  if (v2 == (struct_18 *)0x0) {
     UNRECOVERED();
   }
   v3 = a1->f_18;
@@ -5636,19 +7245,6 @@ void sub_7ff63569bac0(__int64 a1)
   return;
 }
 
-// function at 0x1bad0, read from the machine it runs on
-
-__int64 sub_7ff63569bad0(a1, a2, a3, a4)
-__int64 a1;
-_QWORD a2;
-_QWORD a3;
-_QWORD a4;
-
-{
-
-  return (*(code *)qword_7ff635794580)(a1, a2, a3, a4) + (unsigned __int64)(unsigned int)a1 * 48;
-}
-
 // function at 0x1bff8, read from the machine it runs on
 
 __int64 sub_7ff63569bff8(a1, a2, a3, a4)
@@ -5692,7 +7288,12 @@ void sub_7ff63569c018(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 
 // function at 0x1c068, read from the machine it runs on
 
-void sub_7ff63569c068(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff63569c068(a1, a2, a3, a4)
+_QWORD a1;
+_QWORD a2;
+_QWORD a3;
+_QWORD a4;
+
 {
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
@@ -5715,20 +7316,20 @@ _QWORD a4;
 
 // function at 0x1c098, read from the machine it runs on
 
-__int64 sub_7ff63569c098(a1, a2, a3, a4)
+__int64 sub_7ff63569c098(_QWORD a1, _QWORD a2)
+{
+
+  return (*(code *)qword_7ff635794618)(a1, a2);
+}
+
+// function at 0x1c0a0, read from the machine it runs on
+
+__int64 sub_7ff63569c0a0(a1, a2, a3, a4)
 _QWORD a1;
 _QWORD a2;
 _QWORD a3;
 _QWORD a4;
 
-{
-
-  return (*(code *)qword_7ff635794618)(a1, a2, a3, a4);
-}
-
-// function at 0x1c0a0, read from the machine it runs on
-
-__int64 sub_7ff63569c0a0(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
 
   return (*(code *)qword_7ff635794620)(a1, a2, a3, a4);
@@ -5770,7 +7371,12 @@ _QWORD a4;
 
 // function at 0x1c138, read from the machine it runs on
 
-__int64 sub_7ff63569c138(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
+__int64 sub_7ff63569c138(a1, a2, a3, a4)
+_QWORD a1;
+_QWORD a2;
+_QWORD a3;
+_QWORD a4;
+
 {
 
   return (*(code *)qword_7ff6357946b8)(a1, a2, a3, a4);
@@ -5778,7 +7384,12 @@ __int64 sub_7ff63569c138(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 
 // function at 0x1c140, read from the machine it runs on
 
-void sub_7ff63569c140(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff63569c140(a1, a2, a3, a4)
+_QWORD a1;
+_QWORD a2;
+_QWORD a3;
+_QWORD a4;
+
 {
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
@@ -5860,7 +7471,7 @@ __int64 sub_7ff63569d588(void)
 
 // function at 0x20700, read from the machine it runs on
 
-__int64 sub_7ff6356a0700(struct_11 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+__int64 sub_7ff6356a0700(struct_21 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
 
   return sub_7ff63569c0b0(a1->f_40, a2, a3, a4);
@@ -5868,7 +7479,7 @@ __int64 sub_7ff6356a0700(struct_11 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 
 // function at 0x20770, read from the machine it runs on
 
-__int64 sub_7ff6356a0770(struct_12 *a1, _QWORD a2, _QWORD a3)
+__int64 sub_7ff6356a0770(struct_22 *a1, _QWORD a2, _QWORD a3)
 {
 
   return sub_7ff63569c0f8(a2, 1, a3, a1->f_40);
@@ -5877,7 +7488,7 @@ __int64 sub_7ff6356a0770(struct_12 *a1, _QWORD a2, _QWORD a3)
 // function at 0x20890, read from the machine it runs on
 // a way not written: code nobody can read, at 0x208b0
 
-__int64 sub_7ff6356a0890(struct_13 *a1, unsigned int a2, _QWORD a3, _QWORD a4)
+__int64 sub_7ff6356a0890(struct_23 *a1, unsigned int a2, _QWORD a3, _QWORD a4)
 {
 
   if (a2 == -1) {
@@ -5888,7 +7499,7 @@ __int64 sub_7ff6356a0890(struct_13 *a1, unsigned int a2, _QWORD a3, _QWORD a4)
 
 // function at 0x20c30, read from the machine it runs on
 
-__int64 sub_7ff6356a0c30(struct_14 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+__int64 sub_7ff6356a0c30(struct_24 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
 
   return sub_7ff63569c0b0(a1->f_40, a2, a3, a4);
@@ -5913,7 +7524,7 @@ __int64 sub_7ff6356aab20(__int64 *a1)
 // function at 0x2ad60, read from the machine it runs on
 // a way not written: code nobody can read, at 0x2b0a8
 
-void sub_7ff6356aad60(struct_16 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff6356aad60(struct_26 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   typedef struct {
     __int64 f_0;
@@ -5950,7 +7561,7 @@ void sub_7ff6356aad60(struct_16 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
     __int64 f_f8;
     unsigned __int8 unknown_100[184];
   } LocalFrame;
-  struct_15 *v1;
+  struct_25 *v1;
   unsigned __int16 v2;
   unsigned __int16 v3;
   __int64 v4;
@@ -5976,7 +7587,8 @@ void sub_7ff6356aad60(struct_16 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
   LocalFrame frame;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  v1 = (struct_15 *)&frame;
+  // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
+  v1 = (struct_25 *)&frame;
   v2 = (unsigned __int16)qword_7ff63575de98;
   v3 = (unsigned __int16)qword_7ff63575de90;
   while (true) {
@@ -5987,7 +7599,7 @@ void sub_7ff6356aad60(struct_16 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
     if ((__int64)v1 == (__int64)&frame + 0xf0) {
       break;
     }
-    v1 = (struct_15 *)&v1->f_10;
+    v1 = (struct_25 *)&v1->f_10;
     v2 += 16;
     v3 += 16;
   }
@@ -6043,7 +7655,7 @@ void sub_7ff6356aad60(struct_16 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
   v22 = frame.f_f8;
   a1->f_129 = frame.f_f0;
   a1->f_131 = v22;
-  v23 = sub_7ff63569c138(&frame, v7, 256, a4);
+  v23 = sub_7ff63569c138(&frame, v7, 256);
   a1->f_38 = (unsigned __int8)(2 - (char)((int)v23 == 0));
   return;
 }
@@ -6156,31 +7768,10 @@ __int64 sub_7ff6356ab960(void)
   return sub_7ff635692280(&byte_7ff63575deb8);
 }
 
-// function at 0x2bc40, read from the machine it runs on
-// a way not written: code nobody can read, at 0x2bc55
-
-__int64 sub_7ff6356abc40(__int64 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
-{
-  __int64 v1;
-  int v2;
-
-  // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
-  v1 = *a1;
-  if (v1 != 0) {
-    return v1 - 1;
-  }
-  if (*(int *)off_7ff63575ed60 == 0) {
-    UNRECOVERED();
-  }
-  v2 = _InterlockedExchangeAdd((int *)&unk_7ff6357581b0, 1);
-  _InterlockedCompareExchange64((__int64 *)a1,(__int64)(v2 + 1), v1);
-  return *a1 - 1;
-}
-
 // function at 0x7edf0, read from the machine it runs on
 // a way not written: code nobody can read, at 0x7f755
 
-void sub_7ff6356fedf0(struct_18 *a1, unsigned __int8 *a2, _QWORD a3, _QWORD a4)
+void sub_7ff6356fedf0(struct_28 *a1, unsigned __int8 *a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
   unsigned int v2;
@@ -6229,7 +7820,7 @@ void sub_7ff6356ff730(_BYTE *a1, unsigned __int8 *a2, _QWORD a3, _QWORD a4)
 // a way not written: code nobody can read, at 0x80d30
 
 void sub_7ff635700c80(a1, a2, a3, a4)
-struct_19 *a1;
+struct_29 *a1;
 _QWORD a2;
 __int64 a3;
 __int64 a4;
@@ -6238,12 +7829,12 @@ __int64 a4;
   __int64 v1;
   int *v2;
   __int64 v3;
-  struct_11 *v4;
+  struct_21 *v4;
   __int64 v5;
   __int64 *v6;
   __int64 v7;
   __int64 v8;
-  struct_11 *v9;
+  struct_21 *v9;
   __int64 v10;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
@@ -6280,7 +7871,7 @@ __int64 a4;
     return;
   }
   v9 = *(void **)((__int64)a1 + v7 + 232);
-  if (v9 == (struct_11 *)0x0) {
+  if (v9 == (struct_21 *)0x0) {
     return;
   }
   v10 = v9->f_0->f_30(v9, 0, 0, 0);
@@ -6293,7 +7884,7 @@ __int64 a4;
 // function at 0x811c0, read from the machine it runs on
 // a way not written: code nobody can read, at 0x811f0
 
-void sub_7ff6357011c0(struct_21 *a1, struct_92 *a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff6357011c0(struct_31 *a1, struct_97 *a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   __int64 *v1;
   __int64 v2;
@@ -6335,10 +7926,10 @@ void sub_7ff635702940(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // function at 0x85620, read from the machine it runs on
 // a way not written: code nobody can read, at 0x856e0
 
-void sub_7ff635705620(struct_22 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff635705620(struct_32 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_23 *v1;
-  struct_23 *v2;
+  struct_33 *v1;
+  struct_33 *v2;
   int *v3;
   int v4;
   __int64 v5;
@@ -6347,7 +7938,7 @@ void sub_7ff635705620(struct_22 *a1, unsigned __int64 a2, unsigned __int64 a3, u
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   v1 = a1->f_10;
-  if (v1 == (struct_23 *)0x0) {
+  if (v1 == (struct_33 *)0x0) {
     UNRECOVERED();
   }
   v1->f_21 = '.';
@@ -6376,10 +7967,10 @@ void sub_7ff635705620(struct_22 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 // function at 0x85a20, read from the machine it runs on
 // a way not written: code nobody can read, at 0x85ae0
 
-void sub_7ff635705a20(struct_24 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff635705a20(struct_34 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_25 *v1;
-  struct_25 *v2;
+  struct_35 *v1;
+  struct_35 *v2;
   int *v3;
   int v4;
   __int64 v5;
@@ -6388,7 +7979,7 @@ void sub_7ff635705a20(struct_24 *a1, unsigned __int64 a2, unsigned __int64 a3, u
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   v1 = a1->f_10;
-  if (v1 == (struct_25 *)0x0) {
+  if (v1 == (struct_35 *)0x0) {
     UNRECOVERED();
   }
   v1->f_21 = '.';
@@ -6417,19 +8008,19 @@ void sub_7ff635705a20(struct_24 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 // function at 0x85e20, read from the machine it runs on
 // a way not written: code nobody can read, at 0x85ee0
 
-void sub_7ff635705e20(struct_26 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff635705e20(struct_36 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_27 *v1;
+  struct_37 *v1;
   int *v2;
   int v3;
-  struct_27 *v4;
+  struct_37 *v4;
   __int64 v5;
   __int64 v6;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   v1 = a1->f_10;
-  if (v1 == (struct_27 *)0x0) {
+  if (v1 == (struct_37 *)0x0) {
     UNRECOVERED();
   }
   v1->f_22 = 0x2c002e;
@@ -6457,19 +8048,19 @@ void sub_7ff635705e20(struct_26 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 // function at 0x86220, read from the machine it runs on
 // a way not written: code nobody can read, at 0x862e0
 
-void sub_7ff635706220(struct_28 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff635706220(struct_38 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_29 *v1;
+  struct_39 *v1;
   int *v2;
   int v3;
-  struct_29 *v4;
+  struct_39 *v4;
   __int64 v5;
   __int64 v6;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   v1 = a1->f_10;
-  if (v1 == (struct_29 *)0x0) {
+  if (v1 == (struct_39 *)0x0) {
     UNRECOVERED();
   }
   v1->f_22 = 0x2c002e;
@@ -6497,11 +8088,11 @@ void sub_7ff635706220(struct_28 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 // function at 0x86b70, read from the machine it runs on
 // a way not written: code nobody can read, at 0x86e48
 
-void sub_7ff635706b70(struct_31 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff635706b70(struct_41 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   __int64 v1;
   __int64 v2;
-  struct_30 *v3;
+  struct_40 *v3;
   __int64 v4;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
@@ -6509,7 +8100,7 @@ void sub_7ff635706b70(struct_31 *a1, unsigned __int64 a2, unsigned __int64 a3, u
   v1 = qword_7ff63575db10;
   v2 = qword_7ff63575db18;
   v3 = a1->f_10;
-  if (v3 == (struct_30 *)0x0) {
+  if (v3 == (struct_40 *)0x0) {
     UNRECOVERED();
   }
   v3->f_e0 = v1;
@@ -6565,12 +8156,12 @@ void sub_7ff635706b70(struct_31 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 
 // function at 0x86f20, read from the machine it runs on
 
-void sub_7ff635706f20(struct_31 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff635706f20(struct_41 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
 
   // how many arguments the function at 0x7ff635706b70 takes could not be read: it is given what the registers hold
-  a1->f_10 = (struct_30 *)a2;
+  a1->f_10 = (struct_40 *)a2;
   a1->f_8 = (unsigned int)(a3 != 0);
   a1->f_0 = &byte_7ff635766c90;
   v1 = sub_7ff63572ecf0();
@@ -6582,11 +8173,11 @@ void sub_7ff635706f20(struct_31 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // function at 0x87320, read from the machine it runs on
 // a way not written: code nobody can read, at 0x875f8
 
-void sub_7ff635707320(struct_33 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff635707320(struct_43 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   __int64 v1;
   __int64 v2;
-  struct_32 *v3;
+  struct_42 *v3;
   __int64 v4;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
@@ -6594,7 +8185,7 @@ void sub_7ff635707320(struct_33 *a1, unsigned __int64 a2, unsigned __int64 a3, u
   v1 = qword_7ff63575dbb0;
   v2 = qword_7ff63575dbb8;
   v3 = a1->f_10;
-  if (v3 == (struct_32 *)0x0) {
+  if (v3 == (struct_42 *)0x0) {
     UNRECOVERED();
   }
   v3->f_e0 = v1;
@@ -6650,12 +8241,12 @@ void sub_7ff635707320(struct_33 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 
 // function at 0x876d0, read from the machine it runs on
 
-void sub_7ff6357076d0(struct_33 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff6357076d0(struct_43 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
 
   // how many arguments the function at 0x7ff635707320 takes could not be read: it is given what the registers hold
-  a1->f_10 = (struct_32 *)a2;
+  a1->f_10 = (struct_42 *)a2;
   a1->f_8 = (unsigned int)(a3 != 0);
   a1->f_0 = &byte_7ff635766cb0;
   v1 = sub_7ff63572ecf0();
@@ -6704,7 +8295,7 @@ __int64 sub_7ff635709430(_QWORD a1)
 
 // function at 0x89440, read from the machine it runs on
 
-void sub_7ff635709440(struct_34 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff635709440(struct_44 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
 
@@ -6722,26 +8313,12 @@ void sub_7ff635709440(struct_34 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // UNRECOVERED
 // function at 0x89ef0, read from the machine it runs on
 
-void sub_7ff635709ef0(struct_35 *a1)
+void sub_7ff635709ef0(struct_45 *a1)
 {
 
   a1->f_0 = 0;
   a1->f_8 = 0;
   return;
-}
-
-// function at 0x89f00, read from the machine it runs on
-// a way not written: code nobody can read, at 0x89f0c
-
-void sub_7ff635709f00(__int64 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
-{
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
-  if (*a1 == 0) {
-    return;
-  }
-  UNRECOVERED();
 }
 
 // function at 0x91970, read from the machine it runs on
@@ -6780,15 +8357,13 @@ __int64 sub_7ff635711db0(__int64 a1, unsigned __int64 a2, unsigned __int64 a3, u
 
 // function at 0x932e0, read from the machine it runs on
 
-void sub_7ff6357132e0(struct_36 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff6357132e0(struct_46 *a1, _QWORD a2)
 {
   void **v1;
-  void *v2;
+  __int64 *v2;
   __int64 v3;
-  __int64 v4;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // how many arguments the function at 0x7ff6356abc40 takes could not be read: it is given what the registers hold
   a1->f_0 = (void *)(qword_7ff63575f660 + 16);
   v1 = (void **)&a1->f_38;
   a1->f_8 = 0;
@@ -6797,14 +8372,13 @@ void sub_7ff6357132e0(struct_36 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
   a1->f_20 = 0;
   a1->f_28 = 0;
   a1->f_30 = 0;
-  sub_7ff63572f0a0(v1, a2, a3, a4);
-  v2 = (void *)&a1->f_40;
-  *(int *)v2 = 0;
+  std_locale_locale(v1, a2);
+  a1->f_40 = 0;
   a1->f_0 = &byte_7ff635766f30;
   a1->f_48 = 0;
   sub_7ff635709ef0((__int64 *)((__int64)a1 + 0x50));
   a1->f_98 = 0;
-  v3 = qword_7ff63575f1c0;
+  v2 = (__int64 *)off_7ff63575f1c0;
   a1->f_70 = 0;
   a1->f_78 = 4096;
   a1->f_80 = 0;
@@ -6817,8 +8391,8 @@ void sub_7ff6357132e0(struct_36 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
   a1->f_a8 = 0;
   a1->f_b8 = 0;
   a1->f_c0 = 0;
-  v4 = sub_7ff6356abc40(v3, v2, 0, 0);
-  a1->f_a0 = *(__int64 *)((__int64)*(void **)((__int64)*v1 + 8) + v4 * 8);
+  v3 = std_locale_id__M_id(v2);
+  a1->f_a0 = *(__int64 *)((__int64)*(void **)((__int64)*v1 + 8) + v3 * 8);
   return;
 }
 
@@ -6828,7 +8402,7 @@ void sub_7ff6357132e0(struct_36 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // a way not written: code nobody can read, at 0x9baf0
 
 void sub_7ff63571ba40(a1, a2, a3, a4)
-struct_38 *a1;
+struct_48 *a1;
 _QWORD a2;
 __int64 a3;
 __int64 a4;
@@ -6837,12 +8411,12 @@ __int64 a4;
   __int64 v1;
   int *v2;
   __int64 v3;
-  struct_14 *v4;
+  struct_24 *v4;
   __int64 v5;
   __int64 *v6;
   __int64 v7;
   __int64 v8;
-  struct_14 *v9;
+  struct_24 *v9;
   __int64 v10;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
@@ -6879,7 +8453,7 @@ __int64 a4;
     return;
   }
   v9 = *(void **)((__int64)a1 + v7 + 232);
-  if (v9 == (struct_14 *)0x0) {
+  if (v9 == (struct_24 *)0x0) {
     return;
   }
   v10 = v9->f_0->f_30(v9, 0, 0, 0);
@@ -6892,7 +8466,7 @@ __int64 a4;
 // function at 0x9bf80, read from the machine it runs on
 // a way not written: code nobody can read, at 0x9bfb0
 
-void sub_7ff63571bf80(struct_40 *a1, unsigned __int8 *a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff63571bf80(struct_50 *a1, unsigned __int8 *a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   __int64 *v1;
   __int64 v2;
@@ -6924,7 +8498,7 @@ void sub_7ff63571bf80(struct_40 *a1, unsigned __int8 *a2, unsigned __int64 a3, u
 // function at 0x9e480, read from the machine it runs on
 // a way not written: code nobody can read, at 0x9e53e
 
-void sub_7ff63571e480(struct_41 *a1, _QWORD a2, __int64 a3, _QWORD a4)
+void sub_7ff63571e480(struct_51 *a1, _QWORD a2, unsigned int a3, unsigned __int64 a4)
 {
   __int64 *v1;
   __int64 *v2;
@@ -6934,8 +8508,9 @@ void sub_7ff63571e480(struct_41 *a1, _QWORD a2, __int64 a3, _QWORD a4)
 
   // how many arguments the function at 0x7ff635711970 takes could not be read: it is given what the registers hold
   // how many arguments the function at 0x7ff63573f750 takes could not be read: it is given what the registers hold
+  // the parameters after the first 3 are for the way not written: what it reads there could not be told apart
   v1 = (__int64 *)&a1->f_d8;
-  sub_7ff63573e500(v1, a2, a3, a4);
+  std_ios_base_ios_base(v1);
   a1->f_0 = &byte_7ff635760708;
   a1->f_1b8 = 0;
   a1->f_1b0 = 0;
@@ -6945,80 +8520,25 @@ void sub_7ff63571e480(struct_41 *a1, _QWORD a2, __int64 a3, _QWORD a4)
   a1->f_1c8 = 0;
   a1->f_1d0 = 0;
   a1->f_1d8 = 0;
-  sub_7ff63573f580(v1, 0, 0, 0);
+  std_basic_ios_init_bf580(v1, 0);
   v2 = (__int64 *)((__int64)a1 + 0x10);
   a1->f_0 = &byte_7ff635767208;
   *v1 = (__int64)&byte_7ff635767230;
-  sub_7ff6357132e0(v2, 0, 0, 0);
-  sub_7ff63573f580(v1, v2, 0, 0);
-  v3 = sub_7ff635711970(v2, a2,(int)a3 | 8, 0);
+  sub_7ff6357132e0(v2, 0);
+  std_basic_ios_init_bf580(v1, v2);
+  v3 = sub_7ff635711970(v2, a2, a3 | 8, 0);
   v4 = *(__int64 *)((__int64)a1->f_0 - 0x18);
   if (v3 != 0) {
     UNRECOVERED();
   }
   v5 = (_BYTE *)(v4 + (__int64)a1);
-  sub_7ff63573f750(v5,*(int *)(v5 + 32) | 4,(unsigned __int64)((unsigned int)a3 | 8), 0);
+  sub_7ff63573f750(v5,*(int *)(v5 + 32) | 4,(unsigned __int64)(a3 | 8), 0);
   return;
-}
-
-// function at 0x9ee50, read from the machine it runs on
-
-void sub_7ff63571ee50(struct_42 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
-{
-  __int64 *v1;
-  __int64 *v2;
-
-  // how many arguments the function at 0x7ff635709f00 takes could not be read: it is given what the registers hold
-  // how many arguments the function at 0x7ff635711db0 takes could not be read: it is given what the registers hold
-  // how many arguments the function at 0x7ff63572f180 takes could not be read: it is given what the registers hold
-  a1->f_0 = &byte_7ff635767208;
-  v1 = (__int64 *)&a1->f_10;
-  v2 = (__int64 *)&a1->f_d8;
-  *v2 = (__int64)&byte_7ff635767230;
-  *v1 = (__int64)&byte_7ff635766f30;
-  sub_7ff635711db0(v1, a2, a3, a4);
-  sub_7ff635709f00((__int64 *)((__int64)a1 + 0x60), a2, a3, a4);
-  *v1 = qword_7ff63575f660 + 16;
-  sub_7ff63572f180((__int64 *)((__int64)a1 + 0x48), a2, a3, a4);
-  a1->f_8 = 0;
-  a1->f_0 = &byte_7ff635760708;
-  *v2 = qword_7ff63575f8b0 + 16;
-  sub_7ff63573e5e0(v2, a2, a3, a4);
-  return;
-}
-
-// function at 0xabb10, read from the machine it runs on
-
-__int64 sub_7ff63572bb10(struct_43 *a1, __int64 a2, unsigned int a3, _QWORD a4)
-{
-  void *v1;
-  __int64 v2;
-  void *v3;
-
-  // nobody knows which one it gives back, what it leaves in rax or in xmm0
-  v1 = (void *)((__int64)a1 + 0x41);
-  a1->f_20 = 0;
-  a1->f_28 = 0;
-  a1->f_39 = 0;
-  a1->f_8 = (unsigned int)(a4 != 0);
-  v2 = qword_7ff63575f780;
-  a1->f_131 = 0;
-  a1->f_0 = v2 + 16;
-  a1->f_18 = (unsigned __int8)((unsigned int)(a2 != 0) & a3);
-  a1->f_30 = a2 == 0 ? (__int64)&byte_7ff635768c80 : a2;
-  v3 = (void *)((__int64)a1 + 0x141);
-  memset((__int64)v1 & 0xfffffffffffffff8ULL, 0,(unsigned __int64)((unsigned int)(__int64)a1 - ((unsigned int)(__int64)v1 & 0xfffffff8U) + 313 >> 3) * 8);
-  a1->f_38 = 0;
-  a1->f_139 = 0;
-  a1->f_231 = 0;
-  memset((__int64)v3 & 0xfffffffffffffff8ULL, 0,(unsigned __int64)((unsigned int)(__int64)a1 - ((unsigned int)(__int64)v3 & 0xfffffff8U) + 569 >> 3) * 8);
-  a1->f_239 = 0;
-  return 0;
 }
 
 // function at 0xabe20, read from the machine it runs on
 
-void sub_7ff63572be20(struct_44 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff63572be20(struct_52 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
 
@@ -7091,82 +8611,78 @@ void sub_7ff63572c000(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
 // a way not written: code nobody can read, at 0xac147
 // a way not written: code nobody can read, at 0xac0f8
 
-void sub_7ff63572c090(struct_47 *a1, struct_45 *a2, _QWORD a3, _QWORD a4)
+void sub_7ff63572c090(struct_55 *a1, struct_53 *a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
   __int64 v2;
   __int64 v3;
   int *v4;
   unsigned int v5;
-  __int64 v6;
+  __int64 *v6;
   __int64 *v7;
   __int64 v8;
   __int64 v9;
-  unsigned int v10;
+  int v10;
   __int64 *v11;
   __int64 v12;
   __int64 *v13;
   __int64 v14;
-  unsigned int v15;
-  __int64 *v16;
-  __int64 v17;
-  __int64 *v18;
-  __int64 v19;
-  __int64 *v20;
-  __int64 v21;
-  __int64 *v22;
-  __int64 v23;
-  __int64 *v24;
+  __int64 *v15;
+  __int64 v16;
+  __int64 *v17;
+  __int64 v18;
+  __int64 *v19;
+  __int64 v20;
+  __int64 *v21;
+  __int64 v22;
+  __int64 *v23;
+  __int64 v24;
   __int64 v25;
   __int64 v26;
   __int64 v27;
-  __int64 v28;
+  __int64 *v28;
   __int64 *v29;
   __int64 v30;
   __int64 v31;
-  __int64 v32;
-  int v33;
-  __int64 *v34;
-  __int64 v35;
-  __int64 *v36;
-  __int64 v37;
-  unsigned int v38;
-  __int64 *v39;
-  __int64 v40;
-  unsigned int v41;
-  __int64 *v42;
-  __int64 v43;
-  int v44;
-  __int64 *v45;
-  __int64 *v46;
-  __int64 v47;
-  unsigned int v48;
+  int v32;
+  __int64 *v33;
+  __int64 v34;
+  __int64 *v35;
+  __int64 v36;
+  unsigned int v37;
+  __int64 *v38;
+  __int64 v39;
+  unsigned int v40;
+  __int64 *v41;
+  __int64 v42;
+  int v43;
+  __int64 *v44;
+  __int64 v45;
+  int v46;
+  __int64 *v47;
+  __int64 v48;
   __int64 *v49;
   __int64 v50;
   __int64 *v51;
   __int64 *v52;
   __int64 v53;
-  __int64 v54;
+  __int64 *v54;
   __int64 *v55;
   __int64 v56;
-  __int64 v57;
+  __int64 *v57;
   __int64 *v58;
   __int64 v59;
-  __int64 v60;
+  __int64 *v60;
   __int64 *v61;
   __int64 v62;
-  __int64 v63;
+  __int64 *v63;
   __int64 *v64;
   __int64 v65;
-  __int64 v66;
+  __int64 *v66;
   __int64 *v67;
   __int64 v68;
-  __int64 v69;
-  __int64 *v70;
-  __int64 v71;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // how many arguments the function at 0x7ff6356abc40 takes could not be read: it is given what the registers hold
   // how many arguments the function at 0x7ff635705620 takes could not be read: it is given what the registers hold
   // how many arguments the function at 0x7ff635705a20 takes could not be read: it is given what the registers hold
   // how many arguments the function at 0x7ff635705e20 takes could not be read: it is given what the registers hold
@@ -7187,21 +8703,21 @@ void sub_7ff63572c090(struct_47 *a1, struct_45 *a2, _QWORD a3, _QWORD a4)
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635757f28, 1);
-  v6 = qword_7ff63575f290;
+  v6 = (__int64 *)off_7ff63575f290;
   v7 = (__int64 *)a1->f_8;
-  v8 = sub_7ff6356abc40(v6, 0, 0,(unsigned __int64)v5);
+  v8 = std_locale_id__M_id(v6);
   v7[v8] = (__int64)&off_7ff635757f20;
   unk_7ff635758048 = 1;
   (*(__int64 *)&off_7ff635758040) = qword_7ff63575f7d0 + 16;
   v9 = sub_7ff63572ed00(v6, 0, 0,(unsigned __int64)v5);
-  v10 = (unsigned int)*v4;
+  v10 = *v4;
   qword_7ff635758050 = v9;
   if (v10 == 0) {
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635758048, 1);
   v11 = (__int64 *)a1->f_8;
-  v12 = sub_7ff6356abc40(qword_7ff63575f1e0, 0,(unsigned __int64)v10, 0);
+  v12 = std_locale_id__M_id((__int64 *)off_7ff63575f1e0);
   v11[v12] = (__int64)&off_7ff635758040;
   qword_7ff635757fd0 = v2;
   unk_7ff635757fc8 = 1;
@@ -7212,83 +8728,82 @@ void sub_7ff63572c090(struct_47 *a1, struct_45 *a2, _QWORD a3, _QWORD a4)
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635757fc8, 1);
   v13 = (__int64 *)a1->f_8;
-  v14 = sub_7ff6356abc40(qword_7ff63575eed0, 0, 0, 0);
+  v14 = std_locale_id__M_id((__int64 *)off_7ff63575eed0);
   v13[v14] = (__int64)&off_7ff635757fc0;
   qword_7ff635757ff0 = v3;
   unk_7ff635757fe8 = 1;
   (*(__int64 *)&off_7ff635757fe0) = qword_7ff63575f540 + 16;
   sub_7ff635705a20(&off_7ff635757fe0, 0, 0, 0);
-  v15 = (unsigned int)*v4;
-  if (v15 == 0) {
+  if (*v4 == 0) {
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635757fe8, 1);
-  v16 = (__int64 *)a1->f_8;
-  v17 = sub_7ff6356abc40(qword_7ff63575eee0,(unsigned __int64)v15, 0, 0);
-  v16[v17] = (__int64)&off_7ff635757fe0;
+  v15 = (__int64 *)a1->f_8;
+  v16 = std_locale_id__M_id((__int64 *)off_7ff63575eee0);
+  v15[v16] = (__int64)&off_7ff635757fe0;
   unk_7ff635757f88 = 1;
   (*(__int64 *)&off_7ff635757f80) = qword_7ff63575f8d0 + 16;
   if (*v4 == 0) {
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635757f88, 1);
-  v18 = (__int64 *)a1->f_8;
-  v19 = sub_7ff6356abc40(qword_7ff63575f300, 0, 0, 0);
-  v18[v19] = (__int64)&off_7ff635757f80;
+  v17 = (__int64 *)a1->f_8;
+  v18 = std_locale_id__M_id((__int64 *)off_7ff63575f300);
+  v17[v18] = (__int64)&off_7ff635757f80;
   unk_7ff635757fa8 = 1;
   (*(__int64 *)&off_7ff635757fa0) = qword_7ff63575f8f0 + 16;
   if (*v4 == 0) {
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635757fa8, 1);
-  v20 = (__int64 *)a1->f_8;
-  v21 = sub_7ff6356abc40(qword_7ff63575f320,&off_7ff635757f80, 0, 0);
-  v20[v21] = (__int64)&off_7ff635757fa0;
+  v19 = (__int64 *)a1->f_8;
+  v20 = std_locale_id__M_id((__int64 *)off_7ff63575f320);
+  v19[v20] = (__int64)&off_7ff635757fa0;
   unk_7ff635757f68 = 1;
   (*(__int64 *)&off_7ff635757f60) = qword_7ff63575f860 + 16;
   if (*v4 == 0) {
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635757f68, 1);
-  v22 = (__int64 *)a1->f_8;
-  v23 = sub_7ff6356abc40(qword_7ff63575f2b0,&off_7ff635757fa0, 0, 0);
-  v22[v23] = (__int64)&off_7ff635757f60;
+  v21 = (__int64 *)a1->f_8;
+  v22 = std_locale_id__M_id((__int64 *)off_7ff63575f2b0);
+  v21[v22] = (__int64)&off_7ff635757f60;
   sub_7ff63573e690(&off_7ff635757ee0, 1, 0, 0);
   if (*v4 == 0) {
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635757ee8, 1);
-  v24 = (__int64 *)a1->f_8;
-  v25 = sub_7ff6356abc40(qword_7ff63575f270, 0, 0, 0);
-  v24[v25] = (__int64)&off_7ff635757ee0;
-  v26 = (__int64)a2->f_28;
-  v27 = (__int64)a2->f_18;
-  v28 = a2->f_20;
+  v23 = (__int64 *)a1->f_8;
+  v24 = std_locale_id__M_id((__int64 *)off_7ff63575f270);
+  v23[v24] = (__int64)&off_7ff635757ee0;
+  v25 = (__int64)a2->f_28;
+  v26 = (__int64)a2->f_18;
+  v27 = a2->f_20;
   unk_7ff635757f48 = 1;
-  qword_7ff635757f50 = v27;
+  qword_7ff635757f50 = v26;
   (*(__int64 *)&off_7ff635757f40) = qword_7ff63575f850 + 16;
   sub_7ff63573edc0(&off_7ff635757f40, 0, 0, 0);
   if (*v4 == 0) {
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635757f48, 1);
-  v29 = (__int64 *)a1->f_8;
-  v30 = qword_7ff63575f2a0;
-  v31 = sub_7ff6356abc40(v30, v29, 0, 0);
-  v29[v31] = (__int64)&off_7ff635757f40;
+  v28 = (__int64 *)a1->f_8;
+  v29 = (__int64 *)off_7ff63575f2a0;
+  v30 = std_locale_id__M_id(v29);
+  v28[v30] = (__int64)&off_7ff635757f40;
   unk_7ff635758068 = 1;
   (*(__int64 *)&off_7ff635758060) = qword_7ff63575f7e0 + 16;
-  v32 = sub_7ff63572ed00(v30, v29, 0, 0);
-  v33 = *v4;
-  qword_7ff635758070 = v32;
-  if (v33 == 0) {
+  v31 = sub_7ff63572ed00(v29, v28, 0, 0);
+  v32 = *v4;
+  qword_7ff635758070 = v31;
+  if (v32 == 0) {
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635758068, 1);
-  v34 = (__int64 *)a1->f_8;
-  v35 = sub_7ff6356abc40(qword_7ff63575f1f0, 0, 0, 0);
-  v34[v35] = (__int64)&off_7ff635758060;
-  qword_7ff635758010 = v28;
+  v33 = (__int64 *)a1->f_8;
+  v34 = std_locale_id__M_id((__int64 *)off_7ff63575f1f0);
+  v33[v34] = (__int64)&off_7ff635758060;
+  qword_7ff635758010 = v27;
   unk_7ff635758008 = 1;
   (*(__int64 *)&off_7ff635758000) = qword_7ff63575f550 + 16;
   sub_7ff635705e20(&off_7ff635758000, 0, 0, 0);
@@ -7296,85 +8811,83 @@ void sub_7ff63572c090(struct_47 *a1, struct_45 *a2, _QWORD a3, _QWORD a4)
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635758008, 1);
-  v36 = (__int64 *)a1->f_8;
-  v37 = sub_7ff6356abc40(qword_7ff63575eef0, v36, 0, 0);
-  v36[v37] = (__int64)&off_7ff635758000;
+  v35 = (__int64 *)a1->f_8;
+  v36 = std_locale_id__M_id((__int64 *)off_7ff63575eef0);
+  v35[v36] = (__int64)&off_7ff635758000;
   unk_7ff635758028 = 1;
   (*(__int64 *)&off_7ff635758020) = qword_7ff63575f560 + 16;
-  qword_7ff635758030 = v26;
+  qword_7ff635758030 = v25;
   sub_7ff635706220(&off_7ff635758020, 0, 0, 0);
-  v38 = (unsigned int)*v4;
-  if (v38 == 0) {
+  v37 = (unsigned int)*v4;
+  if (v37 == 0) {
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635758028, 1);
-  v39 = (__int64 *)a1->f_8;
-  v40 = sub_7ff6356abc40(qword_7ff63575ef00, v39, 0,(unsigned __int64)v38);
-  v41 = (unsigned int)*v4;
-  v39[v40] = (__int64)&off_7ff635758020;
+  v38 = (__int64 *)a1->f_8;
+  v39 = std_locale_id__M_id((__int64 *)off_7ff63575ef00);
+  v40 = (unsigned int)*v4;
+  v38[v39] = (__int64)&off_7ff635758020;
   unk_7ff635757f98 = 1;
   (*(__int64 *)&off_7ff635757f90) = qword_7ff63575f8e0 + 16;
-  if (v41 == 0) {
+  if (v40 == 0) {
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635757f98, 1);
-  v42 = (__int64 *)a1->f_8;
-  v43 = sub_7ff6356abc40(qword_7ff63575f310, v39,(unsigned __int64)v41,(unsigned __int64)v38);
-  v44 = *v4;
-  v45 = v42 + v43;
-  *v45 = (__int64)&off_7ff635757f90;
+  v41 = (__int64 *)a1->f_8;
+  v42 = std_locale_id__M_id((__int64 *)off_7ff63575f310);
+  v43 = *v4;
+  v41[v42] = (__int64)&off_7ff635757f90;
   unk_7ff635757fb8 = 1;
   (*(__int64 *)&off_7ff635757fb0) = qword_7ff63575f900 + 16;
-  if (v44 == 0) {
+  if (v43 == 0) {
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635757fb8, 1);
-  v46 = (__int64 *)a1->f_8;
-  v47 = sub_7ff6356abc40(qword_7ff63575f330,&off_7ff635757f90,(unsigned __int64)v41,(unsigned __int64)v38);
-  v48 = (unsigned int)*v4;
-  v46[v47] = (__int64)&off_7ff635757fb0;
+  v44 = (__int64 *)a1->f_8;
+  v45 = std_locale_id__M_id((__int64 *)off_7ff63575f330);
+  v46 = *v4;
+  v44[v45] = (__int64)&off_7ff635757fb0;
   unk_7ff635757f78 = 1;
   (*(__int64 *)&off_7ff635757f70) = qword_7ff63575f870 + 16;
-  if (v48 == 0) {
+  if (v46 == 0) {
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635757f78, 1);
-  v49 = (__int64 *)a1->f_8;
-  v50 = sub_7ff6356abc40(qword_7ff63575f2c0,(unsigned __int64)v48,(unsigned __int64)v41,(unsigned __int64)v38);
-  v51 = v49 + v50;
-  *v51 = (__int64)&off_7ff635757f70;
-  sub_7ff63573e850(&off_7ff635757f00, 1,(unsigned __int64)v41,(unsigned __int64)v38);
+  v47 = (__int64 *)a1->f_8;
+  v48 = std_locale_id__M_id((__int64 *)off_7ff63575f2c0);
+  v47[v48] = (__int64)&off_7ff635757f70;
+  sub_7ff63573e850(&off_7ff635757f00, 1,(unsigned __int64)v40,(unsigned __int64)v37);
   if (*v4 == 0) {
     UNRECOVERED();
   }
   _InterlockedExchangeAdd((int *)&unk_7ff635757f08, 1);
-  v52 = (__int64 *)a1->f_8;
-  v53 = sub_7ff6356abc40(qword_7ff63575f280, 0, 0, 0);
-  v54 = qword_7ff63575f290;
-  v52[v53] = (__int64)&off_7ff635757f00;
+  v49 = (__int64 *)a1->f_8;
+  v50 = std_locale_id__M_id((__int64 *)off_7ff63575f280);
+  v51 = (__int64 *)off_7ff63575f290;
+  v49[v50] = (__int64)&off_7ff635757f00;
+  v52 = (__int64 *)a1->f_18;
+  v53 = std_locale_id__M_id(v51);
+  v54 = (__int64 *)off_7ff63575eed0;
+  v52[v53] = v1;
   v55 = (__int64 *)a1->f_18;
-  v56 = sub_7ff6356abc40(v54, 0, 0, 0);
-  v57 = qword_7ff63575eed0;
-  v55[v56] = v1;
+  v56 = std_locale_id__M_id(v54);
+  v57 = (__int64 *)off_7ff63575eee0;
+  v55[v56] = v2;
   v58 = (__int64 *)a1->f_18;
-  v59 = sub_7ff6356abc40(v57, 0, 0, 0);
-  v60 = qword_7ff63575eee0;
-  v58[v59] = v2;
+  v59 = std_locale_id__M_id(v57);
+  v60 = (__int64 *)off_7ff63575f2a0;
+  v58[v59] = v3;
   v61 = (__int64 *)a1->f_18;
-  v62 = sub_7ff6356abc40(v60, 0, 0, 0);
-  v63 = qword_7ff63575f2a0;
-  v61[v62] = v3;
+  v62 = std_locale_id__M_id(v60);
+  v63 = (__int64 *)off_7ff63575eef0;
+  v61[v62] = v26;
   v64 = (__int64 *)a1->f_18;
-  v65 = sub_7ff6356abc40(v63, 0, 0, 0);
-  v66 = qword_7ff63575eef0;
-  v64[v65] = v27;
+  v65 = std_locale_id__M_id(v63);
+  v66 = (__int64 *)off_7ff63575ef00;
   v67 = (__int64 *)a1->f_18;
-  v68 = sub_7ff6356abc40(v66, 0, 0, 0);
-  v69 = qword_7ff63575ef00;
-  v70 = (__int64 *)a1->f_18;
-  v67[v68] = v28;
-  v71 = sub_7ff6356abc40(v69, 0, 0, 0);
-  v70[v71] = v26;
+  v64[v65] = v27;
+  v68 = std_locale_id__M_id(v66);
+  v67[v68] = v25;
   return;
 }
 
@@ -7385,7 +8898,7 @@ void sub_7ff63572c090(struct_47 *a1, struct_45 *a2, _QWORD a3, _QWORD a4)
 // a way not written: code nobody can read, at 0xad2c0
 // a way not written: code nobody can read, at 0xad68b
 
-void sub_7ff63572d280(struct_47 *a1, __int64 *a2, struct_46 *a3, unsigned __int64 a4)
+void sub_7ff63572d280(struct_55 *a1, __int64 *a2, struct_54 *a3, unsigned __int64 a4)
 {
   unsigned __int64 v1;
   int v2;
@@ -7396,7 +8909,7 @@ void sub_7ff63572d280(struct_47 *a1, __int64 *a2, struct_46 *a3, unsigned __int6
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 3 are for the way not written: what it reads there could not be told apart
-  if (a3 == (struct_46 *)0x0) {
+  if (a3 == (struct_54 *)0x0) {
     return;
   }
   v1 = (unsigned __int64)*a2;
@@ -7437,10 +8950,10 @@ void sub_7ff63572d280(struct_47 *a1, __int64 *a2, struct_46 *a3, unsigned __int6
 
 // function at 0xadc90, read from the machine it runs on
 
-void sub_7ff63572dc90(struct_47 *a1, int a2)
+void sub_7ff63572dc90(struct_55 *a1, int a2)
 {
   unsigned __int16 *v1;
-  __int64 v2;
+  __int64 *v2;
   __int64 v3;
   __int64 v4;
   __int64 v5;
@@ -7450,31 +8963,30 @@ void sub_7ff63572dc90(struct_47 *a1, int a2)
   __int64 v9;
   __int64 *v10;
   __int64 v11;
-  __int64 v12;
+  __int64 *v12;
   __int64 *v13;
   __int64 v14;
-  __int64 v15;
+  __int64 *v15;
   __int64 *v16;
   __int64 v17;
-  __int64 v18;
+  __int64 *v18;
   __int64 *v19;
   __int64 v20;
-  __int64 v21;
+  __int64 *v21;
   __int64 *v22;
   __int64 v23;
-  __int64 v24;
+  __int64 *v24;
   __int64 *v25;
   __int64 v26;
-  __int64 v27;
+  __int64 *v27;
   __int64 *v28;
   __int64 v29;
-  __int64 v30;
+  __int64 *v30;
   __int64 *v31;
   __int64 v32;
   __int64 var_A8 [21];
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // how many arguments the function at 0x7ff6356abc40 takes could not be read: it is given what the registers hold
   // how many arguments the function at 0x7ff63572d280 takes could not be read: it is given what the registers hold
   // how many arguments the function at 0x7ff63572ed00 takes could not be read: it is given what the registers hold
   // how many arguments the function at 0x7ff635730300 takes could not be read: it is given what the registers hold
@@ -7498,10 +9010,10 @@ void sub_7ff63572dc90(struct_47 *a1, int a2)
   (*(__int64 *)&off_7ff635757240) = (__int64)&byte_7ff635756cf0;
   v1 = sub_7ff63572ecf0();
   (*(_WORD *)&byte_7ff635756cf0) = *v1;
-  sub_7ff63572bb10(&off_7ff635756d00, 0, 0, 1);
+  std_ctype_ctype(&off_7ff635756d00, 0, 0, 1);
   sub_7ff63572d280(a1, qword_7ff63575f010,&off_7ff635756d00, 1);
   sub_7ff63573baf0(&off_7ff635757400, 1,&off_7ff635756d00, 1);
-  sub_7ff63572d280(a1, qword_7ff63575f1c0,&off_7ff635757400, 0);
+  sub_7ff63572d280(a1,(*(__int64 *)&off_7ff63575f1c0),&off_7ff635757400, 0);
   word_7ff635756648 = 0;
   dword_7ff635756608 = 1;
   (*(__int64 *)&off_7ff635756600) = qword_7ff63575f6b0 + 16;
@@ -7517,7 +9029,7 @@ void sub_7ff63572dc90(struct_47 *a1, int a2)
   dword_7ff635756368 = 1;
   qword_7ff635756370 = (__int64)&off_7ff635756600;
   sub_7ff63573ae80(&off_7ff635756360, 0,&off_7ff635757400, 0);
-  v2 = qword_7ff63575f100;
+  v2 = (__int64 *)off_7ff63575f100;
   sub_7ff63572d280(a1, v2,&off_7ff635756360, 0);
   dword_7ff635757618 = 1;
   (*(__int64 *)&off_7ff635757610) = qword_7ff63575f7f0 + 16;
@@ -7798,35 +9310,35 @@ void sub_7ff63572dc90(struct_47 *a1, int a2)
   var_A8[5] = (__int64)&off_7ff635756c40;
   sub_7ff63572c090(a1, var_A8,&off_7ff6357565b0, 0);
   v10 = (__int64 *)a1->f_18;
-  v11 = sub_7ff6356abc40(v2, 0, 0, 0);
-  v12 = qword_7ff63575f080;
+  v11 = std_locale_id__M_id(v2);
+  v12 = (__int64 *)qword_7ff63575f080;
   v13 = (__int64 *)a1->f_18;
   v10[v11] = (__int64)&off_7ff635756600;
-  v14 = sub_7ff6356abc40(v12,&off_7ff635756600, 0, 0);
-  v15 = qword_7ff63575f090;
+  v14 = std_locale_id__M_id(v12);
+  v15 = (__int64 *)qword_7ff63575f090;
   v13[v14] = (__int64)&off_7ff635756ac0;
   v16 = (__int64 *)a1->f_18;
-  v17 = sub_7ff6356abc40(v15, 0, 0, 0);
-  v18 = qword_7ff63575ef10;
+  v17 = std_locale_id__M_id(v15);
+  v18 = (__int64 *)qword_7ff63575ef10;
   v16[v17] = (__int64)&off_7ff635756b40;
   v19 = (__int64 *)a1->f_18;
-  v20 = sub_7ff6356abc40(v18,&off_7ff635756b40, 0, 0);
-  v21 = qword_7ff63575f110;
+  v20 = std_locale_id__M_id(v18);
+  v21 = (__int64 *)qword_7ff63575f110;
   v19[v20] = (__int64)&off_7ff635756780;
   v22 = (__int64 *)a1->f_18;
-  v23 = sub_7ff6356abc40(v21, 0, 0, 0);
-  v24 = qword_7ff63575f0a0;
+  v23 = std_locale_id__M_id(v21);
+  v24 = (__int64 *)qword_7ff63575f0a0;
   v22[v23] = (__int64)&off_7ff6357566a0;
   v25 = (__int64 *)a1->f_18;
-  v26 = sub_7ff6356abc40(v24, 0, 0, 0);
-  v27 = qword_7ff63575f0b0;
+  v26 = std_locale_id__M_id(v24);
+  v27 = (__int64 *)qword_7ff63575f0b0;
   v25[v26] = (__int64)&off_7ff635756bc0;
   v28 = (__int64 *)a1->f_18;
-  v29 = sub_7ff6356abc40(v27,&off_7ff635756bc0, 0, 0);
-  v30 = qword_7ff63575ef20;
+  v29 = std_locale_id__M_id(v27);
+  v30 = (__int64 *)qword_7ff63575ef20;
   v31 = (__int64 *)a1->f_18;
   v28[v29] = (__int64)&off_7ff635756c40;
-  v32 = sub_7ff6356abc40(v30, 0, 0, 0);
+  v32 = std_locale_id__M_id(v30);
   v31[v32] = (__int64)&off_7ff635756920;
   return;
 }
@@ -7868,7 +9380,7 @@ __int64 sub_7ff63572ed00(unsigned __int64 a1, unsigned __int64 a2, unsigned __in
 // function at 0xaed80, read from the machine it runs on
 // a way not written: code nobody can read, at 0xaed90
 
-void sub_7ff63572ed80(__int64 *a1, struct_48 *a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff63572ed80(__int64 *a1, struct_56 *a2, unsigned __int64 a3, unsigned __int64 a4)
 {
 
   // the parameters after the first 2 are for the way not written: what it reads there could not be told apart
@@ -7896,40 +9408,6 @@ void sub_7ff63572edb0(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
   return;
 }
 
-// function at 0xaf0a0, read from the machine it runs on
-// a way not written: code nobody can read, at 0xaf0d0
-
-void sub_7ff63572f0a0(__int64 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
-{
-  __int64 *v1;
-  __int64 v2;
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // how many arguments the function at 0x7ff63572bf70 takes could not be read: it is given what the registers hold
-  *a1 = 0;
-  sub_7ff63572bf70(a1, a2, a3, a4);
-  v1 = (__int64 *)off_7ff63575f030;
-  v2 = *(__int64 *)off_7ff63575f070;
-  *a1 = v2;
-  if (v2 == *v1) {
-    return;
-  }
-  UNRECOVERED();
-}
-
-// function at 0xaf180, read from the machine it runs on
-// a way not written: code nobody can read, at 0xaf191
-
-void sub_7ff63572f180(__int64 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
-{
-
-  // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
-  if (*a1 == (*(__int64 *)&off_7ff6357581a0)) {
-    return;
-  }
-  UNRECOVERED();
-}
-
 // function at 0xaf1e0, read from the machine it runs on
 // a way not written: code nobody can read, at 0xaf1fb
 // a way not written: code nobody can read, at 0xaf215
@@ -7953,7 +9431,7 @@ void sub_7ff63572f1e0(__int64 *a1, __int64 *a2, unsigned __int64 a3, unsigned __
 
 // function at 0xaf870, read from the machine it runs on
 
-void sub_7ff63572f870(struct_34 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff63572f870(struct_44 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
 
@@ -7967,10 +9445,10 @@ void sub_7ff63572f870(struct_34 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // function at 0xb0300, read from the machine it runs on
 // a way not written: code nobody can read, at 0xb03c0
 
-void sub_7ff635730300(struct_49 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff635730300(struct_57 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_50 *v1;
-  struct_50 *v2;
+  struct_58 *v1;
+  struct_58 *v2;
   int *v3;
   int v4;
   __int64 v5;
@@ -7979,7 +9457,7 @@ void sub_7ff635730300(struct_49 *a1, unsigned __int64 a2, unsigned __int64 a3, u
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   v1 = a1->f_10;
-  if (v1 == (struct_50 *)0x0) {
+  if (v1 == (struct_58 *)0x0) {
     UNRECOVERED();
   }
   v1->f_21 = '.';
@@ -8008,10 +9486,10 @@ void sub_7ff635730300(struct_49 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 // function at 0xb0700, read from the machine it runs on
 // a way not written: code nobody can read, at 0xb07c0
 
-void sub_7ff635730700(struct_51 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff635730700(struct_59 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_52 *v1;
-  struct_52 *v2;
+  struct_60 *v1;
+  struct_60 *v2;
   int *v3;
   int v4;
   __int64 v5;
@@ -8020,7 +9498,7 @@ void sub_7ff635730700(struct_51 *a1, unsigned __int64 a2, unsigned __int64 a3, u
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   v1 = a1->f_10;
-  if (v1 == (struct_52 *)0x0) {
+  if (v1 == (struct_60 *)0x0) {
     UNRECOVERED();
   }
   v1->f_21 = '.';
@@ -8049,19 +9527,19 @@ void sub_7ff635730700(struct_51 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 // function at 0xb0b00, read from the machine it runs on
 // a way not written: code nobody can read, at 0xb0bc0
 
-void sub_7ff635730b00(struct_53 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff635730b00(struct_61 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_54 *v1;
+  struct_62 *v1;
   int *v2;
   int v3;
-  struct_54 *v4;
+  struct_62 *v4;
   __int64 v5;
   __int64 v6;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   v1 = a1->f_10;
-  if (v1 == (struct_54 *)0x0) {
+  if (v1 == (struct_62 *)0x0) {
     UNRECOVERED();
   }
   v1->f_22 = 0x2c002e;
@@ -8089,19 +9567,19 @@ void sub_7ff635730b00(struct_53 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 // function at 0xb0f00, read from the machine it runs on
 // a way not written: code nobody can read, at 0xb0fc0
 
-void sub_7ff635730f00(struct_55 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff635730f00(struct_63 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_56 *v1;
+  struct_64 *v1;
   int *v2;
   int v3;
-  struct_56 *v4;
+  struct_64 *v4;
   __int64 v5;
   __int64 v6;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   v1 = a1->f_10;
-  if (v1 == (struct_56 *)0x0) {
+  if (v1 == (struct_64 *)0x0) {
     UNRECOVERED();
   }
   v1->f_22 = 0x2c002e;
@@ -8128,7 +9606,7 @@ void sub_7ff635730f00(struct_55 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 
 // function at 0xbab50, read from the machine it runs on
 
-void sub_7ff63573ab50(struct_57 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff63573ab50(struct_65 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
 
@@ -8143,7 +9621,7 @@ void sub_7ff63573ab50(struct_57 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 
 // function at 0xbad10, read from the machine it runs on
 
-void sub_7ff63573ad10(struct_58 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff63573ad10(struct_66 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
 
@@ -8159,19 +9637,19 @@ void sub_7ff63573ad10(struct_58 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // function at 0xbae80, read from the machine it runs on
 // a way not written: code nobody can read, at 0xbaf67
 
-void sub_7ff63573ae80(struct_59 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff63573ae80(struct_67 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_60 *v1;
+  struct_68 *v1;
   __int64 v2;
   __int64 v3;
   __int64 v4;
   __int64 v5;
-  struct_60 *v6;
+  struct_68 *v6;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   v1 = a1->f_10;
-  if (v1 == (struct_60 *)0x0) {
+  if (v1 == (struct_68 *)0x0) {
     UNRECOVERED();
   }
   v1->f_18 = 0;
@@ -8198,9 +9676,9 @@ void sub_7ff63573ae80(struct_59 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 // function at 0xbb280, read from the machine it runs on
 // a way not written: code nobody can read, at 0xbb344
 
-void sub_7ff63573b280(struct_61 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff63573b280(struct_69 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_62 *v1;
+  struct_70 *v1;
   __int64 *v2;
   __int64 v3;
   __int64 v4;
@@ -8210,7 +9688,7 @@ void sub_7ff63573b280(struct_61 *a1, unsigned __int64 a2, unsigned __int64 a3, u
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   v1 = a1->f_10;
-  if (v1 == (struct_62 *)0x0) {
+  if (v1 == (struct_70 *)0x0) {
     UNRECOVERED();
   }
   v2 = (__int64 *)off_7ff63575ee90;
@@ -8235,7 +9713,7 @@ void sub_7ff63573b280(struct_61 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 
 // function at 0xbbaf0, read from the machine it runs on
 
-void sub_7ff63573baf0(struct_63 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff63573baf0(struct_71 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
 
@@ -8250,7 +9728,7 @@ void sub_7ff63573baf0(struct_63 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 
 // function at 0xbbc50, read from the machine it runs on
 
-void sub_7ff63573bc50(struct_64 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff63573bc50(struct_72 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
 
@@ -8266,7 +9744,7 @@ void sub_7ff63573bc50(struct_64 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // function at 0xbd5b0, read from the machine it runs on
 // a way not written: code nobody can read, at 0xbd5c5
 
-void sub_7ff63573d5b0(struct_80 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff63573d5b0(struct_73 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
 
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
@@ -8279,7 +9757,7 @@ void sub_7ff63573d5b0(struct_80 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 // function at 0xbd650, read from the machine it runs on
 // a way not written: code nobody can read, at 0xbd68d
 
-void sub_7ff63573d650(struct_80 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff63573d650(struct_74 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
 
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
@@ -8317,24 +9795,24 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   __int64 v3;
   __int64 v4;
   __int64 v5;
-  struct_65 *v6;
+  struct_75 *v6;
   __int64 v7;
   __int64 *v8;
   __int64 v9;
   __int64 v10;
-  struct_66 *v11;
+  struct_76 *v11;
   __int64 *v12;
   __int64 v13;
-  struct_67 *v14;
+  struct_77 *v14;
   __int64 *v15;
-  struct_68 *v16;
+  struct_78 *v16;
   unsigned __int8 *v17;
   void *v18;
   int *v19;
   void *v20;
   __int64 *v21;
   __int64 *v22;
-  struct_69 *v23;
+  struct_79 *v23;
   unsigned __int8 *v24;
   void *v25;
   int *v26;
@@ -8342,14 +9820,14 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   __int64 *v28;
   __int64 v29;
   __int64 *v30;
-  struct_70 *v31;
+  struct_80 *v31;
   unsigned __int8 *v32;
   void *v33;
   int *v34;
   void *v35;
   __int64 *v36;
   __int64 *v37;
-  struct_71 *v38;
+  struct_81 *v38;
   unsigned __int8 *v39;
   void *v40;
   int *v41;
@@ -8357,24 +9835,24 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   __int64 *v43;
   __int64 *v44;
   __int64 v45;
-  struct_72 *v46;
+  struct_82 *v46;
   __int64 v47;
   __int64 *v48;
   __int64 v49;
   __int64 v50;
-  struct_73 *v51;
+  struct_83 *v51;
   __int64 *v52;
   __int64 v53;
-  struct_74 *v54;
+  struct_84 *v54;
   __int64 *v55;
-  struct_75 *v56;
+  struct_85 *v56;
   unsigned __int8 *v57;
   void *v58;
   int *v59;
   void *v60;
   __int64 *v61;
   __int64 *v62;
-  struct_76 *v63;
+  struct_86 *v63;
   unsigned __int8 *v64;
   void *v65;
   int *v66;
@@ -8382,14 +9860,14 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   __int64 *v68;
   __int64 v69;
   __int64 *v70;
-  struct_77 *v71;
+  struct_87 *v71;
   unsigned __int8 *v72;
   void *v73;
   int *v74;
   void *v75;
   __int64 *v76;
   __int64 *v77;
-  struct_78 *v78;
+  struct_88 *v78;
   unsigned __int8 *v79;
   void *v80;
   int *v81;
@@ -8414,7 +9892,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   v3 = qword_7ff63575f610;
   v4 = qword_7ff63575f510;
   *(_BYTE *)off_7ff63575f260 = 1;
-  v5 = sub_7ff63569bad0(1);
+  v5 = (__int64)__acrt_iob_func(1);
   v6 = off_7ff63575edc0;
   v7 = qword_7ff63575f660;
   v8 = (__int64 *)&v6->f_38;
@@ -8432,7 +9910,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   v6->f_40 = v5;
   v6->f_48 = -1;
   v6->f_0 = v9 + 16;
-  v10 = sub_7ff63569bad0(0);
+  v10 = (__int64)__acrt_iob_func(0);
   v11 = off_7ff63575eda0;
   v12 = (__int64 *)&v11->f_38;
   v11->f_0 = v7 + 16;
@@ -8448,7 +9926,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   v11->f_0 = v9 + 16;
   v11->f_40 = v10;
   v11->f_48 = -1;
-  v13 = sub_7ff63569bad0(2);
+  v13 = (__int64)__acrt_iob_func(2);
   v14 = off_7ff63575edb0;
   v15 = (__int64 *)&v14->f_38;
   v14->f_0 = v7 + 16;
@@ -8462,7 +9940,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   sub_7ff63572bf70(v15, 0, 0, 0);
   part1_FUN_7ff63573d6c0(v15);
   v14->f_0 = v9 + 16;
-  v16 = off_7ff63575f370;
+  v16 = (*(struct_78 **)&qword_7ff63575f370);
   v14->f_40 = v13;
   v14->f_48 = -1;
   v16->f_8 = &byte_7ff6357688b0;
@@ -8497,7 +9975,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   v16->f_f8 = 0;
   v16->f_100 = 0;
   v16->f_108 = 0;
-  sub_7ff63573f580(v22, v6, 0, 0);
+  std_basic_ios_init_bf580(v22, v6);
   v23 = off_7ff63575f340;
   v23->f_10 = &byte_7ff6357688b0;
   v23->f_28 = 0;
@@ -8524,7 +10002,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   part1_FUN_7ff63573d6c0(v28);
   v23->f_f0 = 0;
   v29 = qword_7ff63575f500;
-  v23->f_e8 = (struct_68 *)0x0;
+  v23->f_e8 = (struct_78 *)0x0;
   v23->f_8 = 0;
   v23->f_0 = v29 + 24;
   v30 = (__int64 *)&v23->f_10;
@@ -8533,7 +10011,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   v23->f_100 = 0;
   v23->f_108 = 0;
   v23->f_110 = 0;
-  sub_7ff63573f580(v30, v11, 0, 0);
+  std_basic_ios_init_bf580(v30, v11);
   v31 = off_7ff63575f350;
   v31->f_8 = &byte_7ff6357688b0;
   *(__int64 *)((__int64)v31 + 0x20) = 0;
@@ -8559,7 +10037,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   sub_7ff63572bf70(v36, v34, v35, 0);
   part1_FUN_7ff63573d6c0(v36);
   v31->f_e8 = 0;
-  v31->f_e0 = (struct_68 *)0x0;
+  v31->f_e0 = (struct_78 *)0x0;
   v31->f_f0 = 0;
   v31->f_f8 = 0;
   v31->f_100 = 0;
@@ -8567,7 +10045,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   v31->f_0 = v4 + 24;
   v37 = (__int64 *)&v31->f_8;
   *v37 = v4 + 64;
-  sub_7ff63573f580(v37, v14, 0, 0);
+  std_basic_ios_init_bf580(v37, v14);
   v38 = off_7ff63575f360;
   v38->f_8 = &byte_7ff6357688b0;
   v38->f_20 = 0;
@@ -8601,11 +10079,11 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   v38->f_0 = v4 + 24;
   v44 = (__int64 *)&v38->f_8;
   *v44 = v4 + 64;
-  sub_7ff63573f580(v44, v14, 0, 0);
+  std_basic_ios_init_bf580(v44, v14);
   v23->f_e8 = v16;
   v31->f_e0 = v16;
   v31->f_20 |= 8192;
-  v45 = sub_7ff63569bad0(1);
+  v45 = (__int64)__acrt_iob_func(1);
   v46 = off_7ff63575edf0;
   v47 = qword_7ff63575f670;
   v48 = (__int64 *)&v46->f_38;
@@ -8623,7 +10101,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   v46->f_48 = 0xffff;
   v46->f_40 = v45;
   v46->f_0 = v49 + 16;
-  v50 = sub_7ff63569bad0(0);
+  v50 = (__int64)__acrt_iob_func(0);
   v51 = off_7ff63575edd0;
   v52 = (__int64 *)&v51->f_38;
   v51->f_0 = v47 + 16;
@@ -8639,7 +10117,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   v51->f_0 = v49 + 16;
   v51->f_48 = 0xffff;
   v51->f_40 = v50;
-  v53 = sub_7ff63569bad0(2);
+  v53 = (__int64)__acrt_iob_func(2);
   v54 = off_7ff63575ede0;
   v55 = (__int64 *)&v54->f_38;
   v54->f_0 = v47 + 16;
@@ -8689,7 +10167,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   v56->f_0 = v3 + 24;
   v62 = (__int64 *)&v56->f_8;
   *v62 = v3 + 64;
-  sub_7ff63573fe40(v62, v46, 0, 0);
+  std_basic_ios_init_bfe40(v62, v46);
   v63 = off_7ff63575f390;
   v63->f_10 = &byte_7ff6357688b0;
   v63->f_28 = 0;
@@ -8716,7 +10194,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   part1_FUN_7ff63573d6c0(v68);
   v69 = qword_7ff63575f600;
   v63->f_f0 = 0;
-  v63->f_e8 = (struct_75 *)0x0;
+  v63->f_e8 = (struct_85 *)0x0;
   v63->f_f2 = 0;
   v63->f_0 = v69 + 24;
   v70 = (__int64 *)&v63->f_10;
@@ -8726,7 +10204,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   v63->f_100 = 0;
   v63->f_108 = 0;
   v63->f_110 = 0;
-  sub_7ff63573fe40(v70, v51, 0, 0);
+  std_basic_ios_init_bfe40(v70, v51);
   v71 = off_7ff63575f3a0;
   v71->f_8 = &byte_7ff6357688b0;
   *(__int64 *)((__int64)v71 + 0x20) = 0;
@@ -8752,7 +10230,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   sub_7ff63572bf70(v76, v74, v75, 0);
   part1_FUN_7ff63573d6c0(v76);
   v71->f_e8 = 0;
-  v71->f_e0 = (struct_75 *)0x0;
+  v71->f_e0 = (struct_85 *)0x0;
   v71->f_ea = 0;
   v71->f_f0 = 0;
   v71->f_f8 = 0;
@@ -8761,7 +10239,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   v71->f_0 = v3 + 24;
   v77 = (__int64 *)&v71->f_8;
   *v77 = v3 + 64;
-  sub_7ff63573fe40(v77, v54, 0, 0);
+  std_basic_ios_init_bfe40(v77, v54);
   v78 = off_7ff63575f3b0;
   v78->f_8 = &byte_7ff6357688b0;
   v78->f_20 = 0;
@@ -8796,7 +10274,7 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   v78->f_0 = v3 + 24;
   v84 = (__int64 *)&v78->f_8;
   *v84 = v3 + 64;
-  sub_7ff63573fe40(v84, v54, 0, 0);
+  std_basic_ios_init_bfe40(v84, v54);
   v85 = (int *)off_7ff63575ed60;
   v71->f_20 |= 8192;
   v63->f_e8 = v56;
@@ -8810,62 +10288,9 @@ void sub_7ff63573d6c0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   return;
 }
 
-// function at 0xbdf20, read from the machine it runs on
-
-void sub_7ff63573df20(struct_88 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
-{
-  __int64 v1;
-  __int64 v2;
-  _BYTE var_20 [32];
-
-  // how many arguments the function at 0x7ff63572f180 takes could not be read: it is given what the registers hold
-  // how many arguments the function at 0x7ff63572f1e0 takes could not be read: it is given what the registers hold
-  v1 = qword_7ff63575d620;
-  v2 = qword_7ff63575d628;
-  a1->f_18 = 4098;
-  a1->f_8 = v1;
-  a1->f_10 = v2;
-  sub_7ff63572f0a0(var_20, a2, a3, a4);
-  sub_7ff63572f1e0((void *)((__int64)a1 + 0xd0), var_20, 0, 0);
-  sub_7ff63572f180(var_20, 0, 0, 0);
-  return;
-}
-
-// function at 0xbe500, read from the machine it runs on
-
-void sub_7ff63573e500(struct_79 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
-{
-  unsigned __int8 *v1;
-  void *v2;
-  void *v3;
-  __int64 *v4;
-
-  a1->f_0 = &byte_7ff6357688b0;
-  a1->f_18 = 0;
-  a1->f_20 = 0;
-  a1->f_38 = 0;
-  a1->f_8 = 0;
-  a1->f_10 = 0;
-  a1->f_28 = 0;
-  a1->f_30 = 0;
-  v1 = (_BYTE *)&a1->f_40;
-  do {
-    *(__int64 *)v1 = 0;
-    v2 = (void *)(v1 + 16);
-    *(int *)(v1 + 8) = 0;
-    v1 = (_BYTE *)v2;
-  } while ((__int64)v2 != (__int64)a1 + 0xc0);
-  v3 = (void *)&a1->f_c0;
-  v4 = (__int64 *)&a1->f_40;
-  a1->f_c8 = (void *)v4;
-  *(int *)v3 = 8;
-  sub_7ff63572f0a0((__int64 *)((__int64)a1 + 0xd0), v3, v4, a4);
-  return;
-}
-
 // function at 0xbe690, read from the machine it runs on
 
-void sub_7ff63573e690(struct_81 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff63573e690(struct_89 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
 
@@ -8880,7 +10305,7 @@ void sub_7ff63573e690(struct_81 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 
 // function at 0xbe850, read from the machine it runs on
 
-void sub_7ff63573e850(struct_82 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff63573e850(struct_90 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
 
@@ -8896,19 +10321,19 @@ void sub_7ff63573e850(struct_82 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // function at 0xbe9c0, read from the machine it runs on
 // a way not written: code nobody can read, at 0xbeaa7
 
-void sub_7ff63573e9c0(struct_83 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff63573e9c0(struct_91 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_84 *v1;
+  struct_92 *v1;
   __int64 v2;
   __int64 v3;
   __int64 v4;
   __int64 v5;
-  struct_84 *v6;
+  struct_92 *v6;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   v1 = a1->f_10;
-  if (v1 == (struct_84 *)0x0) {
+  if (v1 == (struct_92 *)0x0) {
     UNRECOVERED();
   }
   v1->f_18 = 0;
@@ -8935,9 +10360,9 @@ void sub_7ff63573e9c0(struct_83 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 // function at 0xbedc0, read from the machine it runs on
 // a way not written: code nobody can read, at 0xbee84
 
-void sub_7ff63573edc0(struct_85 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff63573edc0(struct_93 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_86 *v1;
+  struct_94 *v1;
   __int64 *v2;
   __int64 v3;
   __int64 v4;
@@ -8947,7 +10372,7 @@ void sub_7ff63573edc0(struct_85 *a1, unsigned __int64 a2, unsigned __int64 a3, u
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   v1 = a1->f_10;
-  if (v1 == (struct_86 *)0x0) {
+  if (v1 == (struct_94 *)0x0) {
     UNRECOVERED();
   }
   v2 = (__int64 *)off_7ff63575ee90;
@@ -8970,52 +10395,11 @@ void sub_7ff63573edc0(struct_85 *a1, unsigned __int64 a2, unsigned __int64 a3, u
   return;
 }
 
-// function at 0xbf450, read from the machine it runs on
-
-void sub_7ff63573f450(struct_88 *a1, void **a2, _QWORD a3, _QWORD a4)
-{
-  __int64 v1;
-  __int64 v2;
-  __int64 v3;
-  __int64 v4;
-  __int64 *v5;
-  __int64 v6;
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // how many arguments the function at 0x7ff6356abc40 takes could not be read: it is given what the registers hold
-  v1 = sub_7ff6356abc40(qword_7ff63575f010, a2, a3, a4);
-  v2 = qword_7ff63575f220;
-  a1->f_f0 = *(__int64 *)((__int64)*(void **)((__int64)*a2 + 8) + v1 * 8);
-  v3 = sub_7ff6356abc40(v2, v1, a3, a4);
-  v4 = qword_7ff63575f200;
-  v5 = (__int64 *)((__int64)*(void **)((__int64)*a2 + 8) + v3 * 8);
-  a1->f_f8 = *v5;
-  v6 = sub_7ff6356abc40(v4, v3, a3, a4);
-  a1->f_100 = *(__int64 *)((__int64)*(void **)((__int64)*a2 + 8) + v6 * 8);
-  return;
-}
-
-// function at 0xbf580, read from the machine it runs on
-
-void sub_7ff63573f580(struct_88 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
-{
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  sub_7ff63573df20(a1, a2, a3, a4);
-  sub_7ff63573f450(a1,(void *)((__int64)a1 + 0xd0), 0, 0);
-  a1->f_d8 = 0;
-  a1->f_e0 = 0;
-  a1->f_1c = 0;
-  a1->f_e8 = a2;
-  a1->f_20 = (unsigned int)(a2 == 0);
-  return;
-}
-
 // function at 0xbf750, read from the machine it runs on
 // a way not written: code nobody can read, at 0xbf775
 // a way not written: code nobody can read, at 0xbf770
 
-void sub_7ff63573f750(struct_89 *a1, unsigned int a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff63573f750(struct_95 *a1, unsigned int a2, unsigned __int64 a3, unsigned __int64 a4)
 {
 
   // the parameters after the first 2 are for the way not written: what it reads there could not be told apart
@@ -9030,66 +10414,24 @@ void sub_7ff63573f750(struct_89 *a1, unsigned int a2, unsigned __int64 a3, unsig
   UNRECOVERED();
 }
 
-// function at 0xbfd40, read from the machine it runs on
-
-void sub_7ff63573fd40(struct_88 *a1, void **a2, _QWORD a3, _QWORD a4)
-{
-  __int64 v1;
-  __int64 v2;
-  __int64 v3;
-  __int64 v4;
-  __int64 *v5;
-  __int64 v6;
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // how many arguments the function at 0x7ff6356abc40 takes could not be read: it is given what the registers hold
-  v1 = sub_7ff6356abc40(qword_7ff63575f020, a2, a3, a4);
-  v2 = qword_7ff63575f230;
-  a1->f_f0 = *(__int64 *)((__int64)*(void **)((__int64)*a2 + 8) + v1 * 8);
-  v3 = sub_7ff6356abc40(v2, v1, a3, a4);
-  v4 = qword_7ff63575f210;
-  v5 = (__int64 *)((__int64)*(void **)((__int64)*a2 + 8) + v3 * 8);
-  a1->f_f8 = *v5;
-  v6 = sub_7ff6356abc40(v4, v3, a3, a4);
-  a1->f_100 = *(__int64 *)((__int64)*(void **)((__int64)*a2 + 8) + v6 * 8);
-  return;
-}
-
-// function at 0xbfe40, read from the machine it runs on
-
-void sub_7ff63573fe40(struct_88 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
-{
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  sub_7ff63573df20(a1, a2, a3, a4);
-  sub_7ff63573fd40(a1,(void *)((__int64)a1 + 0xd0), 0, 0);
-  a1->f_e2 = 0;
-  a1->f_e0 = 0;
-  a1->f_1c = 0;
-  a1->f_d8 = 0;
-  a1->f_e8 = a2;
-  a1->f_20 = (unsigned int)(a2 == 0);
-  return;
-}
-
 // function at 0xc3080, read from the machine it runs on
 // a way not written: code nobody can read, at 0xc31ea
 // a way not written: code nobody can read, at 0xc30cc
 // a way not written: code nobody can read, at 0xc318d
 
-void sub_7ff635743080(struct_92 *a1, _QWORD a2, __int64 a3, _QWORD a4)
+void sub_7ff635743080(struct_97 *a1, _QWORD a2, __int64 a3, _QWORD a4)
 {
   typedef struct {
     unsigned __int8 f_0;
     unsigned __int8 unknown_1[7];
-    struct_92 *f_8;
+    struct_97 *f_8;
     unsigned __int8 unknown_10[72];
   } LocalFrame;
   __int64 v1;
-  struct_12 *v2;
+  struct_22 *v2;
   __int64 v3;
   __int64 v4;
-  struct_92 *v5;
+  struct_97 *v5;
   LocalFrame frame;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
@@ -9119,7 +10461,7 @@ void sub_7ff635743080(struct_92 *a1, _QWORD a2, __int64 a3, _QWORD a4)
 
 __int64 sub_7ff635744220(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
-  struct_93 *v1;
+  struct_98 *v1;
   unsigned int v2;
   __int64 v3;
 
@@ -9132,8 +10474,38 @@ __int64 sub_7ff635744220(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // function at 0xc58c0, read from the machine it runs on
 // a way not written: code nobody can read, at 0xc5920
 // a way not written: code nobody can read, at 0xc592a
-// a way not written: it depends on what nobody knows
-// UNRECOVERED
+
+void sub_7ff6357458c0(_BYTE *a1, _QWORD a2, __int64 a3, __int64 a4)
+{
+  struct_99 *v1;
+  unsigned int v2;
+  __int64 v3;
+  __int64 v4;
+
+  // how many arguments the function at 0x7ff6356aad60 takes could not be read: it is given what the registers hold
+  // how many arguments the function at 0x7ff635700aa0 takes could not be read: it is given what the registers hold
+  v1 = *(void **)(a1 + *(__int64 *)((__int64)*(void **)a1 - 0x18) + 240);
+  if (v1 == (struct_99 *)0x0) {
+    UNRECOVERED();
+  }
+  if (v1->f_38 == 0) {
+    sub_7ff6356aad60(v1, a2, a3, a4);
+    if (v1->f_0->f_30 != (__int64)&byte_7ff6356ab5f0) {
+      UNRECOVERED();
+    }
+    a3 = 0;
+    a4 = 0;
+    v2 = 10;
+  }
+  else {
+    v2 = v1->f_43;
+  }
+  v3 = sub_7ff635700aa0(a1,(unsigned __int64)v2, a3, a4);
+  v4 = (__int64)SECOND_GIVEN();
+  sub_7ff635700c80(v3, v4);
+  return;
+}
+
 // function at 0xc5de0, read from the machine it runs on
 
 void sub_7ff635745de0(void)
@@ -9231,7 +10603,7 @@ void sub_7ff63574aab0(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   unsigned int v1;
   __int64 v2;
-  struct_96 *v3;
+  struct_101 *v3;
 
   v1 = *(_DWORD *)off_7ff63575ed60;
   if (v1 != 0) {
@@ -9247,7 +10619,7 @@ void sub_7ff63574aab0(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
   qword_7ff6357565f8 = 0x16000;
   v3 = sub_7ff63569c128(0x16000);
   qword_7ff6357565f0 = (__int64)v3;
-  if (v3 == (struct_96 *)0x0) {
+  if (v3 == (struct_101 *)0x0) {
     UNRECOVERED();
   }
   qword_7ff6357565e8 = (__int64)v3;
@@ -9268,84 +10640,6 @@ void sub_7ff63574ace0(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
   return;
 }
 
-// function at 0xcad20, read from the machine it runs on
-
-void sub_7ff63574ad20(void)
-{
-
-  if (byte_7ff635756140 == 0) {
-    byte_7ff635756140 = 1;
-  }
-  if (byte_7ff635756160 == 0) {
-    byte_7ff635756160 = 1;
-  }
-  if (byte_7ff635756090 == 0) {
-    byte_7ff635756090 = 1;
-  }
-  if (byte_7ff6357560a0 == 0) {
-    byte_7ff6357560a0 = 1;
-  }
-  if (byte_7ff635756100 == 0) {
-    byte_7ff635756100 = 1;
-  }
-  if (byte_7ff635756120 == 0) {
-    byte_7ff635756120 = 1;
-  }
-  if (byte_7ff6357560e0 == 0) {
-    byte_7ff6357560e0 = 1;
-  }
-  if (byte_7ff6357560c0 != 0) {
-    return;
-  }
-  byte_7ff6357560c0 = 1;
-  return;
-}
-
-// function at 0xcb260, read from the machine it runs on
-
-void sub_7ff63574b260(void)
-{
-
-  if (byte_7ff635756190 == 0) {
-    byte_7ff635756190 = 1;
-  }
-  if (byte_7ff6357561b0 == 0) {
-    byte_7ff6357561b0 = 1;
-  }
-  if (byte_7ff635756250 == 0) {
-    byte_7ff635756250 = 1;
-  }
-  if (byte_7ff635756270 == 0) {
-    byte_7ff635756270 = 1;
-  }
-  if (byte_7ff635756010 == 0) {
-    byte_7ff635756010 = 1;
-  }
-  if (byte_7ff635756020 == 0) {
-    byte_7ff635756020 = 1;
-  }
-  if (byte_7ff6357561f0 == 0) {
-    byte_7ff6357561f0 = 1;
-  }
-  if (byte_7ff635756050 == 0) {
-    byte_7ff635756050 = 1;
-  }
-  if (byte_7ff635756230 == 0) {
-    byte_7ff635756230 = 1;
-  }
-  if (byte_7ff635756210 == 0) {
-    byte_7ff635756210 = 1;
-  }
-  if (byte_7ff6357561d0 == 0) {
-    byte_7ff6357561d0 = 1;
-  }
-  if (byte_7ff635756170 != 0) {
-    return;
-  }
-  byte_7ff635756170 = 1;
-  return;
-}
-
 // function at 0xcb4c0, read from the machine it runs on
 
 void sub_7ff63574b4c0(void)
@@ -9353,39 +10647,6 @@ void sub_7ff63574b4c0(void)
 
   sub_7ff635681410(sub_7ff63574aa50);
   sub_7ff635681410(sub_7ff63574aa70);
-  return;
-}
-
-// function at 0xcb820, read from the machine it runs on
-
-void sub_7ff63574b820(void)
-{
-
-  if (byte_7ff635756130 == 0) {
-    byte_7ff635756130 = 1;
-  }
-  if (byte_7ff635756150 == 0) {
-    byte_7ff635756150 = 1;
-  }
-  if (byte_7ff635756070 == 0) {
-    byte_7ff635756070 = 1;
-  }
-  if (byte_7ff635756080 == 0) {
-    byte_7ff635756080 = 1;
-  }
-  if (byte_7ff6357560f0 == 0) {
-    byte_7ff6357560f0 = 1;
-  }
-  if (byte_7ff635756110 == 0) {
-    byte_7ff635756110 = 1;
-  }
-  if (byte_7ff6357560d0 == 0) {
-    byte_7ff6357560d0 = 1;
-  }
-  if (byte_7ff6357560b0 != 0) {
-    return;
-  }
-  byte_7ff6357560b0 = 1;
   return;
 }
 
@@ -9467,7 +10728,7 @@ __int64 a3;
 
 __int64 sub_7ff635690a80(int a1, _QWORD a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_5 *v1;
+  struct_15 *v1;
   __int64 v2;
 
   // the parameters after the first 2 are for the way not written: what it reads there could not be told apart
@@ -9475,7 +10736,7 @@ __int64 sub_7ff635690a80(int a1, _QWORD a2, unsigned __int64 a3, unsigned __int6
     return 0;
   }
   v1 = sub_7ff63569c098(1, 24);
-  if (v1 == (struct_5 *)0x0) {
+  if (v1 == (struct_15 *)0x0) {
     UNRECOVERED();
   }
   v1->f_8 = a2;
@@ -9483,7 +10744,7 @@ __int64 sub_7ff635690a80(int a1, _QWORD a2, unsigned __int64 a3, unsigned __int6
   (*(code *)qword_7ff635794410)(&byte_7ff635792d80);
   v2 = qword_7ff635792d60;
   qword_7ff635792d60 = (__int64)v1;
-  v1->f_10 = (struct_5 *)v2;
+  v1->f_10 = (struct_15 *)v2;
   (*(code *)qword_7ff635794468)(&byte_7ff635792d80);
   return 0;
 }
@@ -9497,7 +10758,7 @@ __int64 sub_7ff635690a80(int a1, _QWORD a2, unsigned __int64 a3, unsigned __int6
 // a way not written: code nobody can read, at 0x11e00
 // a way not written: code nobody can read, at 0x11df2
 
-__int64 sub_7ff635691cb0(struct_7 *a1, __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+__int64 sub_7ff635691cb0(struct_17 *a1, __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   int *v1;
   unsigned __int64 v2;
@@ -9506,7 +10767,7 @@ __int64 sub_7ff635691cb0(struct_7 *a1, __int64 a2, unsigned __int64 a3, unsigned
   __int64 v5;
   __int64 v6;
   unsigned int v7;
-  struct_7 *v8;
+  struct_17 *v8;
   unsigned int v9;
   __int64 v10;
   __int64 *v11;
@@ -9559,7 +10820,7 @@ __int64 sub_7ff635691cb0(struct_7 *a1, __int64 a2, unsigned __int64 a3, unsigned
     if (*v1 != 0) {
       (*(code *)qword_7ff635794468)(&byte_7ff635792e20);
     }
-    v8 = (struct_7 *)0x0;
+    v8 = (struct_17 *)0x0;
     a2 = 0;
   }
   else {
@@ -9643,7 +10904,7 @@ __int64 sub_7ff63569c158(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // function at 0xabd20, read from the machine it runs on
 // a way not written: code nobody can read, at 0xabd4d
 
-__int64 sub_7ff63572bd20(struct_44 *a1, __int64 a2, __int64 a3, __int64 a4)
+__int64 sub_7ff63572bd20(struct_52 *a1, __int64 a2, __int64 a3, __int64 a4)
 {
   __int64 v1;
   __int64 v2;
@@ -9714,7 +10975,7 @@ void sub_7ff63573ddf0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   if (v2 != 2) {
     UNRECOVERED();
   }
-  sub_7ff635700c80((*(__int64 *)&off_7ff63575f370), v1);
+  sub_7ff635700c80(qword_7ff63575f370, v1);
   sub_7ff635700c80((*(__int64 *)&off_7ff63575f350), 0);
   sub_7ff635700c80((*(__int64 *)&off_7ff63575f360), 0);
   sub_7ff63571ba40((*(__int64 *)&off_7ff63575f3c0), 0);
@@ -9723,34 +10984,11 @@ void sub_7ff63573ddf0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   return;
 }
 
-// function at 0xbe5e0, read from the machine it runs on
-// a way not written: code nobody can read, at 0xbe611
-
-void sub_7ff63573e5e0(struct_80 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
-{
-
-  // how many arguments the function at 0x7ff63572f180 takes could not be read: it is given what the registers hold
-  // how many arguments the function at 0x7ff63573d5b0 takes could not be read: it is given what the registers hold
-  // how many arguments the function at 0x7ff63573d650 takes could not be read: it is given what the registers hold
-  a1->f_0 = &byte_7ff6357688b0;
-  sub_7ff63573d5b0(a1, 0, a3, a4);
-  sub_7ff63573d650(a1, 0, a3, a4);
-  if ((__int64)a1->f_c8 != (__int64)a1 + 0x40) {
-    UNRECOVERED();
-  }
-  sub_7ff63572f180((__int64 *)((__int64)a1 + 0xd0), 0, a3, a4);
-  return;
-}
-
-// machine code of 10000.exe: 156 written of 166
-//   not written: sub_1180: code nobody can read, at 0x11b0; code nobody can read, at 0x11e7; code nobody can read, at 0x11fc; code nobody can read, at 0x1337; code nobody can read, at 0x110af; code nobody can read, at 0x10511; code nobody can read, at 0x13c0; code nobody can read, at 0x1302; code nobody can read, at 0x13cf; code nobody can read, at 0x1f58; it depends on what nobody knows
-//   not written: sub_13f0: code nobody can read, at 0x11b0; code nobody can read, at 0x11e7; code nobody can read, at 0x11fc; code nobody can read, at 0x1337; code nobody can read, at 0x110af; code nobody can read, at 0x10511; code nobody can read, at 0x13c0; code nobody can read, at 0x1302; code nobody can read, at 0x1f58; it depends on what nobody knows
-//   not written: sub_1e87: code nobody can read, at 0x1f58; it depends on what nobody knows
+// machine code of 10000.exe, besides 16 functions of libraries: 143 written of 149
 //   not written: sub_10290: an instruction that cannot be said: fninit, at 0x10290; it came back in the run, and never does here
 //   not written: sub_110a0: code nobody can read, at 0x110af; it depends on a register nobody gives it
 //   not written: sub_80aa0: it is too long to follow
 //   not written: sub_89a20: code nobody can read, at 0x1d540; it goes where nobody can say, at 0x1d536; it came back in the run, and never does here
-//   not written: sub_c58c0: code nobody can read, at 0xc5920; code nobody can read, at 0xc592a; it depends on what nobody knows
 //   not written: code at +0x2674 to +0x2688: it ran, and no function that is listed here reaches it
 //   not written: code at +0xcb4e0 to +0xcb5a1: it ran, and no function that is listed here reaches it
 // code in memory of no module (allocated, unpacked or generated while it ran): 0 written of 1

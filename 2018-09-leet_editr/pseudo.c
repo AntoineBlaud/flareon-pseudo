@@ -1,3 +1,5 @@
+#define __p__commode __p__commode_of_headers
+#define __stdio_common_vsprintf __stdio_common_vsprintf_of_headers
 #define _set_fmode _set_fmode_of_headers
 #define memcpy memcpy_of_headers
 #define memset memset_of_headers
@@ -6,6 +8,8 @@
 #include <stdbool.h>
 #include <stdint.h>
 
+#undef __p__commode
+#undef __stdio_common_vsprintf
 #undef _set_fmode
 #undef memcpy
 #undef memset
@@ -15,60 +19,30 @@ typedef uint32_t _DWORD;
 typedef uint64_t _QWORD;
 typedef uint64_t code(); // a function reached through an address: what it takes is not known
 
-static __inline uint32_t cpuid_of(uint32_t leaf, uint32_t sub, int k) { int r[4]; __cpuidex(r, (int)leaf, (int)sub); return (uint32_t)r[k]; }
-static void UNRECOVERED_here(void) { for (;;) __debugbreak(); }
-void *_alloca(size_t);
 #ifndef CONCAT44
 #define CONCAT44(high, low) ((uint64_t)((uint64_t)(high) << 32 | ((uint32_t)(low))))
-#endif
-#ifndef UNRECOVERED
-#define UNRECOVERED() UNRECOVERED_here() // what the program does there is not known: it stops
-#endif
-#ifndef cpuid_eax
-#define cpuid_eax(leaf, sub) cpuid_of(leaf, sub, 0)
-#endif
-#ifndef cpuid_ebx
-#define cpuid_ebx(leaf, sub) cpuid_of(leaf, sub, 1)
-#endif
-#ifndef cpuid_ecx
-#define cpuid_ecx(leaf, sub) cpuid_of(leaf, sub, 2)
-#endif
-#ifndef cpuid_edx
-#define cpuid_edx(leaf, sub) cpuid_of(leaf, sub, 3)
 #endif
 
 // of other modules: what they take is not known, they are declared as what the calls read of them
 __declspec(dllimport) int __stdcall FlushInstructionCache(int, int, int);
-__declspec(dllimport) int __stdcall GetCurrentProcess(void);
-__declspec(dllimport) int __stdcall GetCurrentProcessId(void);
-__declspec(dllimport) int __stdcall GetCurrentThreadId(void);
-__declspec(dllimport) int __stdcall GetModuleHandleW(int);
-__declspec(dllimport) int __stdcall GetStartupInfoW(int);
-__declspec(dllimport) int __stdcall GetSystemTimeAsFileTime(int);
 __declspec(dllimport) int __stdcall InitializeSListHead(int);
 __declspec(dllimport) int __stdcall IsProcessorFeaturePresent(int);
-__declspec(dllimport) int __stdcall QueryPerformanceCounter(int);
 __declspec(dllimport) int __stdcall SetUnhandledExceptionFilter(int);
-__declspec(dllimport) int __stdcall TerminateProcess(int, int);
-__declspec(dllimport) int __stdcall UnhandledExceptionFilter(int);
 __declspec(dllimport) int __stdcall VirtualProtect(int, int, int, int);
 uint64_t __p__commode();
 __declspec(dllimport) int __cdecl __stdio_common_vsprintf(int, int, int, int, int, int, int);
 uint64_t _configthreadlocale();
 uint64_t _configure_narrow_argv();
-__declspec(dllimport) int __cdecl _controlfp_s(int, int, int);
-__declspec(dllimport) int __cdecl _crt_atexit(int);
 uint64_t _get_narrow_winmain_command_line();
 uint64_t _initialize_narrow_environment();
-__declspec(dllimport) int __cdecl _initialize_onexit_table(int);
-uint64_t _initterm();
-uint64_t _initterm_e();
-__declspec(dllimport) int __cdecl _register_onexit_function(int);
 uint64_t _set_app_type();
 uint64_t _set_fmode();
 uint64_t _set_new_mode();
 uint64_t memcpy();
 __declspec(dllimport) int __cdecl memset(int, int, int);
+
+// of the libraries linked into the program: known by their code, not written here
+uint64_t __raise_securityfailure();
 
 // called, and not written here: they stop the program
 uint64_t sub_401970() { for (;;) __debugbreak(); }
@@ -85,7 +59,6 @@ uint64_t sub_402677() { for (;;) __debugbreak(); }
 uint64_t sub_40268b() { for (;;) __debugbreak(); }
 uint64_t sub_4029b3() { for (;;) __debugbreak(); }
 uint64_t sub_4029c6() { for (;;) __debugbreak(); }
-uint64_t sub_402b80() { for (;;) __debugbreak(); }
 uint64_t sub_402d1e() { for (;;) __debugbreak(); }
 uint64_t asm_mov() { for (;;) __debugbreak(); }
 uint64_t asm_pushfd() { for (;;) __debugbreak(); }
@@ -99,41 +72,19 @@ int __cdecl sub_401920();
 int __cdecl sub_401940(int a1, unsigned int a2, unsigned __int8 a3, unsigned __int8 a4);
 int __cdecl sub_401990();
 void __cdecl sub_402487();
-int __cdecl sub_402839();
-unsigned __int8 __cdecl sub_40286b();
-unsigned __int8 __cdecl sub_4028a4();
-int __cdecl sub_4029d8(unsigned __int8 a1);
-int __cdecl sub_402a1d();
-int __cdecl sub_402a58();
-void __cdecl sub_402abc();
 int __cdecl sub_402b07();
 int __cdecl sub_402b0a();
 int __cdecl sub_402b0e();
 int __cdecl sub_402b14();
-unsigned __int8 __cdecl sub_402b20();
-int __cdecl sub_402b23();
 void __cdecl sub_402b44();
 int __cdecl sub_402b45();
 int __cdecl sub_402b4b();
 int __cdecl sub_402b68();
-int __cdecl sub_402b74();
-int __cdecl sub_402b7a();
-int __cdecl sub_402c9c();
 int __cdecl sub_402d12();
-void __cdecl sub_402d67();
-void __cdecl sub_402dc0();
-int __cdecl sub_402e3e();
-int __cdecl sub_402fd7();
 int __cdecl sub_401260();
 int __stdcall sub_401560();
 void __cdecl sub_4023b0();
 int __cdecl sub_402430();
-int __cdecl sub_4026d2();
-int __cdecl sub_4027f5();
-unsigned __int8 __cdecl sub_4029f5(int a1, unsigned __int8 a2);
-int __cdecl sub_402a6d();
-int __cdecl sub_402ccf();
-void __cdecl sub_402d5f();
 
 // variables of the program, as they are when it starts: their name says where they are
 #pragma pack(push, 1)
@@ -185,27 +136,9 @@ extern struct data_40fd88 data_40fd88;
 #define dword_40fdc0 data_40fd88.dword_40fdc0
 #define dword_40fdc4 data_40fd88.dword_40fdc4
 extern int dword_40fe00;
-struct data_4100cc { // next to each other, as in the program
-  int dword_4100cc[1]; // its end is not proven
-  int dword_4100d0;
-  int dword_4100d4;
-  int dword_4100d8[1];
-  int dword_4100dc;
-  int dword_4100e0;
-};
-#define dword_4100cc data_4100cc.dword_4100cc
-#define dword_4100d0 data_4100cc.dword_4100d0
-#define dword_4100d4 data_4100cc.dword_4100d4
-#define dword_4100d8 data_4100cc.dword_4100d8
-#define dword_4100dc data_4100cc.dword_4100dc
-#define dword_4100e0 data_4100cc.dword_4100e0
 struct data_4100f8 { // next to each other, as in the program
   unsigned __int8 byte_4100f8[8]; // its end is not proven
-  unsigned __int8 byte_410100[8];
-  int dword_410108;
-  int dword_41010c;
-  unsigned int dword_410110;
-  unsigned __int8 unnamed_410114[12];
+  unsigned __int8 byte_410100[32]; // its end is not proven
   int dword_410120;
   int dword_410124;
   int dword_410128;
@@ -214,15 +147,10 @@ struct data_4100f8 { // next to each other, as in the program
   int dword_410134;
   int dword_410138;
   int dword_41013c;
-  unsigned __int8 byte_410140[8];
-  unsigned __int8 byte_410148[4];
-  unsigned __int8 byte_41014c[4]; // its end is not proven
+  unsigned __int8 byte_410140[16]; // its end is not proven
 };
 #define byte_4100f8 data_4100f8.byte_4100f8
 #define byte_410100 data_4100f8.byte_410100
-#define dword_410108 data_4100f8.dword_410108
-#define dword_41010c data_4100f8.dword_41010c
-#define dword_410110 data_4100f8.dword_410110
 #define dword_410120 data_4100f8.dword_410120
 #define dword_410124 data_4100f8.dword_410124
 #define dword_410128 data_4100f8.dword_410128
@@ -232,8 +160,6 @@ struct data_4100f8 { // next to each other, as in the program
 #define dword_410138 data_4100f8.dword_410138
 #define dword_41013c data_4100f8.dword_41013c
 #define byte_410140 data_4100f8.byte_410140
-#define byte_410148 data_4100f8.byte_410148
-#define byte_41014c data_4100f8.byte_41014c
 __declspec(align(16)) struct data_404130 data_404130 = {
   {(void *)sub_402b44},
   {0, (void *)sub_402544, 0, 0, (void *)sub_402498, (void *)sub_40253c},
@@ -338,10 +264,7 @@ struct data_40a3f4 data_40a3f4 = {
   (void *)0x7472632dULL, (void *)0x636f6c2dULL, (void *)0x2d656c61ULL, (void *)0x312d316cULL, (void *)0x642e302dULL, (void *)0x6c6cULL},
 };
 int dword_40fd60 = -1153374642;
-int dword_40fd64 = 0x44bf19b1;
 int dword_40fd6c = 1;
-int dword_40fd70 = 1;
-int dword_40fd74 = 1;
 int dword_40fd80;
 int dword_40fd84;
 struct data_40fd88 data_40fd88;
@@ -356,10 +279,6 @@ int dword_40feb4;
 int dword_40feb8;
 int dword_40fec0;
 int dword_40fec4;
-struct data_4100cc data_4100cc;
-unsigned __int8 byte_4100e4;
-volatile int unk_4100ec;
-unsigned __int8 byte_4100f0;
 struct data_4100f8 data_4100f8;
 #pragma pack(pop)
 
@@ -685,166 +604,11 @@ void __cdecl sub_402487(void)
   dword_40fdb4 = 1;
   dword_40fdc0 = 1;
   dword_40fdc4 = 2;
-  sub_4026d2(&off_40a3f4);
+  __raise_securityfailure(&off_40a3f4);
   return;
 }
 
 // 0x26c8 not written: a function that opens the stack and does not come back after its call
-
-
-int __cdecl sub_402839(void)
-{
-  int v1;
-  int v2;
-  int v3;
-
-  v1 = sub_402fd7();
-  if (v1 == 0) {
-    return (unsigned int)v1 & 0xffffff00U | (unsigned int)0;
-  }
-  v2 = *(int *)(__readfsdword(24) + 4);
-  while (true) {
-    v3 = _InterlockedCompareExchange((int *)&unk_4100ec, v2, 0);
-    if (v3 == 0) {
-      break;
-    }
-    if (v2 == v3) {
-      // never ran
-      return (unsigned int)v3 & 0xffffff00U | (unsigned int)1;
-    }
-  }
-  return (unsigned int)v3 & 0xffffff00U | (unsigned int)0;
-}
-
-
-unsigned __int8 __cdecl sub_40286b(int a1)
-{
-  unsigned __int8 v1;
-  unsigned __int8 v2;
-
-  if (a1 == 0) {
-    // never ran
-    byte_4100f0 = 1;
-  }
-  sub_402e3e();
-  v1 = sub_402b20();
-  if (v1 == 0) {
-    // never ran
-    return 0;
-  }
-  v2 = sub_402b20();
-  if (v2 != 0) {
-    return 1;
-  }
-  sub_402b20();
-  return 0;
-}
-
-
-unsigned __int8 __cdecl sub_4028a4(int a1)
-{
-  int v1;
-  int v2;
-  int v3;
-  unsigned __int8 v4;
-  unsigned int v5;
-  int v6;
-
-  if (byte_4100e4 != 0) {
-    return 1;
-  }
-  if (a1 != 0 && a1 != 1) {
-    // never ran
-    sub_402b80();
-  }
-  v1 = sub_402fd7();
-  if (v1 != 0 && a1 == 0) {
-    // never ran
-    v2 = _initialize_onexit_table(&dword_4100cc);
-    if (v2 == 0) {
-      v3 = _initialize_onexit_table(&dword_4100d8);
-      if (v3 == 0) {
-        byte_4100e4 = 1;
-        v4 = 1;
-        return v4;
-      }
-    }
-    v4 = 0;
-    return v4;
-  }
-  v5 = (*(_DWORD *)&dword_40fd60);
-  v6 = (int)(0xffffffffU << 32 - (unsigned __int8)(-(unsigned __int8)v5 & 0x1f) | 0xffffffffU >> (unsigned __int8)(-(unsigned __int8)v5 & 0x1f)) ^ (int)v5;
-  dword_4100cc[0] = v6;
-  dword_4100d0 = v6;
-  dword_4100d4 = v6;
-  dword_4100d8[0] = v6;
-  dword_4100dc = v6;
-  dword_4100e0 = v6;
-  byte_4100e4 = 1;
-  v4 = 1;
-  return v4;
-}
-
-
-int __cdecl sub_4029d8(unsigned __int8 a1)
-{
-  int v1;
-  int v2;
-
-  v1 = sub_402fd7();
-  if (v1 == 0 || a1 != 0) {
-    return v1;
-  }
-  v2 = _InterlockedExchange((int *)&unk_4100ec, 0);
-  return v2;
-}
-
-
-int __cdecl sub_402a1d(unsigned int a1)
-{
-  unsigned int v1;
-  int v2;
-
-  v1 = (*(_DWORD *)&dword_40fd60);
-  if (((v1 ^ (*(_DWORD *)&dword_4100cc)) << 32 - (unsigned __int8)(v1 & 0x1f) | (v1 ^ (*(_DWORD *)&dword_4100cc)) >> (unsigned __int8)(v1 & 0x1f)) != -1) {
-    // never ran
-    v2 = _register_onexit_function(&dword_4100cc);
-  }
-  else {
-    v2 = _crt_atexit(a1);
-  }
-  return (unsigned int)(v2 != 0) - 1 & a1;
-}
-
-
-int __cdecl sub_402a58(int a1)
-{
-
-  return (unsigned int)(sub_402a1d(a1) != 0) - 1;
-}
-
-
-void __cdecl sub_402abc(void)
-{
-  unsigned int v1;
-
-  v1 = (*(_DWORD *)&dword_40fd60);
-  if (v1 == -0x44bf19b2 || (v1 & 0xffff0000U) == 0) {
-    // never ran
-    v1 = sub_402a6d();
-    if (v1 != -0x44bf19b2) {
-      if ((v1 & 0xffff0000U) == 0) {
-        v1 |= (v1 | 0x4711) << 16;
-      }
-    }
-    else {
-      v1 = 0xbb40e64fU;
-    }
-    (*(_DWORD *)&dword_40fd60) = v1;
-  }
-  dword_40fd64 = ~v1;
-  return;
-}
 
 
 int __cdecl sub_402b07(void)
@@ -872,26 +636,6 @@ int __cdecl sub_402b14(void)
 {
 
   return InitializeSListHead(&byte_4100f8);
-}
-
-
-unsigned __int8 __cdecl sub_402b20(void)
-{
-
-  return 1;
-}
-
-
-int __cdecl sub_402b23(void)
-{
-  int v1;
-
-  v1 = _controlfp_s(0, 65536, 0x30000);
-  if (v1 != 0) {
-    // never ran
-    sub_402b80();
-  }
-  return 0;
 }
 
 
@@ -929,204 +673,11 @@ int __cdecl sub_402b68(void)
 }
 
 
-int __cdecl sub_402b74(void)
-{
-
-  return (int)&byte_41014c;
-}
-
-
-int __cdecl sub_402b7a(void)
-{
-
-  return (int)&byte_410148;
-}
-
-
-int __cdecl sub_402c9c(void)
-{
-  typedef struct {
-    unsigned __int8 unknown_0[44];
-    unsigned __int8 f_2c;
-    unsigned __int8 unknown_2d[3];
-    unsigned __int16 f_30;
-    unsigned __int8 unknown_32[18];
-  } LocalFrame;
-  LocalFrame frame;
-
-  memset(&frame, 0, 68);
-  GetStartupInfoW(&frame);
-  if ((unsigned __int8)(frame.f_2c & 1) == 0) {
-    return 10;
-  }
-  return frame.f_30;
-}
-
-
 int __cdecl sub_402d12(void)
 {
 
   return SetUnhandledExceptionFilter(sub_402d1e);
 }
-
-
-void __cdecl sub_402d67(void)
-{
-
-  return;
-}
-
-
-void __cdecl sub_402dc0(_QWORD a1, int a2)
-{
-  int v1;
-  int unaff_RBX;
-  int unaff_RSI;
-  int unaff_RDI;
-  int in_stack_0;
-  _BYTE auStack_res8 [4];
-
-  // right only while nothing it calls raises an exception: what it does then is not written
-  v1 = (int)(unsigned int)_alloca((unsigned int)a2 + 240);
-  *(int *)(v1 + 108) = unaff_RBX;
-  *(int *)(v1 + 104) = unaff_RSI;
-  *(int *)(v1 + 100) = unaff_RDI;
-  *(int *)(v1 + 96) = dword_40fd60 ^ (int)auStack_res8;
-  *(int *)(v1 + 92) = in_stack_0;
-  UNRECOVERED(in_stack_0);
-}
-
-
-int __cdecl sub_402e3e(void)
-{
-  typedef struct {
-    int f_0;
-    int f_4;
-    int f_8;
-    int f_c;
-    int f_10;
-    int f_14;
-    int f_18;
-    int f_1c;
-    int f_20;
-  } LocalFrame;
-  int v1;
-  unsigned int v2;
-  unsigned int v3;
-  unsigned int v4;
-  int v5;
-  unsigned int v6;
-  unsigned int v7;
-  unsigned __int8 v8;
-  unsigned int v9;
-  unsigned int v10;
-  LocalFrame frame;
-
-  dword_41010c = 0;
-  dword_40fd70 |= 1;
-  v1 = IsProcessorFeaturePresent(10);
-  if (v1 == 0) {
-    return 0;
-  }
-  frame.f_14 = 0;
-  dword_40fd70 |= 2;
-  dword_41010c = 1;
-  frame.f_18 = cpuid_eax(0, 0);
-  v2 = cpuid_edx(0, 0) ^ 0x49656e69;
-  frame.f_1c = v2;
-  v3 = cpuid_ebx(0, 0) ^ 0x756e6547;
-  frame.f_20 = v3;
-  v4 = cpuid_eax(1, 0);
-  frame.f_0 = v4;
-  frame.f_4 = cpuid_ebx(1, 0);
-  frame.f_8 = cpuid_ecx(1, 0);
-  frame.f_c = cpuid_edx(1, 0);
-  if ((v3 | cpuid_ecx(0, 0) ^ 0x6c65746e | v2) == 0) {
-    // never ran
-    v5 = (int)v4 & 0xfff3ff0;
-    if (v5 == 67264 || (v5 == 0x20660 || (v5 == 0x20670 || (v5 == 0x30650 || (v5 == 0x30660 || v5 == 0x30670))))) {
-      v6 = dword_410110 | 1;
-      dword_410110 = v6;
-      goto LABEL_402f20;
-    }
-  }
-  v6 = dword_410110;
-LABEL_402f20:
-  v7 = (unsigned int)frame.f_8;
-  frame.f_20 = v7;
-  if (frame.f_18 < 7) {
-    v8 = (unsigned __int8)frame.f_14;
-  }
-  else {
-    v9 = cpuid_ebx(7, 0);
-    frame.f_0 = cpuid_eax(7, 0);
-    frame.f_4 = v9;
-    frame.f_8 = cpuid_ecx(7, 0);
-    frame.f_c = cpuid_edx(7, 0);
-    if ((v9 & 0x200) != 0) {
-      dword_410110 = v6 | 2;
-    }
-    v8 = (unsigned __int8)v9;
-  }
-  if ((v7 & 0x100000) == 0) {
-    return 0;
-  }
-  dword_40fd70 |= 4;
-  dword_41010c = 2;
-  if ((v7 & 0x8000000) == 0 || (v7 & 0x10000000) == 0) {
-    return 0;
-  }
-  *(__int64 *)((int)&frame + 0x10) = _xgetbv(0);
-  if ((frame.f_10 & 6) != 6) {
-    return 0;
-  }
-  v10 = (unsigned int)dword_40fd70 | 8;
-  dword_41010c = 3;
-  dword_40fd70 = v10;
-  if ((unsigned __int8)(v8 & 0x20) == 0) {
-    return 0;
-  }
-  dword_41010c = 5;
-  dword_40fd70 = v10 | 0x20;
-  return 0;
-}
-
-
-int __cdecl sub_402fd7(void)
-{
-
-  return dword_40fd74 != 0;
-}
-
-// 0x2fe3 is the import IsProcessorFeaturePresent
-
-// 0x2fe9 is the import memcpy
-
-// 0x2fef is the import memset
-
-// 0x3004 is the import _set_app_type
-
-// 0x3010 is the import _configure_narrow_argv
-
-// 0x3016 is the import _initialize_narrow_environment
-
-// 0x301c is the import _get_narrow_winmain_command_line
-
-// 0x3022 is the import _initterm
-
-// 0x3028 is the import _initterm_e
-
-// 0x303a is the import _set_fmode
-
-// 0x3052 is the import _configthreadlocale
-
-// 0x3058 is the import _set_new_mode
-
-// 0x305e is the import __p__commode
-
-// 0x3070 is the import _crt_atexit
-
-// 0x3076 is the import _controlfp_s
 
 
 int __cdecl sub_401260(int a1, int a2, int a3, int a4)
@@ -1353,121 +904,19 @@ int __cdecl sub_402430(int a1, int a2, int a3)
   return v7;
 }
 
-
-int __cdecl sub_4026d2(int a1)
-{
-  int v1;
-
-  SetUnhandledExceptionFilter(0);
-  UnhandledExceptionFilter(a1);
-  v1 = GetCurrentProcess();
-  return TerminateProcess(v1,-0x3ffffbf7);
-}
-
-
-int __cdecl sub_4027f5(int a1, unsigned int a2)
-{
-  int v1;
-  int v2;
-  int v3;
-  int v4;
-  int v5;
-
-  v1 = *(int *)(a1 + 60) + a1;
-  v2 = v1 + *(_WORD *)(v1 + 20);
-  v3 = (int)*(_WORD *)(v1 + 6) * 40 + v2;
-  v4 = v3 + 24;
-  for (v5 = v2 + 24; v5 != v4; v5 += 40) {
-    // never ran
-    if (a2 >= *(_DWORD *)(v5 + 12) && *(_DWORD *)(v5 + 8) + *(_DWORD *)(v5 + 12) > a2) {
-      return v5;
-    }
-  }
-  return 0;
-}
-
-
-unsigned __int8 __cdecl sub_4029f5(int a1, unsigned __int8 a2)
-{
-
-  if (byte_4100f0 != 0 && a2 != 0) {
-    // never ran
-    return 1;
-  }
-  sub_402b20();
-  sub_402b20();
-  return 1;
-}
-
-
-int __cdecl sub_402a6d(void)
-{
-  unsigned int v1;
-  unsigned int v2;
-  int var_18 [2];
-  int var_10 [3];
-
-  var_10[0] = 0;
-  var_10[1] = 0;
-  GetSystemTimeAsFileTime(var_10);
-  var_10[2] = var_10[1] ^ var_10[0];
-  v1 = GetCurrentThreadId();
-  var_10[2] ^= v1;
-  v2 = GetCurrentProcessId();
-  var_10[2] ^= v2;
-  QueryPerformanceCounter(var_18);
-  return var_18[1] ^ var_18[0] ^ var_10[2] ^ (int)var_10 + 8;
-}
-
-
-int __cdecl sub_402ccf(void)
-{
-  int v1;
-  int v2;
-
-  v1 = GetModuleHandleW(0);
-  if (v1 == 0 || *(_WORD *)v1 != 23117) {
-    // never ran
-    return (unsigned int)v1 & 0xffffff00U | (unsigned int)0;
-  }
-  v2 = *(int *)(v1 + 60) + v1;
-  if (*(int *)v2 != 17744) {
-    // never ran
-    return (unsigned int)v1 & 0xffffff00U | (unsigned int)0;
-  }
-  if (*(_WORD *)(v2 + 24) != 267 || (*(_DWORD *)(v2 + 116) < 15 || *(int *)(v2 + 232) == 0)) {
-    // never ran
-    return 256;
-  }
-  return 257;
-}
-
-
-void __cdecl sub_402d5f(void)
-{
-
-  dword_410108 = 0;
-  return;
-}
-
-// machine code of leet_editr.exe: 44 written of 64
+// machine code of leet_editr.exe, besides 27 functions of libraries: 22 written of 37
 //   not written: sub_1000: a call through an address, with a stack whose size is computed
 //   not written: sub_26c8: a function that opens the stack and does not come back after its call
 //   not written: sub_2fe3 (IsProcessorFeaturePresent): only jumps to the import IsProcessorFeaturePresent
 //   not written: sub_2fe9 (memcpy): only jumps to the import memcpy
-//   not written: sub_2fef (memset): only jumps to the import memset
 //   not written: sub_3004 (_set_app_type): only jumps to the import _set_app_type
 //   not written: sub_3010 (_configure_narrow_argv): only jumps to the import _configure_narrow_argv
 //   not written: sub_3016 (_initialize_narrow_environment): only jumps to the import _initialize_narrow_environment
 //   not written: sub_301c (_get_narrow_winmain_command_line): only jumps to the import _get_narrow_winmain_command_line
-//   not written: sub_3022 (_initterm): only jumps to the import _initterm
-//   not written: sub_3028 (_initterm_e): only jumps to the import _initterm_e
 //   not written: sub_303a (_set_fmode): only jumps to the import _set_fmode
 //   not written: sub_3052 (_configthreadlocale): only jumps to the import _configthreadlocale
 //   not written: sub_3058 (_set_new_mode): only jumps to the import _set_new_mode
 //   not written: sub_305e (__p__commode): only jumps to the import __p__commode
-//   not written: sub_3070 (_crt_atexit): only jumps to the import _crt_atexit
-//   not written: sub_3076 (_controlfp_s): only jumps to the import _controlfp_s
 //   not written: code at +0x2498 to +0x24f8: it ran, and no function that is listed here reaches it
 //   not written: code at +0x2503 to +0x2534: it ran, and no function that is listed here reaches it
 //   not written: code at +0x253c to +0x2556: it ran, and no function that is listed here reaches it

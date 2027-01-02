@@ -636,8 +636,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 
 // 0xb5305 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
-// 0xbb144 not written: code of the program was changed in memory: its addresses cannot be told from numbers
-
 // 0xbb170 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0xbb1d0 not written: code of the program was changed in memory: its addresses cannot be told from numbers
@@ -647,8 +645,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 // 0xbb2f8 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0xbb40e not written: code of the program was changed in memory: its addresses cannot be told from numbers
-
-// 0xbb41b not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0xbb730 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
@@ -687,8 +683,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 // 0xbcde0 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0xbd120 not written: code of the program was changed in memory: its addresses cannot be told from numbers
-
-// 0xbd1d0 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0xbd2f0 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
@@ -781,8 +775,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 // 0xc26cc not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0xc2720 not written: code of the program was changed in memory: its addresses cannot be told from numbers
-
-// 0xc2733 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0xc28f1 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
@@ -902,8 +894,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 
 // 0xd293c not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
-// 0xd3f84 not written: code of the program was changed in memory: its addresses cannot be told from numbers
-
 // 0xd3fcd not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0xd4081 not written: code of the program was changed in memory: its addresses cannot be told from numbers
@@ -911,8 +901,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 // 0xd412c not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0xd4273 not written: code of the program was changed in memory: its addresses cannot be told from numbers
-
-// 0xd4293 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0xd42a9 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
@@ -987,8 +975,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 // 0xd5c2e not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0xd5ccf not written: code of the program was changed in memory: its addresses cannot be told from numbers
-
-// 0xd5eb1 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0xd5ef1 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
@@ -1324,7 +1310,7 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 
 // 0x19266c not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
-// machine code of myaquaticlife.exe: 0 written of 1217
+// machine code of myaquaticlife.exe, besides 7 functions of libraries: 0 written of 1210
 //   not written: sub_57fe: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_6c90: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_6ccc: code of the program was changed in memory: its addresses cannot be told from numbers
@@ -1638,13 +1624,11 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 //   not written: sub_b5212: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_b5276: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_b5305: code of the program was changed in memory: its addresses cannot be told from numbers
-//   not written: sub_bb144: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_bb170: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_bb1d0: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_bb260: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_bb2f8: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_bb40e: code of the program was changed in memory: its addresses cannot be told from numbers
-//   not written: sub_bb41b: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_bb730: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_bbbda: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_bbc58: code of the program was changed in memory: its addresses cannot be told from numbers
@@ -1664,7 +1648,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 //   not written: sub_bcab0: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_bcde0: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_bd120: code of the program was changed in memory: its addresses cannot be told from numbers
-//   not written: sub_bd1d0: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_bd2f0: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_bd360: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_bd3db: code of the program was changed in memory: its addresses cannot be told from numbers
@@ -1711,7 +1694,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 //   not written: sub_c1b76: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_c26cc: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_c2720: code of the program was changed in memory: its addresses cannot be told from numbers
-//   not written: sub_c2733: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_c28f1: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_c2941: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_c4152: code of the program was changed in memory: its addresses cannot be told from numbers
@@ -1771,12 +1753,10 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 //   not written: sub_d2858: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d28ad: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d293c: code of the program was changed in memory: its addresses cannot be told from numbers
-//   not written: sub_d3f84: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d3fcd: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d4081: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d412c: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d4273: code of the program was changed in memory: its addresses cannot be told from numbers
-//   not written: sub_d4293: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d42a9: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d431a: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d433c: code of the program was changed in memory: its addresses cannot be told from numbers
@@ -1814,7 +1794,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 //   not written: sub_d593d: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d5c2e: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d5ccf: code of the program was changed in memory: its addresses cannot be told from numbers
-//   not written: sub_d5eb1: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d5ef1: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d5f35: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_d6618: code of the program was changed in memory: its addresses cannot be told from numbers

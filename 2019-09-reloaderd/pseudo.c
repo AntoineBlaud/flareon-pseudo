@@ -38,8 +38,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 
 // 0x1c7f not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
-// 0x1d09 not written: code of the program was changed in memory: its addresses cannot be told from numbers
-
 // 0x1d4e not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0x1d89 not written: code of the program was changed in memory: its addresses cannot be told from numbers
@@ -78,13 +76,7 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 
 // 0x2065 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
-// 0x20c0 not written: code of the program was changed in memory: its addresses cannot be told from numbers
-
 // 0x2106 not written: code of the program was changed in memory: its addresses cannot be told from numbers
-
-// 0x213e not written: code of the program was changed in memory: its addresses cannot be told from numbers
-
-// 0x22d7 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
 // 0x22e3 not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
@@ -122,9 +114,7 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 
 // 0x237f not written: code of the program was changed in memory: its addresses cannot be told from numbers
 
-// 0x2390 not written: code of the program was changed in memory: its addresses cannot be told from numbers
-
-// machine code of reloaderd.exe: 0 written of 64
+// machine code of reloaderd.exe, besides 5 functions of libraries: 0 written of 59
 //   not written: sub_1000: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_1060: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_10d0: code of the program was changed in memory: its addresses cannot be told from numbers
@@ -139,7 +129,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 //   not written: sub_1b9c: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_1bd5: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_1c7f: code of the program was changed in memory: its addresses cannot be told from numbers
-//   not written: sub_1d09: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_1d4e: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_1d89: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_1d9e: code of the program was changed in memory: its addresses cannot be told from numbers
@@ -159,10 +148,7 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 //   not written: sub_1fcd: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_2010: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_2065: code of the program was changed in memory: its addresses cannot be told from numbers
-//   not written: sub_20c0: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_2106: code of the program was changed in memory: its addresses cannot be told from numbers
-//   not written: sub_213e: code of the program was changed in memory: its addresses cannot be told from numbers
-//   not written: sub_22d7: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_22e3: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_22ef: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_22fb: code of the program was changed in memory: its addresses cannot be told from numbers
@@ -181,7 +167,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 //   not written: sub_236d: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_2373: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: sub_237f: code of the program was changed in memory: its addresses cannot be told from numbers
-//   not written: sub_2390: code of the program was changed in memory: its addresses cannot be told from numbers
 //   not written: code at +0x12d0 to +0x1472: it ran, and no function that is listed here reaches it
 //   not written: code at +0x1523 to +0x1533: it ran, and no function that is listed here reaches it
 //   not written: code at +0x18e6 to +0x1946: it ran, and no function that is listed here reaches it

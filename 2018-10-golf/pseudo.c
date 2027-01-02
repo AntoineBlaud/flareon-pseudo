@@ -1,4 +1,5 @@
 #define sprintf sprintf_of_headers
+#define __security_init_cookie __security_init_cookie_of_headers
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdlib.h>
 #include <string.h>
@@ -8,43 +9,25 @@
 #include <stdint.h>
 
 #undef sprintf
+#undef __security_init_cookie
 typedef uint8_t _BYTE;
 typedef uint16_t _WORD;
 typedef uint32_t _DWORD;
 typedef uint64_t _QWORD;
 typedef uint64_t code(); // a function reached through an address: what it takes is not known
 
-typedef struct struct_8 struct_8;
-typedef struct struct_9 struct_9;
-typedef struct struct_10 struct_10;
 typedef struct struct_11 struct_11;
 typedef struct struct_12 struct_12;
 typedef struct struct_13 struct_13;
 
 #pragma pack(push, 1)
-struct struct_8 { // 40 bytes
+struct struct_11 { // 40 bytes
   int f_0;
   unsigned __int8 unknown_4[20];
   int f_18;
   unsigned __int8 unknown_1c[4];
   int f_20;
   unsigned __int8 unknown_24[4];
-};
-
-struct struct_9 { // 64 bytes
-  unsigned __int16 f_0;
-  unsigned __int8 unknown_2[58];
-  int f_3c;
-};
-
-struct struct_10 { // 64 bytes
-  unsigned __int8 unknown_0[60];
-  int f_3c;
-};
-
-struct struct_11 { // 40 bytes
-  unsigned __int8 unknown_0[36];
-  int f_24;
 };
 
 struct struct_12 { // 64 bytes
@@ -93,17 +76,12 @@ uint64_t CloseHandle();
 uint64_t CreateFileA();
 uint64_t GetCurrentDirectoryA();
 uint64_t GetCurrentProcess();
-uint64_t GetCurrentProcessId();
-uint64_t GetCurrentThreadId();
 uint64_t GetLastError();
 uint64_t GetModuleHandleA();
 uint64_t GetModuleHandleW();
 uint64_t GetProcAddress();
-uint64_t GetSystemTimeAsFileTime();
-uint64_t GetTickCount();
 uint64_t LookupPrivilegeValueA();
 uint64_t OpenProcessToken();
-uint64_t QueryPerformanceCounter();
 uint64_t RegCloseKey();
 uint64_t RegCreateKeyExA();
 uint64_t RegQueryValueExA();
@@ -124,6 +102,9 @@ uint64_t _terminate__YAXXZ();
 #pragma comment(linker, "/include:?terminate@@YAXXZ")
 #pragma comment(linker, "/alternatename:_terminate__YAXXZ=?terminate@@YAXXZ")
 uint64_t sprintf();
+
+// of the libraries linked into the program: known by their code, not written here
+uint64_t _IsNonwritableInCurrentImage(), __security_init_cookie();
 
 // called, and not written here: they stop the program
 uint64_t sub_100001188() { for (;;) __debugbreak(); }
@@ -156,7 +137,6 @@ void sub_100049a64();
 __int64 sub_100049a7c();
 __int64 sub_100049a88();
 __int64 sub_100049ae4();
-void sub_100049b30();
 __int64 sub_1000013e0();
 __int64 sub_1000014c0();
 __int64 sub_100001590();
@@ -170,14 +150,9 @@ __int64 sub_100002000();
 __int64 sub_1000020e0();
 __int64 sub_1000021c0();
 __int64 sub_10004990c();
-__int64 sub_100049990();
-__int64 sub_1000499d0();
-struct_11 * sub_100049a1c();
 
 // variables of the program, as they are when it starts: their name says where they are
 #pragma pack(push, 1)
-unsigned __int64 qword_10004b110 = 0x2b992ddfa232ULL;
-__int64 qword_10004b118 = -47936899621427LL;
 struct data_10004b140 { // next to each other, as in the program
   unsigned __int8 byte_10004b140[1040]; // its end is not proven
   int dword_10004b550[1];
@@ -359,7 +334,7 @@ LABEL_10004971a:
   }
   if (qword_10004b5a8[0] != 0) {
     // never ran; an exception raised here is caught by this function, and what it does then is not written
-    v8 = sub_100049a1c(&qword_10004b5a8);
+    v8 = _IsNonwritableInCurrentImage(&qword_10004b5a8);
     if ((int)v8 != 0) {
       // an exception raised here is caught by this function, and what it does then is not written
       (*(code *)qword_10004b5a8[0])(0, 2, 0, 0,(unsigned __int64)v5, v4);
@@ -391,7 +366,7 @@ LABEL_10004971a:
 __int64 sub_1000498f4(void)
 {
 
-  sub_100049b30();
+  __security_init_cookie();
   return sub_100049668(0, 0, 0, 0);
 }
 
@@ -474,41 +449,6 @@ __int64 sub_100049ae4(unsigned int a1)
     }
   }
   return a1;
-}
-
-// function at 0x49b30, read from the machine it runs on
-
-void sub_100049b30(void)
-{
-  unsigned __int64 v1;
-  unsigned __int64 v2;
-  __int64 v3;
-  __int64 v4;
-  __int64 v5;
-  unsigned __int64 v6;
-  __int64 v7;
-  unsigned __int64 v8;
-  __int64 auStack_res8 [4];
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  v1 = qword_10004b110;
-  auStack_res8[0] = 0;
-  if (v1 == 0x2b992ddfa232LL) {
-    GetSystemTimeAsFileTime(auStack_res8);
-    v2 = (unsigned __int64)auStack_res8[0];
-    v3 = GetCurrentProcessId();
-    v4 = GetCurrentThreadId();
-    v5 = GetTickCount();
-    v6 = v2 ^ (unsigned int)v3 ^ (unsigned __int64)(unsigned int)v4 ^ (unsigned __int64)(unsigned int)v5;
-    QueryPerformanceCounter(auStack_res8 + 1);
-    v7 = (auStack_res8[1] ^ (__int64)v6) & 0xffffffffffffULL;
-    v8 = v7 == 0x2b992ddfa232LL ? 0x2b992ddfa233ULL : (unsigned __int64)v7;
-    qword_10004b110 = v8;
-    qword_10004b118 = ~v8;
-    return;
-  }
-  qword_10004b118 = ~v1;
-  return;
 }
 
 // function at 0x13e0, read from the machine it runs on
@@ -69409,7 +69349,7 @@ __int64 sub_1000021c0(_QWORD a1)
 
 __int64 sub_10004990c(void **a1)
 {
-  struct_8 *v1;
+  struct_11 *v1;
   int v2;
 
   v1 = *a1;
@@ -69427,78 +69367,7 @@ __int64 sub_10004990c(void **a1)
   __debugbreak();
 }
 
-// function at 0x49990, read from the machine it runs on
-
-__int64 sub_100049990(struct_9 *a1)
-{
-  int v1;
-
-  if (a1->f_0 != 23117) {
-    return 0;
-  }
-  v1 = a1->f_3c;
-  if (*(int *)(v1 + (__int64)a1) == 17744) {
-    return *(_WORD *)(v1 + (__int64)a1 + 24) == 523;
-  }
-  return 0;
-}
-
-// function at 0x499d0, read from the machine it runs on
-
-__int64 sub_1000499d0(struct_10 *a1, unsigned __int64 a2)
-{
-  unsigned __int8 *v1;
-  unsigned __int16 v2;
-  unsigned __int8 *v3;
-  int *v4;
-  unsigned int v5;
-
-  v1 = (_BYTE *)(a1->f_3c + (__int64)a1);
-  v2 = *(_WORD *)(v1 + 6);
-  v3 = v1 + (unsigned __int64)*(_WORD *)(v1 + 20);
-  if (v2 == 0) {
-    return 0;
-  }
-  v4 = (int *)(v3 + 24);
-  v5 = 0;
-  while (true) {
-    // never ran
-    if (a2 >= (unsigned int)v4[3]) {
-      if (a2 < (unsigned __int64)((unsigned int)v4[2] + (unsigned int)v4[3])) {
-        break;
-      }
-    }
-    if (v5 + 1 >= (unsigned int)v2) {
-      return 0;
-    }
-    v4 += 10;
-    v5++;
-  }
-  return (__int64)v4;
-}
-
-// function at 0x49a1c, read from the machine it runs on
-
-struct_11 * sub_100049a1c(__int64 a1)
-{
-  __int64 v1;
-  struct_11 *v2;
-
-  // it catches exceptions: what it does then (its __except or catch) is NOT written
-  // an exception raised here is caught by this function, and what it does then is not written
-  v1 = sub_100049990(0x100000000LL);
-  if ((int)v1 == 0) {
-    return (struct_11 *)v1;
-  }
-  // an exception raised here is caught by this function, and what it does then is not written
-  v2 = sub_1000499d0(0x100000000LL, a1 - 0x100000000LL);
-  if (v2 == (struct_11 *)0x0) {
-    return v2;
-  }
-  return (struct_11 *)(unsigned __int64)(v2->f_24 > -1);
-}
-
-// machine code of golf.exe: 27 written of 29
+// machine code of golf.exe, besides 2 functions of libraries: 23 written of 25
 //   not written: sub_1c10: it depends on what nobody knows
 //   not written: sub_4981c: it reads at a place no argument leads to, at 0x49825; it came back in the run, and never does here
 // code in memory of no module (allocated, unpacked or generated while it ran): 0 written of 1

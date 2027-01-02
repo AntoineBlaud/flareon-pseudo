@@ -19,9 +19,6 @@ typedef uint64_t code(); // a function reached through an address: what it takes
 
 static void UNRECOVERED_here(void) { for (;;) __debugbreak(); }
 void *_alloca(size_t);
-#ifndef CONCAT44
-#define CONCAT44(high, low) ((uint64_t)((uint64_t)(high) << 32 | ((uint32_t)(low))))
-#endif
 #ifndef UNRECOVERED
 #define UNRECOVERED() UNRECOVERED_here() // what the program does there is not known: it stops
 #endif
@@ -55,6 +52,9 @@ __declspec(dllimport) int __cdecl memset(int, int, int);
 __declspec(dllimport) int __cdecl printf(int);
 __declspec(dllimport) int __cdecl wcsrchr(int, int);
 
+// of the libraries linked into the program: known by their code, not written here
+uint64_t _FindPESection(), _ValidateImageBase();
+
 // called, and not written here: they stop the program
 uint64_t sub_10010ec() { for (;;) __debugbreak(); }
 uint64_t sub_10010f4() { for (;;) __debugbreak(); }
@@ -72,8 +72,6 @@ int __cdecl sub_10017d0();
 int __cdecl sub_1001800();
 int __cdecl sub_1001880();
 void __cdecl sub_10018ea();
-int __cdecl sub_1001c46();
-void __cdecl sub_1002094();
 void __cdecl sub_10020d9();
 __int64 __cdecl sub_100211c();
 int __cdecl sub_1002134();
@@ -92,8 +90,6 @@ unsigned __int8 __stdcall sub_1001910();
 void __cdecl sub_1001a0d();
 unsigned __int8 __cdecl sub_1001a60();
 void __cdecl sub_1001c2c();
-int __cdecl sub_1001f80();
-__int64 __cdecl sub_1001fc0();
 int __cdecl sub_1002009();
 
 // variables of the program, as they are when it starts: their name says where they are
@@ -103,7 +99,7 @@ unsigned __int8 byte_1001152;
 int dword_1003000 = 22528;
 struct data_1003008 { // next to each other, as in the program
   unsigned __int8 byte_1003008[22544];
-  int dword_1008818;
+  unsigned int dword_1008818;
   int dword_100881c;
   unsigned __int8 unnamed_1008820[864];
 };
@@ -859,7 +855,7 @@ struct data_1003008 data_1003008 = {
   238, 13, 235, 222, 238, 13, 235, 222, 238, 13, 235, 222, 238, 13, 235, 222, 238, 13, 235, 222, 238, 13, 235, 222, 238, 13, 235, 222, 238, 13, 
   235, 222, 238, 13, 235, 222, 238, 13, 235, 222, 238, 13, 235, 222, 238, 13, 235, 222, 238, 13, 235, 222, 238, 13, 235, 222, 238, 13, 235, 
   222, 238, 13, 235, 222, 238, 13, 0, 0, 0, 0, 255, 255, 255, 255, 255, 255, 255, 255, 1},
-  -1153374642,
+  0xbb40e64e,
   0x44bf19b1,
 };
 #pragma pack(pop)
@@ -917,48 +913,7 @@ void __cdecl sub_10018ea(void)
   return;
 }
 
-
-int __cdecl sub_1001c46(unsigned int a1, unsigned int a2)
-{
-  int v1;
-  int v2;
-
-  v1 = 0;
-  while (a1 < a2 && v1 == 0) {
-    v2 = *(int *)a1;
-    if (v2 != 0) {
-      v1 = (int)(*(code *)v2)();
-    }
-    a1 += 4;
-  }
-  return v1;
-}
-
 // 0x1eda not written: a function that opens the stack and does not come back after its call
-
-// 0x1ef6 is the import memset
-
-// 0x207a is the import _initterm
-
-
-void __cdecl sub_1002094(_QWORD a1, int a2)
-{
-  int v1;
-  int unaff_RBX;
-  int unaff_RSI;
-  int unaff_RDI;
-  int in_stack_0;
-  _BYTE auStack_res8 [4];
-
-  // right only while nothing it calls raises an exception: what it does then is not written
-  v1 = (int)(unsigned int)_alloca((unsigned int)a2 + 240);
-  *(int *)(v1 + 108) = unaff_RBX;
-  *(int *)(v1 + 104) = unaff_RSI;
-  *(int *)(v1 + 100) = unaff_RDI;
-  *(int *)(v1 + 96) = dword_1008818 ^ (int)auStack_res8;
-  *(int *)(v1 + 92) = in_stack_0;
-  UNRECOVERED(in_stack_0);
-}
 
 
 void __cdecl sub_10020d9(void)
@@ -1059,7 +1014,7 @@ int __cdecl sub_10021e1(void)
   int var_14 [2];
   int var_C [2];
 
-  v1 = (*(_DWORD *)&dword_1008818);
+  v1 = dword_1008818;
   var_C[0] = 0;
   var_C[1] = 0;
   if (v1 == -0x44bf19b2 || (v1 & 0xffff0000U) == 0) {
@@ -1073,11 +1028,11 @@ int __cdecl sub_10021e1(void)
     QueryPerformanceCounter(var_14);
     v8 = (unsigned int)var_14[1] ^ (unsigned int)var_14[0];
     v9 = v7 ^ v8;
-    if (v9 == -0x44bf19b2 || ((*(_DWORD *)&dword_1008818) & 0xffff0000U) == 0) {
+    if (v9 == -0x44bf19b2 || (dword_1008818 & 0xffff0000U) == 0) {
       // never ran
       v9 = 0xbb40e64fU;
     }
-    (*(_DWORD *)&dword_1008818) = v9;
+    dword_1008818 = v9;
     dword_100881c = ~v9;
     return v8;
   }
@@ -1515,61 +1470,16 @@ void __cdecl sub_1001c2c(void)
 }
 
 
-int __cdecl sub_1001f80(int a1)
-{
-  int v1;
-
-  if (*(_WORD *)a1 != 23117) {
-    // never ran
-    return 0;
-  }
-  v1 = *(int *)(a1 + 60) + a1;
-  if (*(int *)v1 != 17744) {
-    // never ran
-    return 0;
-  }
-  return *(_WORD *)(v1 + 24) == 267;
-}
-
-
-__int64 __cdecl sub_1001fc0(int a1, unsigned int a2)
-{
-  int v1;
-  int v2;
-  unsigned __int16 v3;
-  unsigned int v4;
-  int v5;
-  unsigned int v6;
-  int v7;
-  unsigned int v8;
-
-  v1 = *(int *)(a1 + 60);
-  v2 = v1 + a1;
-  v3 = *(_WORD *)(v2 + 20);
-  v4 = *(_WORD *)(v2 + 6);
-  v5 = v3 + v1 + a1;
-  for (v6 = 0; v6 < v4; v6++) {
-    // never ran
-    v7 = v5 + (int)v6 * 40;
-    v8 = *(_DWORD *)(v7 + 36);
-    if (a2 >= v8 && *(_DWORD *)(v7 + 32) + v8 > a2) {
-      return CONCAT44(v6,(unsigned int)v7 + 24);
-    }
-  }
-  return CONCAT44(v6, 0);
-}
-
-
 int __cdecl sub_1002009(int a1)
 {
   int v1;
   __int64 v2;
 
   // right only while nothing it calls raises an exception: what it does then is not written
-  v1 = sub_1001f80(16777216);
+  v1 = _ValidateImageBase(16777216);
   if (v1 != 0) {
     // never ran
-    v2 = sub_1001fc0(16777216, a1 - 16777216);
+    v2 = _FindPESection(16777216, a1 - 16777216);
     if ((int)v2 != 0) {
       return *(int *)((int)v2 + 36) > -1;
     }
@@ -1577,7 +1487,7 @@ int __cdecl sub_1002009(int a1)
   return 0;
 }
 
-// machine code of WorldOfWarcraft.exe: 27 written of 36
+// machine code of WorldOfWarcraft.exe, besides 4 functions of libraries: 23 written of 32
 //   not written: sub_1eda: a function that opens the stack and does not come back after its call
 //   not written: sub_1ef6 (memset): only jumps to the import memset
 //   not written: sub_207a (_initterm): only jumps to the import _initterm

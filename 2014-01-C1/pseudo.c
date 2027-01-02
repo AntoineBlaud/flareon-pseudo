@@ -14,46 +14,42 @@ typedef uint32_t _DWORD;
 typedef uint64_t _QWORD;
 typedef uint64_t code(); // a function reached through an address: what it takes is not known
 
-typedef struct struct_5 struct_5;
-typedef struct struct_19 struct_19;
-typedef struct struct_21 struct_21;
-typedef struct struct_27 struct_27;
+typedef struct struct_8 struct_8;
+typedef struct struct_22 struct_22;
+typedef struct struct_24 struct_24;
 typedef struct struct_30 struct_30;
-typedef struct struct_40 struct_40;
+typedef struct struct_33 struct_33;
 typedef struct struct_43 struct_43;
-typedef struct struct_49 struct_49;
+typedef struct struct_46 struct_46;
 typedef struct struct_50 struct_50;
 typedef struct struct_51 struct_51;
-typedef struct struct_52 struct_52;
-typedef struct struct_53 struct_53;
-typedef struct struct_54 struct_54;
 
 #pragma pack(push, 1)
-struct struct_5 { // 16 bytes, several in a row
+struct struct_8 { // 16 bytes, several in a row
   int f_0;
   unsigned __int8 unknown_4[4];
   __int64 f_8;
 };
 
-struct struct_19 { // 16 bytes
+struct struct_22 { // 16 bytes
   unsigned __int8 unknown_0[8];
   int f_8;
   int f_c;
 };
 
-struct struct_21 { // 8 bytes
+struct struct_24 { // 8 bytes
   char f_0;
   unsigned __int8 f_1;
   unsigned __int8 unknown_2[6];
 };
 
-struct struct_27 { // 136 bytes
+struct struct_30 { // 136 bytes
   unsigned __int8 unknown_0[4];
   int f_4;
   int f_8;
-  unsigned __int8 unknown_c[20];
-  int f_20;
-  unsigned __int8 unknown_24[20];
+  int f_c;
+  int f_10;
+  unsigned __int8 unknown_14[36];
   int f_38;
   unsigned __int8 unknown_3c[64];
   int f_7c;
@@ -61,7 +57,7 @@ struct struct_27 { // 136 bytes
   unsigned __int8 f_84[4];
 };
 
-struct struct_30 { // 104 bytes
+struct struct_33 { // 104 bytes
   __int64 f_0;
   __int64 f_8;
   __int64 f_10;
@@ -73,27 +69,18 @@ struct struct_30 { // 104 bytes
   unsigned __int8 unknown_38[48];
 };
 
-struct struct_40 { // 16 bytes
+struct struct_43 { // 16 bytes
   int f_0;
   int f_4;
   unsigned __int8 unknown_8[1];
   unsigned __int8 f_9[7];
 };
 
-struct struct_43 { // 16 bytes
+struct struct_46 { // 16 bytes
   unsigned __int16 f_0;
   unsigned __int8 unknown_2[2];
   int f_4;
   __int64 f_8;
-};
-
-struct struct_49 { // 40 bytes
-  int f_0;
-  unsigned __int8 unknown_4[20];
-  int f_18;
-  unsigned __int8 unknown_1c[4];
-  int f_20;
-  unsigned __int8 unknown_24[4];
 };
 
 struct struct_50 { // 64 bytes
@@ -106,22 +93,6 @@ struct struct_51 { // 96 bytes
   unsigned __int8 unknown_0[92];
   unsigned __int16 f_5c;
   unsigned __int8 unknown_5e[2];
-};
-
-struct struct_52 { // 64 bytes
-  unsigned __int8 unknown_0[60];
-  int f_3c;
-};
-
-struct struct_53 { // 40 bytes
-  unsigned __int8 unknown_0[36];
-  int f_24;
-};
-
-struct struct_54 { // 64 bytes
-  unsigned __int16 f_0;
-  unsigned __int8 unknown_2[58];
-  int f_3c;
 };
 
 #pragma pack(pop)
@@ -243,12 +214,11 @@ uint64_t _ismbblead();
 uint64_t _lclose();
 uint64_t _llseek();
 uint64_t _lopen();
-uint64_t _terminate__YAXXZ();
-#pragma comment(lib, "msvcprt")
-#pragma comment(linker, "/include:?terminate@@YAXXZ")
-#pragma comment(linker, "/alternatename:_terminate__YAXXZ=?terminate@@YAXXZ")
 uint64_t _vsnprintf();
 uint64_t lstrcmpA();
+
+// of the libraries linked into the program: known by their code, not written here
+uint64_t _IsNonwritableInCurrentImage();
 
 // called, and not written here: they stop the program
 uint64_t sub_140001008() { for (;;) __debugbreak(); }
@@ -312,9 +282,7 @@ __int64 sub_140007880();
 __int64 sub_140007ecc();
 __int64 sub_140007f1c();
 __int64 sub_140007f34();
-__int64 sub_140008180();
 __int64 sub_1400085cc();
-__int64 sub_1400086ac();
 __int64 sub_1400086d8();
 __int64 sub_140008734();
 void sub_140008874();
@@ -356,14 +324,9 @@ __int64 sub_140007ad8(void *a1, unsigned __int16 a2);
 __int64 sub_140007b88();
 __int64 sub_140007c4c();
 __int64 sub_1400081a4();
-__int64 sub_1400081e0();
 __int64 sub_140008358();
 __int64 sub_140008464();
 __int64 sub_140008470();
-__int64 sub_14000866c();
-__int64 sub_140008790();
-struct_53 * sub_1400087e0();
-__int64 sub_140008840();
 
 // variables of the program, as they are when it starts: their name says where they are
 #pragma pack(push, 1)
@@ -447,15 +410,7 @@ __declspec(align(16)) struct data_1400091e0 data_1400091e0 = {
 __int64 qword_140009240;
 int dword_140009248;
 __int64 qword_140009250;
-__int64 qword_140009258;
-__int64 qword_140009260;
-struct data_1400092d0 { // next to each other, as in the program
-  unsigned __int8 byte_1400092d0[128]; // its end is not proven
-  unsigned __int64 qword_140009350;
-};
-#define byte_1400092d0 data_1400092d0.byte_1400092d0
-#define qword_140009350 data_1400092d0.qword_140009350
-__declspec(align(16)) struct data_1400092d0 data_1400092d0;
+unsigned __int8 byte_1400092d0[128]; // its end is not proven
 void *off_140009368;
 __int64 qword_1400093c8;
 unsigned int dword_1400097a4;
@@ -974,126 +929,7 @@ __int64 sub_140003774(_QWORD a1, int a2, __int64 a3)
 
 // function at 0x3e3c, read from the machine it runs on
 
-static __int64 part1_FUN_140003e3c(_BYTE *a1, unsigned int a2, unsigned int a3, unsigned int a4)
-{
-  __int64 v1;
-  unsigned __int16 v2;
-  unsigned __int8 v3;
-
-  v1 = MessageBoxA(0, a1,&byte_14000a558,(unsigned __int64)(a2 | a3 | 0x30));
-  if ((a3 & 4) == 0) {
-    if ((a3 & 1) == 0) {
-      v2 = (unsigned __int16)a4;
-      return v2 == 0;
-    }
-    v3 = (int)v1 == 1;
-  }
-  else {
-    // never ran
-    v3 = (int)v1 == 6;
-  }
-  if (v3 == 0) {
-    v2 = (unsigned __int16)a4;
-    return v2 == 0;
-  }
-  v2 = 0;
-  return v2 == 0;
-}
-
-
-static unsigned int part2_FUN_140003e3c(unsigned int a1)
-{
-  __int64 v1;
-  __int64 v2;
-
-  MessageBeep(0);
-  v1 = sub_140007c4c();
-  if ((int)v1 != 0) {
-    v2 = sub_140007b88();
-    if ((int)v2 != 0) {
-      a1 = 0x180000;
-      goto LAB_1400040d6_105;
-    }
-  }
-  a1 = 0;
-LAB_1400040d6_105:
-  return a1;
-}
-
-
-static unsigned __int8 * part3_FUN_140003e3c(int *a1, unsigned int *a2, struct_27 *a3)
-{
-  unsigned __int8 *v1;
-  unsigned int v2;
-  unsigned int v3;
-
-  if (a1 == (int *)0x0) {
-    v1 = (_BYTE *)0x0;
-    v2 = 0;
-  }
-  else {
-    // never ran
-    v1 = (_BYTE *)&a3->f_84[(unsigned __int64)(unsigned int)a1[13]];
-    v3 = (unsigned int)a1[12];
-    if ((v3 & 1) == 0) {
-      v2 = -(unsigned int)((v3 & 2) != 0) & 0x101;
-    }
-    else {
-      v2 = 260;
-    }
-  }
-  *a2 = v2;
-  return v1;
-}
-
-
-static int * part4_FUN_140003e3c(unsigned int a1, int *a2, int a3, struct_27 *a4, __int64 *a5)
-{
-  __int64 v1;
-
-  v1 = *a5;
-  if (a1 == 1357) {
-    // never ran
-    a2 = (int *)((__int64)a3 * 60 + (__int64)a4 + (unsigned __int64)(unsigned int)a4->f_80 + 132);
-  }
-  else {
-    v1 = 0;
-  }
-  *a5 = v1;
-  return a2;
-}
-
-
-static unsigned __int8 * part5_FUN_140003e3c(int *a1, unsigned int *a2, struct_27 *a3)
-{
-  unsigned __int8 *v1;
-  unsigned int v2;
-  unsigned __int8 *v3;
-  unsigned int v4;
-
-  if (a1 == (int *)0x0) {
-    v1 = (_BYTE *)0x0;
-    v2 = 0;
-  }
-  else {
-    v3 = (_BYTE *)((__int64)a3 + (unsigned __int64)(unsigned int)a1[13]);
-    v4 = (unsigned int)a1[12];
-    if ((v4 & 1) == 0) {
-      v1 = v3 + 132;
-      v2 = -(unsigned int)((v4 & 2) != 0) & 0x101;
-    }
-    else {
-      // never ran
-      v1 = v3 + 132;
-      v2 = 260;
-    }
-  }
-  *a2 = v2;
-  return v1;
-}
-
-
-__int64 sub_140003e3c(struct_27 *a1)
+__int64 sub_140003e3c(struct_30 *a1)
 {
   typedef struct {
     unsigned __int8 unknown_0[32];
@@ -1119,105 +955,27 @@ __int64 sub_140003e3c(struct_27 *a1)
   unsigned int v4;
   unsigned int v5;
   unsigned __int16 v6;
-  unsigned int v7;
-  unsigned __int16 v8;
-  int *v9;
-  unsigned __int16 v10;
-  unsigned int v11;
-  __int64 v12;
-  int v13;
-  unsigned int v14;
-  int v15;
+  unsigned __int16 v7;
+  int *v8;
+  unsigned __int16 v9;
+  int v10;
+  int v11;
+  unsigned int v12;
+  unsigned int v13;
+  int v14;
+  unsigned int v15;
   int v16;
-  unsigned int v17;
-  unsigned int v18;
-  unsigned int v19;
+  int v17;
+  __int64 v18;
+  unsigned __int8 *v19;
   unsigned int v20;
   unsigned int v21;
-  unsigned __int16 v22;
+  __int64 v22;
   __int64 v23;
-  unsigned __int8 *v24;
-  unsigned int v25;
-  unsigned int v26;
-  unsigned int v27;
-  int v28;
-  unsigned int v29;
-  unsigned int v30;
-  unsigned __int16 v31;
-  __int64 v32;
-  unsigned __int8 *v33;
-  unsigned int v34;
-  unsigned int v35;
-  int v36;
-  __int64 v37;
-  int v38;
-  unsigned int v39;
-  unsigned __int8 *v40;
-  unsigned int v41;
-  unsigned __int8 *v42;
-  __int64 v43;
-  unsigned int v44;
-  int v45;
-  int v46;
-  unsigned int v47;
-  __int64 v48;
-  unsigned __int8 v49;
-  unsigned int v50;
-  unsigned int v51;
-  unsigned __int16 v52;
-  __int64 v53;
-  unsigned int v54;
-  unsigned int v55;
-  unsigned int v56;
-  unsigned __int8 *v57;
-  unsigned int v58;
-  unsigned int v59;
-  unsigned int v60;
-  int v61;
-  unsigned int v62;
-  unsigned int v63;
-  unsigned __int16 v64;
-  __int64 v65;
-  unsigned __int8 *v66;
-  unsigned int v67;
-  unsigned int v68;
-  unsigned int v69;
-  unsigned int v70;
-  unsigned int v71;
-  unsigned __int8 *v72;
-  unsigned int v73;
-  unsigned int v74;
-  unsigned __int16 v75;
-  __int64 v76;
-  unsigned int v77;
-  unsigned int v78;
-  unsigned int v79;
-  int v80;
-  unsigned int v81;
-  unsigned int v82;
-  unsigned __int16 v83;
-  __int64 v84;
-  unsigned __int8 *v85;
-  unsigned int v86;
-  unsigned int v87;
-  unsigned int v88;
-  int v89;
-  unsigned int v90;
-  unsigned int v91;
-  unsigned __int16 v92;
-  __int64 v93;
-  unsigned __int8 *v94;
-  unsigned int v95;
-  unsigned int v96;
-  int v97;
-  unsigned int v98;
-  unsigned int v99;
-  unsigned int v100;
-  unsigned __int8 *v101;
-  unsigned int v102;
-  unsigned int v103;
-  unsigned __int16 v104;
-  __int64 v105;
+  unsigned int v24;
+  __int64 v25;
+  unsigned __int8 v26;
+  __int64 v27;
   LocalFrame frame;
 
   v1 = (__int64)&frame + 0xe0;
@@ -1270,578 +1028,174 @@ __int64 sub_140003e3c(struct_27 *a1)
     }
 LABEL_140003f40:
     if (dword_140009bd4 == 0) {
-      if (a1 == (struct_27 *)0x0) {
-        v8 = 0;
-        return v8 == 0;
+      if (a1 == (struct_30 *)0x0) {
+        v7 = 0;
+        return v7 == 0;
       }
       if (v6 == 0) {
         // never ran
-        v9 = (int *)((__int64)a1 + 0x40);
+        v8 = (int *)((__int64)a1 + 0x40);
       }
       else {
         // never ran
-        v9 = (int *)&a1->f_4;
+        v8 = (int *)&a1->f_4;
       }
-      v10 = frame.f_4c;
+      v9 = frame.f_4c;
       frame.f_30 = 0;
-      v11 = (unsigned int)*v9;
-      if (v5 >= v11) {
-        // never ran
-        if (v5 != v11) {
-          v12 = 0;
-          v13 = 0;
-          goto LABEL_140003f96;
-        }
-        v14 = (unsigned int)v9[1];
-        if (v4 >= v14) {
-          if (v4 == v14) {
-            v12 = 0;
-            v15 = 0;
-            goto LAB_140003f96_130;
-          }
-          v12 = 0;
-          v13 = 0;
-          goto LABEL_140003f96;
-        }
-      }
-      v12 = 0;
-      v16 = 0;
-      goto LAB_140003f96_248;
-LABEL_140003f96:
+      v10 = 0;
       while (true) {
-        v17 = (unsigned int)v9[v12 * 2 + 3];
-        if (v5 < v17) {
-          break;
-        }
-        if (v5 == v17) {
-          v18 = (unsigned int)v9[v12 * 2 + 4];
-          if (v4 < v18) {
-            break;
-          }
-          if (v4 == v18) {
-            if ((unsigned int)v9[v12 * 2 + 5] < v10) {
-              // never ran
-              if (v13 == 0) {
-                frame.f_30 = 1;
-                v19 = (unsigned int)v9[6];
-                if (v5 >= v19) {
-                  v12 = 3;
-                  v13 = 1;
-                  if (v5 != v19) {
-                    continue;
-                  }
-                  v20 = (unsigned int)v9[7];
-                  if (v4 >= v20) {
-                    v12 = 3;
-                    v13 = 1;
-                    if (v4 != v20) {
-                      continue;
-                    }
-                    v12 = 3;
-                    v15 = 1;
-                    goto LAB_140003f96_130;
-                  }
-                }
-                v12 = 3;
-                v16 = 1;
-                goto LAB_140003f96_248;
-              }
-              v21 = 1356;
-            }
-            else {
-              // never ran
-              if (a1->f_7c == 0) {
-                v22 = 0;
-                return v22 == 0;
-              }
-              v23 = sub_140002a88(a1, v1, v5,(int *)&frame.f_30);
-              if ((int)v23 != 0) {
-                v22 = 0;
-                return v22 == 0;
-              }
-              v13 = frame.f_30;
-              v21 = 1357;
-            }
-            v9 = part4_FUN_140003e3c(v21, v9, v13, a1,&v1);
-            v24 = part3_FUN_140003e3c(v9,&v25, a1);
-            if ((unsigned __int8)(byte_140009bd8[0] & 1) == 0 && *v24 != 0) {
-              v26 = part2_FUN_140003e3c(v26);
-              return part1_FUN_140003e3c(v24, v26, v25, v21);
-            }
-            frame.f_28 = 0;
-            frame.f_20 = 48;
-            sub_140004ed8(0,(unsigned __int64)v21,&byte_14000a558, v1,(int)*(__int64 *)((__int64)&frame + 0x20),(int)*(__int64 *)((__int64)&frame + 0x28));
-            v22 = (unsigned __int16)v21;
-            return v22 == 0;
-          }
-        }
-        if (v13 == 1) {
-          v27 = 1356;
-        }
-        else {
-          v28 = v13 + 1;
-          frame.f_30 = v28;
-          if (v28 < 2) {
-            v12 = (__int64)v28 * 3;
-            v29 = (unsigned int)v9[(__int64)(v13 + 1) * 6];
-            if (v5 >= v29) {
-              if (v5 != v29) {
-                v13++;
-                continue;
-              }
-              v30 = (unsigned int)v9[(__int64)(v13 + 1) * 6 + 1];
-              if (v4 >= v30) {
-                // never ran
-                if (v4 == v30) {
-                  v15 = v13 + 1;
-                  goto LAB_140003f96_130;
-                }
-                v13++;
-                continue;
-              }
-            }
-            v16 = v13 + 1;
-            goto LAB_140003f96_248;
-          }
-          if (a1->f_7c == 0) {
-            v31 = 0;
-            return v31 == 0;
-          }
-          v32 = sub_140002a88(a1, v1, v5,(int *)&frame.f_30);
-          if ((int)v32 != 0) {
-            v31 = 0;
-            return v31 == 0;
-          }
-          v13 = frame.f_30;
-          v27 = 1357;
-        }
-        v9 = part4_FUN_140003e3c(v27, v9, v13, a1,&v1);
-        v33 = part5_FUN_140003e3c(v9,&v34, a1);
-        if ((unsigned __int8)(byte_140009bd8[0] & 1) == 0 && *v33 != 0) {
-          v35 = part2_FUN_140003e3c(v35);
-          return part1_FUN_140003e3c(v33, v35, v34, v27);
-        }
-        frame.f_28 = 0;
-        frame.f_20 = 48;
-        sub_140004ed8(0,(unsigned __int64)v27,&byte_14000a558, v1,(int)*(__int64 *)((__int64)&frame + 0x20),(int)*(__int64 *)((__int64)&frame + 0x28));
-        v31 = (unsigned __int16)v27;
-        return v31 == 0;
-      }
-      if (a1->f_7c == 0) {
-        v36 = 0;
-      }
-      else {
-        // never ran
-        v37 = sub_140002a88(a1, v1, v5,(int *)&frame.f_30);
-        if ((int)v37 == 0) {
-          v38 = frame.f_30;
-          v39 = (unsigned int)a1->f_80;
-          if ((__int64)v38 * 60 + (__int64)a1 + (unsigned __int64)v39 == -132) {
-            v40 = (_BYTE *)0x0;
-            v41 = 0;
-          }
-          else {
-            v42 = (_BYTE *)((__int64)v38 * 60 + (__int64)a1 + (unsigned __int64)v39);
-            v43 = *(_DWORD *)(v42 + 184);
-            v40 = (_BYTE *)&a1->f_84[v43];
-            v44 = *(_DWORD *)(v42 + 180);
-            v45 = (int)v44 & 1;
-            if (v45 == 0) {
-              v46 = (int)v44 & 2;
-              v41 = -(unsigned int)(v46 != 0) & 0x101;
-            }
-            else {
-              v41 = 260;
-            }
-          }
-          if ((unsigned __int8)(byte_140009bd8[0] & 1) == 0 && *v40 != 0) {
-            v47 = part2_FUN_140003e3c(v47);
-            v48 = MessageBoxA(0, v40,&byte_14000a558,(unsigned __int64)(v47 | v41 | 0x30));
-            if ((v41 & 4) == 0) {
-              if ((v41 & 1) == 0) {
-                v36 = 1357;
-                return v36 == 0;
-              }
-              v49 = (int)v48 == 1;
-            }
-            else {
-              v49 = (int)v48 == 6;
-            }
-            if (v49 == 0) {
-              v36 = 1357;
-              return v36 == 0;
-            }
-            v36 = 0;
-            return v36 == 0;
-          }
-          frame.f_28 = 0;
-          frame.f_20 = 48;
-          sub_140004ed8(0, 1357,&byte_14000a558, v1,(int)*(__int64 *)((__int64)&frame + 0x20),(int)*(__int64 *)((__int64)&frame + 0x28));
-          v36 = 1357;
-        }
-        else {
-          v36 = 0;
-        }
-      }
-      return v36 == 0;
-LAB_140003f96_130:
-      while (true) {
-        v50 = (unsigned int)v9[v12 * 2 + 3];
-        if (v5 >= v50) {
-          if (v5 == v50) {
-            v51 = (unsigned int)v9[v12 * 2 + 4];
-            if (v4 < v51) {
-              goto LABEL_140003f9d;
-            }
-            if (v4 == v51) {
-              if (v10 >= (unsigned int)v9[v12 * 2 + 2]) {
-                // never ran
-                if ((unsigned int)v9[v12 * 2 + 5] >= v10) {
-                  if (a1->f_7c == 0) {
-                    v52 = 0;
-                    return v52 == 0;
-                  }
-                  v53 = sub_140002a88(a1, v1, v5,(int *)&frame.f_30);
-                  if ((int)v53 == 0) {
-                    v15 = frame.f_30;
-                    v54 = 1357;
-                    goto LAB_140003ffe_207;
-                  }
-                  v52 = 0;
-                  return v52 == 0;
-                }
-              }
-              if (v15 == 0) {
-                // never ran
-                frame.f_30 = 1;
-                v55 = (unsigned int)v9[6];
-                if (v5 >= v55) {
-                  if (v5 != v55) {
-                    v12 = 3;
-                    v13 = 1;
-                    goto LABEL_140003f96;
-                  }
-                  v56 = (unsigned int)v9[7];
-                  if (v4 >= v56) {
-                    v12 = 3;
-                    v15 = 1;
-                    if (v4 == v56) {
-                      continue;
-                    }
-                    v12 = 3;
-                    v13 = 1;
-                    goto LABEL_140003f96;
-                  }
-                }
-                v12 = 3;
-                v16 = 1;
-                goto LAB_140003f96_248;
-              }
-              v54 = 1356;
-LAB_140003ffe_207:
-              v9 = part4_FUN_140003e3c(v54, v9, v15, a1,&v1);
-              v57 = part5_FUN_140003e3c(v9,&v58, a1);
-              if ((unsigned __int8)(byte_140009bd8[0] & 1) == 0 && *v57 != 0) {
-                v59 = part2_FUN_140003e3c(v59);
-                return part1_FUN_140003e3c(v57, v59, v58, v54);
-              }
-              frame.f_28 = 0;
-              frame.f_20 = 48;
-              sub_140004ed8(0,(unsigned __int64)v54,&byte_14000a558, v1,(int)*(__int64 *)((__int64)&frame + 0x20),(int)*(__int64 *)((__int64)&frame + 0x28));
-              v52 = (unsigned __int16)v54;
-              return v52 == 0;
-            }
-          }
-          if (v15 == 1) {
-            v60 = 1356;
-          }
-          else {
-            v61 = v15 + 1;
-            frame.f_30 = v61;
-            if (v61 < 2) {
-              v12 = (__int64)v61 * 3;
-              v62 = (unsigned int)v9[(__int64)(v15 + 1) * 6];
-              if (v5 >= v62) {
-                if (v5 != v62) {
-                  v13 = v15 + 1;
-                  goto LABEL_140003f96;
-                }
-                v63 = (unsigned int)v9[(__int64)(v15 + 1) * 6 + 1];
-                if (v4 >= v63) {
-                  // never ran
-                  if (v4 == v63) {
-                    v15++;
-                    continue;
-                  }
-                  v13 = v15 + 1;
-                  goto LABEL_140003f96;
-                }
-              }
-              v16 = v15 + 1;
-              goto LAB_140003f96_248;
-            }
-            if (a1->f_7c == 0) {
-              v64 = 0;
-              return v64 == 0;
-            }
-            v65 = sub_140002a88(a1, v1, v5,(int *)&frame.f_30);
-            if ((int)v65 != 0) {
-              v64 = 0;
-              return v64 == 0;
-            }
-            v15 = frame.f_30;
-            v60 = 1357;
-          }
-          v9 = part4_FUN_140003e3c(v60, v9, v15, a1,&v1);
-          v66 = part3_FUN_140003e3c(v9,&v67, a1);
-          if ((unsigned __int8)(byte_140009bd8[0] & 1) == 0 && *v66 != 0) {
-            v68 = part2_FUN_140003e3c(v68);
-            return part1_FUN_140003e3c(v66, v68, v67, v60);
-          }
-          frame.f_28 = 0;
-          frame.f_20 = 48;
-          sub_140004ed8(0,(unsigned __int64)v60,&byte_14000a558, v1,(int)*(__int64 *)((__int64)&frame + 0x20),(int)*(__int64 *)((__int64)&frame + 0x28));
-          v64 = (unsigned __int16)v60;
-          return v64 == 0;
-        }
-LABEL_140003f9d:
-        if (v10 >= (unsigned int)v9[v12 * 2 + 2]) {
-          break;
-        }
-        if (v15 == 0) {
+        if (v5 >= (unsigned int)v8[(__int64)v10 * 6]) {
           // never ran
-          frame.f_30 = 1;
-          v69 = (unsigned int)v9[6];
-          if (v5 >= v69) {
-            if (v5 != v69) {
-              v12 = 3;
-              v13 = 1;
-              goto LABEL_140003f96;
-            }
-            v70 = (unsigned int)v9[7];
-            if (v4 >= v70) {
-              v12 = 3;
-              v15 = 1;
-              if (v4 == v70) {
-                continue;
+          if (v5 != v8[(__int64)v10 * 6]) {
+            v11 = 1;
+            goto LABEL_140003f96;
+          }
+          v12 = (unsigned int)v8[(__int64)v10 * 6 + 1];
+          if (v4 >= v12) {
+            v11 = (unsigned int)(v4 != v12);
+            goto LABEL_140003f96;
+          }
+        }
+        v11 = -1;
+LABEL_140003f96:
+        v13 = (unsigned int)v8[(__int64)v10 * 6 + 3];
+        if (v5 >= v13) {
+          // never ran
+          if (v5 != v13) {
+            v14 = 1;
+            goto LABEL_140003fb4;
+          }
+          v15 = (unsigned int)v8[(__int64)v10 * 6 + 4];
+          if (v4 >= v15) {
+            v14 = (unsigned int)(v4 != v15);
+            goto LABEL_140003fb4;
+          }
+        }
+        v14 = -1;
+LABEL_140003fb4:
+        if (v11 >= 0 && v14 < 1) {
+          if (v11 == 0) {
+            if (v14 != 0) {
+              if (v9 >= (unsigned int)v8[(__int64)v10 * 6 + 2]) {
+                break;
               }
-              v12 = 3;
-              v13 = 1;
-              goto LABEL_140003f96;
+              goto LABEL_140003ff5;
+            }
+            if (v9 < (unsigned int)v8[(__int64)v10 * 6 + 2]) {
+              goto LABEL_140003ff5;
             }
           }
-          v12 = 3;
-          v16 = 1;
-          goto LAB_140003f96_248;
+          else if (v14 != 0) {
+            goto LABEL_140004065;
+          }
+          if ((unsigned int)v8[(__int64)v10 * 6 + 5] >= v9) {
+            goto LABEL_140004065;
+          }
+LABEL_140003ff5:
+          if (v10 == 0) {
+            goto LABEL_140004056;
+          }
         }
-        v71 = 1356;
-LABEL_140003ffe:
-        v9 = part4_FUN_140003e3c(v71, v9, v15, a1,&v1);
-        v72 = part5_FUN_140003e3c(v9,&v73, a1);
-        if ((unsigned __int8)(byte_140009bd8[0] & 1) == 0 && *v72 != 0) {
-          v74 = part2_FUN_140003e3c(v74);
-          return part1_FUN_140003e3c(v72, v74, v73, v71);
+        else if (v10 != 1) {
+          goto LABEL_140004056;
         }
-        frame.f_28 = 0;
-        frame.f_20 = 48;
-        sub_140004ed8(0,(unsigned __int64)v71,&byte_14000a558, v1,(int)*(__int64 *)((__int64)&frame + 0x20),(int)*(__int64 *)((__int64)&frame + 0x28));
-        v75 = (unsigned __int16)v71;
-        return v75 == 0;
-      }
-      if (a1->f_7c == 0) {
-        v75 = 0;
-        return v75 == 0;
-      }
-      v76 = sub_140002a88(a1, v1, v5,(int *)&frame.f_30);
-      if ((int)v76 == 0) {
-        // never ran
-        v15 = frame.f_30;
-        v71 = 1357;
+        v16 = 1356;
         goto LABEL_140003ffe;
-      }
-      v75 = 0;
-      return v75 == 0;
-LAB_140003f96_248:
-      while (true) {
-        v77 = (unsigned int)v9[v12 * 2 + 3];
-        if (v5 >= v77) {
-          if (v5 == v77) {
-            v78 = (unsigned int)v9[v12 * 2 + 4];
-            if (v4 < v78) {
-              goto LAB_140003f9d_253;
-            }
-            if (v4 == v78) {
-              if (v16 == 1) {
-                v79 = 1356;
-              }
-              else {
-                v80 = v16 + 1;
-                frame.f_30 = v80;
-                if (v80 < 2) {
-                  v12 = (__int64)v80 * 3;
-                  v81 = (unsigned int)v9[(__int64)(v16 + 1) * 6];
-                  if (v5 >= v81) {
-                    // never ran
-                    if (v5 != v81) {
-                      v13 = v16 + 1;
-                      goto LABEL_140003f96;
-                    }
-                    v82 = (unsigned int)v9[(__int64)(v16 + 1) * 6 + 1];
-                    if (v4 >= v82) {
-                      if (v4 == v82) {
-                        v15 = v16 + 1;
-                        goto LAB_140003f96_130;
-                      }
-                      v13 = v16 + 1;
-                      goto LABEL_140003f96;
-                    }
-                  }
-                  v16++;
-                  continue;
-                }
-                if (a1->f_7c == 0) {
-                  v83 = 0;
-                  return v83 == 0;
-                }
-                v84 = sub_140002a88(a1, v1, v5,(int *)&frame.f_30);
-                if ((int)v84 != 0) {
-                  v83 = 0;
-                  return v83 == 0;
-                }
-                v16 = frame.f_30;
-                v79 = 1357;
-              }
-              v9 = part4_FUN_140003e3c(v79, v9, v16, a1,&v1);
-              v85 = part3_FUN_140003e3c(v9,&v86, a1);
-              if ((unsigned __int8)(byte_140009bd8[0] & 1) == 0 && *v85 != 0) {
-                v87 = part2_FUN_140003e3c(v87);
-                return part1_FUN_140003e3c(v85, v87, v86, v79);
-              }
-              frame.f_28 = 0;
-              frame.f_20 = 48;
-              sub_140004ed8(0,(unsigned __int64)v79,&byte_14000a558, v1,(int)*(__int64 *)((__int64)&frame + 0x20),(int)*(__int64 *)((__int64)&frame + 0x28));
-              v83 = (unsigned __int16)v79;
-              return v83 == 0;
-            }
-          }
-          if (v16 == 1) {
-            v88 = 1356;
-          }
-          else {
-            v89 = v16 + 1;
-            frame.f_30 = v89;
-            if (v89 < 2) {
-              v12 = (__int64)v89 * 3;
-              v90 = (unsigned int)v9[(__int64)(v16 + 1) * 6];
-              if (v5 >= v90) {
-                if (v5 != v90) {
-                  v13 = v16 + 1;
-                  goto LABEL_140003f96;
-                }
-                v91 = (unsigned int)v9[(__int64)(v16 + 1) * 6 + 1];
-                if (v4 >= v91) {
-                  // never ran
-                  if (v4 == v91) {
-                    v15 = v16 + 1;
-                    goto LAB_140003f96_130;
-                  }
-                  v13 = v16 + 1;
-                  goto LABEL_140003f96;
-                }
-              }
-              v16++;
-              continue;
-            }
-            if (a1->f_7c == 0) {
-              v92 = 0;
-              return v92 == 0;
-            }
-            v93 = sub_140002a88(a1, v1, v5,(int *)&frame.f_30);
-            if ((int)v93 != 0) {
-              v92 = 0;
-              return v92 == 0;
-            }
-            v16 = frame.f_30;
-            v88 = 1357;
-          }
-          v9 = part4_FUN_140003e3c(v88, v9, v16, a1,&v1);
-          v94 = part3_FUN_140003e3c(v9,&v95, a1);
-          if ((unsigned __int8)(byte_140009bd8[0] & 1) == 0 && *v94 != 0) {
-            v96 = part2_FUN_140003e3c(v96);
-            return part1_FUN_140003e3c(v94, v96, v95, v88);
-          }
-          frame.f_28 = 0;
-          frame.f_20 = 48;
-          sub_140004ed8(0,(unsigned __int64)v88,&byte_14000a558, v1,(int)*(__int64 *)((__int64)&frame + 0x20),(int)*(__int64 *)((__int64)&frame + 0x28));
-          v92 = (unsigned __int16)v88;
-          return v92 == 0;
-        }
-LAB_140003f9d_253:
-        if (v16 != 1) {
-          v97 = v16 + 1;
-          frame.f_30 = v97;
-          if (v97 >= 2) {
-            break;
-          }
-          v12 = (__int64)v97 * 3;
-          v98 = (unsigned int)v9[(__int64)(v16 + 1) * 6];
-          if (v5 >= v98) {
-            if (v5 != v98) {
-              v13 = v16 + 1;
-              goto LABEL_140003f96;
-            }
-            v99 = (unsigned int)v9[(__int64)(v16 + 1) * 6 + 1];
-            if (v4 >= v99) {
-              // never ran
-              if (v4 == v99) {
-                v15 = v16 + 1;
-                goto LAB_140003f96_130;
-              }
-              v13 = v16 + 1;
-              goto LABEL_140003f96;
-            }
-          }
-          v16++;
+LABEL_140004056:
+        v17 = v10 + 1;
+        frame.f_30 = v17;
+        if (v17 < 2) {
+          // never ran
+          v10++;
           continue;
         }
-        v100 = 1356;
-LAB_140003ffe_270:
-        v9 = part4_FUN_140003e3c(v100, v9, v16, a1,&v1);
-        v101 = part3_FUN_140003e3c(v9,&v102, a1);
-        if ((unsigned __int8)(byte_140009bd8[0] & 1) == 0 && *v101 != 0) {
-          v103 = part2_FUN_140003e3c(v103);
-          return part1_FUN_140003e3c(v101, v103, v102, v100);
+LABEL_140004065:
+        if (a1->f_7c == 0) {
+          v7 = 0;
+          return v7 == 0;
+        }
+        v18 = sub_140002a88(a1, v1, v5,(int *)&frame.f_30);
+        if ((int)v18 != 0) {
+          v7 = 0;
+          return v7 == 0;
+        }
+        v10 = frame.f_30;
+        v16 = 1357;
+LABEL_140003ffe:
+        if (v16 == 1357) {
+          // never ran
+          v8 = (int *)((__int64)v10 * 60 + (__int64)a1 + (unsigned __int64)(unsigned int)a1->f_80 + 132);
+        }
+        else {
+          v1 = 0;
+        }
+        if (v8 == (int *)0x0) {
+          v19 = (_BYTE *)0x0;
+          v20 = 0;
+        }
+        else {
+          // never ran
+          v19 = (_BYTE *)&a1->f_84[(unsigned __int64)(unsigned int)v8[13]];
+          v21 = (unsigned int)v8[12];
+          if ((v21 & 1) == 0) {
+            v20 = -(unsigned int)((v21 & 2) != 0) & 0x101;
+          }
+          else {
+            v20 = 260;
+          }
+        }
+        if ((unsigned __int8)(byte_140009bd8[0] & 1) == 0 && *v19 != 0) {
+          MessageBeep(0);
+          v22 = sub_140007c4c();
+          if ((int)v22 != 0) {
+            // never ran
+            v23 = sub_140007b88();
+            if ((int)v23 != 0) {
+              v24 = 0x180000;
+              goto LABEL_1400040d6;
+            }
+          }
+          v24 = 0;
+LABEL_1400040d6:
+          v25 = MessageBoxA(0, v19,&byte_14000a558,(unsigned __int64)(v24 | v20 | 0x30));
+          if ((v20 & 4) == 0) {
+            if ((v20 & 1) == 0) {
+              v7 = (unsigned __int16)v16;
+              return v7 == 0;
+            }
+            v26 = (int)v25 == 1;
+          }
+          else {
+            // never ran
+            v26 = (int)v25 == 6;
+          }
+          if (v26 == 0) {
+            v7 = (unsigned __int16)v16;
+            return v7 == 0;
+          }
+          v7 = 0;
+          return v7 == 0;
         }
         frame.f_28 = 0;
         frame.f_20 = 48;
-        sub_140004ed8(0,(unsigned __int64)v100,&byte_14000a558, v1,(int)*(__int64 *)((__int64)&frame + 0x20),(int)*(__int64 *)((__int64)&frame + 0x28));
-        v104 = (unsigned __int16)v100;
-        return v104 == 0;
+        v27 = (__int64)&byte_14000a558;
+        v7 = (unsigned __int16)v16;
+        sub_140004ed8(0,(unsigned __int64)v7, v27, v1,(int)*(__int64 *)((__int64)&frame + 0x20),(int)*(__int64 *)((__int64)&frame + 0x28));
+        return v7 == 0;
       }
-      if (a1->f_7c == 0) {
-        v104 = 0;
-        return v104 == 0;
-      }
-      v105 = sub_140002a88(a1, v1, v5,(int *)&frame.f_30);
-      if ((int)v105 == 0) {
-        // never ran
-        v16 = frame.f_30;
-        v100 = 1357;
-        goto LAB_140003ffe_270;
-      }
-      v104 = 0;
-      return v104 == 0;
+      goto LABEL_140004065;
     }
-    v8 = 0;
-    return v8 == 0;
+    v7 = 0;
+    return v7 == 0;
   }
   v7 = 1204;
 LABEL_140003eb8:
   frame.f_28 = 0;
   frame.f_20 = 16;
-  sub_140004ed8(0,(unsigned __int64)v7, 0, 0,(int)*(__int64 *)((__int64)&frame + 0x20),(int)*(__int64 *)((__int64)&frame + 0x28));
-  v8 = (unsigned __int16)v7;
-  return v8 == 0;
+  v27 = 0;
+  v1 = 0;
+  sub_140004ed8(0,(unsigned __int64)v7, v27, v1,(int)*(__int64 *)((__int64)&frame + 0x20),(int)*(__int64 *)((__int64)&frame + 0x28));
+  return v7 == 0;
 }
 
 // function at 0x4160, read from the machine it runs on
@@ -2203,7 +1557,7 @@ LABEL_140008007:
   }
   if (qword_140009b78[0] != 0) {
     // never ran; an exception raised here is caught by this function, and what it does then is not written
-    v8 = (__int64)sub_1400087e0(&qword_140009b78);
+    v8 = (__int64)_IsNonwritableInCurrentImage(&qword_140009b78);
     if ((int)v8 != 0) {
       // an exception raised here is caught by this function, and what it does then is not written
       (*(code *)qword_140009b78[0])(0, 2, 0);
@@ -2254,22 +1608,6 @@ LABEL_1400080f1:
   goto LABEL_140008089;
 }
 
-// function at 0x8180, read from the machine it runs on
-
-__int64 sub_140008180(__int64 a1)
-{
-  __int64 v1;
-
-  if (a1 == qword_140009000) {
-    v1 = (__int64)((unsigned __int64)a1 << 16 | (unsigned __int64)a1 >> 48);
-    if ((unsigned __int16)v1 == 0) {
-      return 0;
-    }
-    a1 = (unsigned __int64)v1 << 48 | (unsigned __int64)v1 >> 16;
-  }
-  return sub_1400081e0(a1);
-}
-
 // function at 0x85cc, read from the machine it runs on
 
 __int64 sub_1400085cc(void *a1, unsigned __int64 a2, void *a3, unsigned __int64 a4)
@@ -2302,15 +1640,6 @@ __int64 sub_1400085cc(void *a1, unsigned __int64 a2, void *a3, unsigned __int64 
     sub_140008464();
     return (unsigned __int8)v2;
   }
-  return 0;
-}
-
-// function at 0x86ac, read from the machine it runs on
-
-__int64 sub_1400086ac(void)
-{
-
-  SetUnhandledExceptionFilter(sub_14000866c);
   return 0;
 }
 
@@ -2642,7 +1971,7 @@ __int64 sub_1400016c0(void)
   __int64 v4;
   __int64 v5;
   __int64 v6;
-  struct_5 *v7;
+  struct_8 *v7;
   __int64 v8;
   __int64 v9;
   unsigned int v10;
@@ -2671,8 +2000,8 @@ __int64 sub_1400016c0(void)
     if ((int)v5 == 0) {
       v6 = GetLastError();
       if ((int)v6 == 122) {
-        v7 = (struct_5 *)LocalAlloc(0,(unsigned __int64)(unsigned int)frame.f_64);
-        if (v7 != (struct_5 *)0x0) {
+        v7 = (struct_8 *)LocalAlloc(0,(unsigned __int64)(unsigned int)frame.f_64);
+        if (v7 != (struct_8 *)0x0) {
           frame.f_20 = (__int64)&frame + 0x64;
           v8 = GetTokenInformation(frame.f_68, 2, v7,(unsigned __int64)(unsigned int)frame.f_64,(int *)&frame.f_64);
           if ((int)v8 != 0) {
@@ -3229,7 +2558,7 @@ __int64 sub_140002760(int a1, unsigned int a2, unsigned int a3, _QWORD a4)
 // UNRECOVERED
 // function at 0x2a88, read from the machine it runs on
 
-__int64 sub_140002a88(struct_27 *a1, __int64 a2, int a3, _QWORD a4)
+__int64 sub_140002a88(struct_30 *a1, __int64 a2, int a3, _QWORD a4)
 {
   __int64 *v1;
   int *v2;
@@ -3246,7 +2575,7 @@ __int64 sub_140002a88(struct_27 *a1, __int64 a2, int a3, _QWORD a4)
   __int64 v13;
   __int64 v14;
   __int64 v15;
-  struct_19 *v16;
+  struct_22 *v16;
   unsigned int v17;
   unsigned int v18;
   unsigned __int8 *v19;
@@ -3414,7 +2743,7 @@ LABEL_140002dc7:
 }
 
 
-__int64 sub_140002c90(struct_21 *a1, unsigned __int8 *a2, unsigned __int8 *a3)
+__int64 sub_140002c90(struct_24 *a1, unsigned __int8 *a2, unsigned __int8 *a3)
 {
   __int64 v1;
   __int64 v2;
@@ -3461,7 +2790,7 @@ __int64 sub_140002c90(struct_21 *a1, unsigned __int8 *a2, unsigned __int8 *a3)
         a3[1] = a1->f_1;
       }
       if (a1->f_0 == '#') {
-        a1 = (struct_21 *)CharNextA(a1);
+        a1 = (struct_24 *)CharNextA(a1);
         v6 = CharUpperA((__int64)a1->f_0);
         if ((unsigned __int8)v6 == 'D') {
           sub_140007a48((__int64)var_158 + 0x20);
@@ -3535,7 +2864,7 @@ __int64 sub_140002c90(struct_21 *a1, unsigned __int8 *a2, unsigned __int8 *a3)
 LABEL_140002e7f:
       a3 = (_BYTE *)CharNextA(a3);
 LABEL_140002e8b:
-      a1 = (struct_21 *)CharNextA(a1);
+      a1 = (struct_24 *)CharNextA(a1);
     }
   }
   *a3 = 0;
@@ -3831,7 +3160,7 @@ __int64 sub_140004bb0(_QWORD a1)
   __int64 v9;
   unsigned __int8 *v10;
   unsigned __int8 v11;
-  struct_30 var_68;
+  struct_33 var_68;
 
   v1 = LoadLibraryA(&byte_1400091c0);
   if (v1 == 0) {
@@ -4465,7 +3794,7 @@ __int64 sub_140007558(_QWORD a1)
   unsigned int v1;
   __int64 v2;
   __int64 v3;
-  struct_40 *v4;
+  struct_43 *v4;
   __int64 v5;
   __int64 v6;
   __int64 var_48 [9];
@@ -4481,8 +3810,8 @@ __int64 sub_140007558(_QWORD a1)
       break;
     }
     v3 = LoadResource(0, v2);
-    v4 = (struct_40 *)LockResource(v3);
-    if (v4 == (struct_40 *)0x0) {
+    v4 = (struct_43 *)LockResource(v3);
+    if (v4 == (struct_43 *)0x0) {
       dword_14000ae5c = -0x7ff8f8ec;
       return 0;
     }
@@ -4638,7 +3967,7 @@ __int64 sub_140007b88(void)
 {
   unsigned int v1;
   __int64 v2;
-  struct_43 var_18;
+  struct_46 var_18;
 
   v1 = dword_1400091f8;
   v2 = (*(__int64 *)&qword_14000a528);
@@ -4763,47 +4092,6 @@ __int64 sub_1400081a4(_QWORD a1)
   return TerminateProcess(v1, 0xc0000409LL);
 }
 
-// function at 0x81e0, read from the machine it runs on
-
-__int64 sub_1400081e0(_QWORD a1)
-{
-  __int64 v1;
-  __int64 v2;
-  __int64 *v3;
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-  __int64 var_38 [7];
-
-  RtlCaptureContext(&byte_1400092d0);
-  v1 = qword_1400093c8;
-  v2 = RtlLookupFunctionEntry(v1, var_38, 0);
-  if (v2 == 0) {
-    // never ran
-    v3 = (__int64 *)off_140009368;
-    qword_1400093c8 = *v3;
-    off_140009368 = (void *)((__int64)v3 + 8);
-  }
-  else {
-    // never ran
-    v4 = var_38[0];
-    RtlVirtualUnwind(0, v4, v1, v2,&byte_1400092d0,(__int64)var_38 + 0x10, var_38 + 1, 0LL, v2, v1, v4, var_38[1]);
-  }
-  qword_140009240 = qword_1400093c8;
-  qword_140009350 = a1;
-  dword_140009230 = -0x3ffffbf7;
-  dword_140009234 = 1;
-  dword_140009248 = 3;
-  qword_140009250 = 2;
-  v5 = qword_140009000;
-  qword_140009258 = v5;
-  v6 = qword_140009008;
-  qword_140009260 = v6;
-  var_38[3] = v5;
-  var_38[4] = v6;
-  return sub_1400081a4(sub_140001078);
-}
-
 // function at 0x8358, read from the machine it runs on
 
 __int64 sub_140008358(void)
@@ -4811,7 +4099,6 @@ __int64 sub_140008358(void)
   __int64 v1;
   __int64 v2;
   __int64 *v3;
-  __int64 v4;
   __int64 var_28 [5];
 
   RtlCaptureContext(&byte_1400092d0);
@@ -4825,8 +4112,7 @@ __int64 sub_140008358(void)
   }
   else {
     // never ran
-    v4 = var_28[0];
-    RtlVirtualUnwind(0, v4, v1, v2,&byte_1400092d0,(__int64)var_28 + 0x10, var_28 + 1, 0LL, v2, v1, v4, var_28[1]);
+    RtlVirtualUnwind(0, var_28[0], v1, v2,&byte_1400092d0,(__int64)var_28 + 0x10,(__int64)var_28 + 8, 0LL, v2);
   }
   qword_140009240 = qword_1400093c8;
   dword_140009230 = -0x3ffffbf7;
@@ -4851,119 +4137,29 @@ __int64 sub_140008470(void)
   __int64 v1;
   __int64 v2;
   __int64 v3;
-  void *var_548 [169];
+  __int64 var_548 [169];
 
-  var_548[166] = (void *)(qword_140009000 ^ (__int64)var_548);
+  var_548[166] = qword_140009000 ^ (__int64)var_548;
   RtlCaptureContext((__int64)var_548 + 0x60);
-  v1 = (__int64)var_548[43];
-  v2 = RtlLookupFunctionEntry(v1,(__int64 *)(var_548 + 8), 0, 0, var_548[4], var_548[5], var_548[6], var_548[7]);
+  v1 = var_548[43];
+  v2 = RtlLookupFunctionEntry(v1, var_548 + 8, 0);
   if (v2 == 0) {
     // never ran
-    var_548[31] = (void *)((__int64)var_548 + 0x548);
+    var_548[31] = (__int64)var_548 + 0x548;
   }
   else {
     // never ran
-    var_548[7] = (void *)0x0;
-    v3 = (__int64)var_548[8];
-    var_548[6] = (void *)((__int64)var_548 + 0x48);
-    var_548[5] = (void *)((__int64)var_548 + 0x50);
-    var_548[4] = (void *)((__int64)var_548 + 0x60);
-    RtlVirtualUnwind(0, v3, v1, v2,(__int64)var_548 + 0x60,(__int64 *)(var_548 + 10),(__int64 *)(var_548 + 9), 0LL, v3, var_548[9], var_548[10], var_548[11]);
+    var_548[7] = 0;
+    v3 = var_548[8];
+    var_548[6] = (__int64)var_548 + 0x48;
+    var_548[5] = (__int64)var_548 + 0x50;
+    var_548[4] = (__int64)var_548 + 0x60;
+    RtlVirtualUnwind(0, v3, v1, v2,(__int64)var_548 + 0x60,(__int64)var_548 + 0x50,(__int64)var_548 + 0x48, 0LL, v3);
   }
   return OutputDebugStringA(sub_140001088);
 }
 
-// function at 0x866c, read from the machine it runs on
-
-__int64 sub_14000866c(void **a1)
-{
-  struct_49 *v1;
-  unsigned int v2;
-
-  v1 = *a1;
-  if (v1->f_0 != -0x1f928c9d) {
-    return 0;
-  }
-  if (v1->f_18 != 4) {
-    return 0;
-  }
-  v2 = (unsigned int)v1->f_20;
-  if ((v2 < 0x19930520 || v2 > 0x19930522) && v2 != 0x1994000) {
-    return 0;
-  }
-  _terminate__YAXXZ();
-  __debugbreak();
-}
-
-// function at 0x8790, read from the machine it runs on
-
-__int64 sub_140008790(struct_52 *a1, unsigned __int64 a2)
-{
-  unsigned __int8 *v1;
-  unsigned __int16 v2;
-  unsigned __int8 *v3;
-  int *v4;
-  unsigned int v5;
-
-  v1 = (_BYTE *)(a1->f_3c + (__int64)a1);
-  v2 = *(_WORD *)(v1 + 6);
-  v3 = v1 + (unsigned __int64)*(_WORD *)(v1 + 20);
-  if (v2 != 0) {
-    // never ran
-    v4 = (int *)(v3 + 24);
-    v5 = 0;
-    while (true) {
-      if (a2 >= (unsigned int)v4[3] && a2 < (unsigned __int64)((unsigned int)v4[2] + (unsigned int)v4[3])) {
-        return (__int64)v4;
-      }
-      if (v5 + 1 >= (unsigned int)v2) {
-        break;
-      }
-      v4 += 10;
-      v5++;
-    }
-  }
-  return 0;
-}
-
-// function at 0x87e0, read from the machine it runs on
-
-struct_53 * sub_1400087e0(__int64 a1)
-{
-  __int64 v1;
-  struct_53 *v2;
-
-  // it catches exceptions: what it does then (its __except or catch) is NOT written
-  // an exception raised here is caught by this function, and what it does then is not written
-  v1 = sub_140008840(0x140000000LL);
-  if ((int)v1 == 0) {
-    return (struct_53 *)v1;
-  }
-  // an exception raised here is caught by this function, and what it does then is not written
-  v2 = sub_140008790(0x140000000LL, a1 - 0x140000000LL);
-  if (v2 == (struct_53 *)0x0) {
-    return v2;
-  }
-  return (struct_53 *)(unsigned __int64)(v2->f_24 > -1);
-}
-
-// function at 0x8840, read from the machine it runs on
-
-__int64 sub_140008840(struct_54 *a1)
-{
-  int v1;
-
-  if (a1->f_0 != 23117) {
-    return 0;
-  }
-  v1 = a1->f_3c;
-  if (*(int *)(v1 + (__int64)a1) == 17744) {
-    return *(_WORD *)(v1 + (__int64)a1 + 24) == 523;
-  }
-  return 0;
-}
-
-// machine code of C1.exe: 66 written of 76
+// machine code of C1.exe, besides 3 functions of libraries: 59 written of 69
 //   not written: sub_6f14: it depends on where its stack is
 //   not written: sub_7df4: it reads at a place no argument leads to, at 0x7dfd; it came back in the run, and never does here
 //   not written: sub_19f4: it depends on where its stack is

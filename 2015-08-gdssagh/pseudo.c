@@ -32,8 +32,6 @@ int __cdecl sub_401000(int a1)
   return ExitProcess(a1);
 }
 
-// 0xccdac is the import ExitProcess
-
 // machine code of gdssagh.exe: 1 written of 2
 //   not written: sub_ccdac (ExitProcess): only jumps to the import ExitProcess
 // other modules where code ran: 0 written of 5

@@ -1,63 +1,45 @@
+#define _free_base _free_base_of_headers
 #include <intrin.h>
 #include <stdarg.h>
 #include <stdbool.h>
 #include <stdint.h>
 
+#undef _free_base
 typedef uint8_t _BYTE;
 typedef uint16_t _WORD;
 typedef uint32_t _DWORD;
 typedef uint64_t _QWORD;
 typedef uint64_t code(); // a function reached through an address: what it takes is not known
 
-typedef struct struct_3 struct_3;
-typedef struct struct_4 struct_4;
-typedef struct struct_5 struct_5;
-typedef struct struct_6 struct_6;
-typedef struct struct_7 struct_7;
-typedef struct struct_8 struct_8;
-typedef struct struct_9 struct_9;
-typedef struct struct_10 struct_10;
-typedef struct struct_11 struct_11;
 typedef struct struct_12 struct_12;
 typedef struct struct_13 struct_13;
+typedef struct struct_14 struct_14;
+typedef struct struct_15 struct_15;
 typedef struct struct_16 struct_16;
+typedef struct struct_17 struct_17;
 typedef struct struct_18 struct_18;
+typedef struct struct_19 struct_19;
 typedef struct struct_20 struct_20;
 typedef struct struct_21 struct_21;
-typedef struct struct_22 struct_22;
-typedef struct struct_23 struct_23;
 typedef struct struct_24 struct_24;
-typedef struct struct_25 struct_25;
 typedef struct struct_26 struct_26;
 typedef struct struct_27 struct_27;
+typedef struct struct_28 struct_28;
 typedef struct struct_29 struct_29;
-typedef struct struct_31 struct_31;
 typedef struct struct_32 struct_32;
-typedef struct struct_33 struct_33;
-typedef struct struct_35 struct_35;
-typedef struct struct_36 struct_36;
-typedef struct struct_40 struct_40;
-typedef struct struct_42 struct_42;
-typedef struct struct_43 struct_43;
+typedef struct struct_37 struct_37;
+typedef struct struct_39 struct_39;
 typedef struct struct_44 struct_44;
-typedef struct struct_55 struct_55;
-typedef struct struct_57 struct_57;
-typedef struct struct_58 struct_58;
-typedef struct struct_59 struct_59;
-typedef struct struct_61 struct_61;
-typedef struct struct_62 struct_62;
-typedef struct struct_63 struct_63;
-typedef struct struct_64 struct_64;
-typedef struct struct_65 struct_65;
+typedef struct struct_45 struct_45;
 
 #pragma pack(push, 1)
-struct struct_3 { // 64 bytes
+struct struct_12 { // 64 bytes
   unsigned __int16 f_0;
   unsigned __int8 unknown_2[58];
   int f_3c;
 };
 
-struct struct_4 { // 136 bytes
+struct struct_13 { // 136 bytes
   int f_0;
   int f_4;
   int f_8;
@@ -77,7 +59,7 @@ struct struct_4 { // 136 bytes
   __int64 f_80;
 };
 
-struct struct_5 { // 32 bytes
+struct struct_14 { // 32 bytes
   int f_0;
   unsigned __int8 f_4;
   unsigned __int8 f_5;
@@ -109,7 +91,7 @@ struct struct_5 { // 32 bytes
   unsigned __int8 f_1f;
 };
 
-struct struct_6 { // 8 bytes
+struct struct_15 { // 8 bytes
   unsigned __int8 f_0;
   unsigned __int8 f_1;
   unsigned __int8 f_2;
@@ -120,7 +102,7 @@ struct struct_6 { // 8 bytes
   unsigned __int8 f_7;
 };
 
-struct struct_7 { // 136 bytes
+struct struct_16 { // 136 bytes
   __int64 f_0;
   __int64 f_8;
   __int64 f_10;
@@ -135,7 +117,7 @@ struct struct_7 { // 136 bytes
   __int64 f_80;
 };
 
-struct struct_8 { // 144 bytes
+struct struct_17 { // 144 bytes
   unsigned __int8 f_0[56];
   unsigned __int8 f_38;
   unsigned __int8 f_39;
@@ -162,93 +144,49 @@ struct struct_8 { // 144 bytes
   __int64 f_88;
 };
 
-struct struct_9 { // 16 bytes
-  struct_10 *f_0;
-  struct_10 *f_8;
+struct struct_18 { // 16 bytes
+  struct_19 *f_0;
+  struct_19 *f_8;
 };
 
-struct struct_10 { // 320 bytes
+struct struct_19 { // 320 bytes
   unsigned __int8 unknown_0[25];
   unsigned __int8 f_19[287];
   __int64 f_138;
 };
 
-struct struct_11 { // 24 bytes
+struct struct_20 { // 24 bytes
   int *f_0;
   int *f_8;
   unsigned __int8 *f_10;
 };
 
-struct struct_12 { // 24 bytes
-  int *f_0;
-  int *f_8;
-  unsigned __int8 *f_10;
-};
-
-struct struct_13 { // 32 bytes
+struct struct_21 { // 32 bytes
   __int64 f_0;
   unsigned __int8 unknown_8[16];
   void *f_18;
 };
 
-struct struct_16 { // 64 bytes
+struct struct_24 { // 64 bytes
   unsigned __int16 f_0;
   unsigned __int8 unknown_2[58];
   int f_3c;
 };
 
-struct struct_18 { // 16 bytes
+struct struct_26 { // 16 bytes
   __int64 f_0;
   __int64 f_8;
 };
 
-struct struct_20 { // 24 bytes
-  __int64 f_0;
-  __int64 f_8;
-  __int64 f_10;
-};
-
-struct struct_21 { // 16 bytes
+struct struct_27 { // 16 bytes
   void **f_0;
   __int64 *f_8;
 };
 
-struct struct_22 { // 24 bytes
+struct struct_28 { // 24 bytes
   __int64 f_0;
   __int64 f_8;
   __int64 f_10;
-};
-
-struct struct_23 { // 16 bytes
-  void **f_0;
-  __int64 *f_8;
-};
-
-struct struct_24 { // 24 bytes
-  __int64 f_0;
-  __int64 f_8;
-  __int64 f_10;
-};
-
-struct struct_25 { // 24 bytes
-  __int64 f_0;
-  __int64 f_8;
-  __int64 f_10;
-};
-
-struct struct_26 { // 24 bytes
-  int f_0;
-  unsigned __int8 unknown_4[4];
-  struct_27 *f_8;
-  void *f_10;
-};
-
-struct struct_27 { // 32 bytes
-  void *f_0;
-  __int64 f_8;
-  unsigned __int8 unknown_10[8];
-  int f_18;
-  unsigned __int8 unknown_1c[4];
 };
 
 struct struct_29 { // 24 bytes
@@ -257,116 +195,21 @@ struct struct_29 { // 24 bytes
   __int64 f_10;
 };
 
-struct struct_31 { // 16 bytes
-  void **f_0;
-  void **f_8;
-};
-
-struct struct_32 { // 152 bytes
-  unsigned __int8 unknown_0[144];
-  struct_61 *f_90;
-};
-
-struct struct_33 { // 56 bytes
-  int f_0;
-  int f_4;
-  struct_35 *f_8;
-  void *f_10;
-  void *f_18;
-  void *f_20;
-  void *f_28;
-  unsigned __int8 unknown_30[8];
-};
-
-struct struct_35 { // 944 bytes
-  void *f_0;
-  unsigned __int8 unknown_8[32];
-  int f_28;
-  unsigned __int8 unknown_2c[92];
-  void *f_88;
-  unsigned __int8 unknown_90[44];
-  unsigned __int16 f_bc;
-  unsigned __int8 unknown_be[260];
-  unsigned __int16 f_1c2;
-  unsigned __int8 unknown_1c4[476];
-  __int64 f_3a0;
-  int f_3a8;
-  unsigned __int8 unknown_3ac[4];
-};
-
-struct struct_36 { // 152 bytes
-  unsigned __int8 unknown_0[144];
-  struct_61 *f_90;
-};
-
-struct struct_40 { // 16 bytes
-  void **f_0;
-  void **f_8;
-};
-
-struct struct_42 { // 416 bytes
-  int f_0;
-  unsigned __int8 unknown_4[20];
-  __int64 f_18;
-  __int64 f_20;
-  __int64 f_28;
-  __int64 f_30;
-  __int64 f_38;
-  __int64 f_40;
-  __int64 f_48;
-  __int64 f_50;
-  __int64 f_58;
-  __int64 f_60;
-  __int64 f_68;
-  __int64 f_70;
-  __int64 f_78;
-  __int64 f_80;
-  __int64 f_88;
-  __int64 f_90;
-  unsigned __int8 f_98;
-  unsigned __int8 unknown_99[128];
-  __int64 f_119;
-  unsigned __int8 unknown_121[127];
-};
-
-struct struct_43 { // 136 bytes
+struct struct_32 { // 24 bytes
   __int64 f_0;
   __int64 f_8;
   __int64 f_10;
-  __int64 f_18;
-  __int64 f_20;
-  __int64 f_28;
-  __int64 f_30;
-  __int64 f_38;
-  __int64 f_40;
-  __int64 f_48;
-  __int64 f_50;
-  __int64 f_58;
-  __int64 f_60;
-  __int64 f_68;
-  __int64 f_70;
-  __int64 f_78;
-  unsigned __int8 f_80;
-  unsigned __int8 unknown_81[7];
 };
 
-struct struct_44 { // 40 bytes
-  struct_10 *f_0;
-  struct_10 *f_8;
-  struct_10 *f_10;
+struct struct_37 { // 40 bytes
+  struct_19 *f_0;
+  struct_19 *f_8;
+  struct_19 *f_10;
   unsigned __int8 f_18;
   unsigned __int8 unknown_19[15];
 };
 
-struct struct_55 { // 944 bytes
-  unsigned __int8 unknown_0[136];
-  __int64 f_88;
-  unsigned __int8 unknown_90[792];
-  int f_3a8;
-  unsigned __int8 unknown_3ac[4];
-};
-
-struct struct_57 { // 552 bytes
+struct struct_39 { // 552 bytes
   unsigned __int8 unknown_0[4];
   int f_4;
   int f_8;
@@ -376,31 +219,7 @@ struct struct_57 { // 552 bytes
   __int64 f_220;
 };
 
-struct struct_58 { // 64 bytes, several in a row
-  unsigned __int8 unknown_0[40];
-  __int64 f_28;
-  __int64 f_30;
-  int f_38;
-  unsigned __int8 f_3c;
-  unsigned __int16 f_3d;
-  unsigned __int8 unknown_3f[1];
-};
-
-struct struct_59 { // 120 bytes
-  void *f_0;
-  void *f_8;
-  void *f_10;
-  void *f_18;
-  void *f_20;
-  void *f_28;
-  void *f_30;
-  void *f_38;
-  unsigned __int8 unknown_40[2];
-  unsigned __int16 f_42;
-  unsigned __int8 unknown_44[52];
-};
-
-struct struct_61 { // 296 bytes
+struct struct_44 { // 296 bytes
   unsigned __int8 unknown_0[16];
   int f_10;
   unsigned __int8 unknown_14[12];
@@ -418,36 +237,14 @@ struct struct_61 { // 296 bytes
   __int64 f_120;
 };
 
-struct struct_62 { // 24 bytes
-  unsigned __int8 unknown_0[20];
-  int f_14;
-};
-
-struct struct_63 { // 32 bytes
-  int f_0;
-  int f_4;
-  void *f_8;
-  struct_64 *f_10;
-  void *f_18;
-};
-
-struct struct_64 { // 32 bytes
-  unsigned __int8 f_0;
-  unsigned __int8 unknown_1[15];
-  int f_10;
-  unsigned __int8 unknown_14[4];
-  int f_18;
-  unsigned __int8 unknown_1c[4];
-};
-
-struct struct_65 { // 24 bytes
+struct struct_45 { // 24 bytes
   unsigned __int8 unknown_0[20];
   int f_14;
 };
 
 #pragma pack(pop)
 
-static __inline uint32_t cpuid_of(uint32_t leaf, uint32_t sub, int k) { int r[4]; __cpuidex(r, (int)leaf, (int)sub); return (uint32_t)r[k]; }
+static unsigned long long second_result; // the second value a function gives back, in rdx
 static void UNRECOVERED_here(void) { for (;;) __debugbreak(); }
 void *memcpy(void *, const void *, size_t);
 void *memset(void *, int, size_t);
@@ -460,11 +257,14 @@ void *memset(void *, int, size_t);
 #ifndef CONCAT71
 #define CONCAT71(high, low) ((uint64_t)((uint64_t)(high) << 8 | ((uint8_t)(low))))
 #endif
+#ifndef GIVE_SECOND
+#define GIVE_SECOND(x) (second_result = (x))
+#endif
+#ifndef SECOND_GIVEN
+#define SECOND_GIVEN() second_result
+#endif
 #ifndef UNRECOVERED
 #define UNRECOVERED() UNRECOVERED_here() // what the program does there is not known: it stops
-#endif
-#ifndef cpuid_ecx
-#define cpuid_ecx(leaf, sub) cpuid_of(leaf, sub, 2)
 #endif
 #ifndef min
 #define min(a, b) ((a) < (b) ? (a) : (b))
@@ -473,19 +273,22 @@ void *memset(void *, int, size_t);
 #define rep_movsb(to, from, bytes) __movsb((unsigned char *)(to), (const unsigned char *)(from), (bytes))
 #endif
 
+// of the libraries linked into the program: known by their code, not written here
+uint64_t __acrt_InitializeCriticalSectionEx(), __acrt_get_process_end_policy(), __acrt_initialize_fma3(), __acrt_initialize_lowio(), __acrt_initialize_multibyte();
+uint64_t __acrt_initialize_winapi_thunks(), __acrt_lock(), __acrt_uninitialize_locale(), __acrt_uninitialize_stdio(), __acrt_unlock(), _calloc_base_4e80(), _calloc_base_70c0();
+uint64_t _execute_onexit_table(), _free_base(), _initterm_e(), construct_ptd_array(), crt_seh_guarded_call_operator_call_4b7c(), crt_seh_guarded_call_operator_call_5dc0();
+uint64_t initialize_pointers();
+
 // called, and not written here: they stop the program
 uint64_t sub_7ff765a6255b() { for (;;) __debugbreak(); }
 uint64_t sub_7ff765a63080() { for (;;) __debugbreak(); }
 uint64_t sub_7ff765a637f4() { for (;;) __debugbreak(); }
-uint64_t sub_7ff765a64c54() { for (;;) __debugbreak(); }
-uint64_t sub_7ff765a64c67() { for (;;) __debugbreak(); }
 uint64_t sub_7ff765a64d95() { for (;;) __debugbreak(); }
 uint64_t sub_7ff765a657df() { for (;;) __debugbreak(); }
 uint64_t sub_7ff765a660b4() { for (;;) __debugbreak(); }
-uint64_t sub_7ff765a661e0() { for (;;) __debugbreak(); }
 uint64_t sub_7ff765a66ea2() { for (;;) __debugbreak(); }
 uint64_t sub_7ff765a67e78() { for (;;) __debugbreak(); }
-uint64_t sub_7ff765a68058() { for (;;) __debugbreak(); }
+uint64_t class_1__method_28() { for (;;) __debugbreak(); }
 
 void sub_7ff765a61000();
 void sub_7ff765a61010();
@@ -537,97 +340,56 @@ void sub_7ff765a648d8();
 __int64 sub_7ff765a648ec();
 void sub_7ff765a648f4();
 void sub_7ff765a64b60();
-void sub_7ff765a64b7c();
 void sub_7ff765a64bb4();
 void sub_7ff765a64d54();
 void sub_7ff765a64da0();
-void sub_7ff765a64dfc();
 void sub_7ff765a64e74();
-__int64 sub_7ff765a64e80();
 void sub_7ff765a65354();
-void sub_7ff765a6537c();
 void sub_7ff765a653dc();
 __int64 sub_7ff765a65598();
 __int64 sub_7ff765a655f8();
 __int64 sub_7ff765a657ec();
 void sub_7ff765a65b0c();
-void sub_7ff765a65b14();
-__int64 sub_7ff765a65b78();
 __int64 sub_7ff765a65bb8();
 __int64 sub_7ff765a65bf8();
 void sub_7ff765a65c30();
-void sub_7ff765a65cac();
 void sub_7ff765a65cdc();
 __int64 sub_7ff765a65d7c();
-__int64 sub_7ff765a65d84();
-__int64 sub_7ff765a65dc0();
 __int64 sub_7ff765a65dfc();
 __int64 sub_7ff765a65fc0();
 __int64 sub_7ff765a6610c();
-void sub_7ff765a6611c();
 __int64 sub_7ff765a66158();
 __int64 sub_7ff765a661f4();
-__int64 sub_7ff765a66228();
 __int64 sub_7ff765a66320();
 __int64 sub_7ff765a6638c();
-void sub_7ff765a6650c();
 __int64 sub_7ff765a6654c();
-void sub_7ff765a66708();
-void sub_7ff765a66948();
-void sub_7ff765a669c8();
-void sub_7ff765a66a70();
-void sub_7ff765a66c58();
 __int64 sub_7ff765a66cc0();
-__int64 sub_7ff765a66d8c();
 __int64 sub_7ff765a66e34();
 __int64 sub_7ff765a66f04();
 __int64 sub_7ff765a66fcc();
-void sub_7ff765a67014();
-__int64 sub_7ff765a67068();
-__int64 sub_7ff765a67084();
-__int64 sub_7ff765a670c0();
-void sub_7ff765a67b94();
 __int64 sub_7ff765a67d68();
-void sub_7ff765a6821c();
-__int64 sub_7ff765a682d4();
 void sub_7ff765a68350();
 __int64 sub_7ff765a68688(unsigned __int8 a1);
 __int64 sub_7ff765a6869c();
-struct_58 * sub_7ff765a68bb4();
-__int64 sub_7ff765a68c9c();
-void sub_7ff765a68ec0();
-void sub_7ff765a68fac();
-__int64 sub_7ff765a690a8();
 __int64 sub_7ff765a69588();
 __int64 sub_7ff765a69994();
-void sub_7ff765a69b6c();
 __int64 sub_7ff765a69c98();
 __int64 sub_7ff765a69d28();
 __int64 sub_7ff765a69d70();
-__int64 sub_7ff765a69dc4();
 __int64 sub_7ff765a69e28();
-__int64 sub_7ff765a69f54();
 __int64 sub_7ff765a69fe0();
 __int64 sub_7ff765a6a080();
-void sub_7ff765a6a164();
-void sub_7ff765a6a248();
 void sub_7ff765a6a578();
-void sub_7ff765a6a788();
 __int64 sub_7ff765a6a790();
-void sub_7ff765a6a8b0();
 __int64 sub_7ff765a6aa9c();
 __int64 sub_7ff765a6b468();
 __int64 sub_7ff765a6b6dc();
-__int64 sub_7ff765a6c260();
-void sub_7ff765a6c314();
 void sub_7ff765a6cf60();
-__int64 sub_7ff765a6d480();
 void sub_7ff765a6dbb0();
 __int64 sub_7ff765a64984();
 __int64 sub_7ff765a65780();
 __int64 sub_7ff765a68610(_QWORD a1, unsigned __int8 a2, __int64 a3, __int64 a4);
 __int64 sub_7ff765a6a0a8();
-__int64 sub_7ff765a6a660(unsigned __int8 a1);
 
 // variables of the program, as they are when it starts: their name says where they are
 #pragma pack(push, 1)
@@ -670,8 +432,7 @@ struct data_7ff765a70128 { // next to each other, as in the program
   unsigned __int8 byte_7ff765a70230[16]; // its end is not proven
   unsigned int dword_7ff765a70240[2];
   unsigned __int8 byte_7ff765a70248[32];
-  unsigned __int8 byte_7ff765a70268[40]; // its end is not proven
-  unsigned __int8 byte_7ff765a70290[224]; // its end is not proven
+  unsigned __int8 byte_7ff765a70268[264]; // its end is not proven
   void *off_7ff765a70370[1]; // its end is not proven
   void *more_7ff765a70378[31];
   unsigned __int8 byte_7ff765a70470[352]; // its end is not proven
@@ -686,13 +447,9 @@ struct data_7ff765a70128 { // next to each other, as in the program
   unsigned __int8 byte_7ff765a718a8[8]; // its end is not proven
   unsigned __int8 byte_7ff765a718b0[16]; // its end is not proven
   unsigned __int8 byte_7ff765a718c0[8];
-  unsigned __int8 byte_7ff765a718c8[16];
-  unsigned __int8 byte_7ff765a718d8[8]; // its end is not proven
-  unsigned __int8 byte_7ff765a718e0[32]; // its end is not proven
+  unsigned __int8 byte_7ff765a718c8[56]; // its end is not proven
   unsigned __int8 byte_7ff765a71900[8];
-  unsigned __int8 byte_7ff765a71908[44];
-  unsigned __int8 byte_7ff765a71934[4];
-  unsigned __int8 byte_7ff765a71938[19944]; // its end is not proven
+  unsigned __int8 byte_7ff765a71908[19992]; // its end is not proven
   int dword_7ff765a76720[64];
   unsigned __int8 byte_7ff765a76820[10212];
   int dword_7ff765a79004;
@@ -710,16 +467,6 @@ struct data_7ff765a70128 { // next to each other, as in the program
   unsigned __int8 more_7ff765a79188[48];
   __int64 qword_7ff765a791b8[1]; // its end is not proven
   __int64 qword_7ff765a791c0;
-  unsigned __int8 unnamed_7ff765a791c8[8];
-  unsigned __int8 byte_7ff765a791d0[560]; // its end is not proven
-  unsigned __int8 byte_7ff765a79400[272]; // its end is not proven
-  unsigned __int8 byte_7ff765a79510[272]; // its end is not proven
-  int dword_7ff765a79620[100]; // its end is not proven
-  int dword_7ff765a797b0;
-  unsigned __int8 unnamed_7ff765a797b4[12];
-  unsigned __int8 byte_7ff765a797c0[48]; // its end is not proven
-  unsigned __int8 byte_7ff765a797f0[224]; // its end is not proven
-  unsigned __int64 qword_7ff765a798d0;
 };
 extern struct data_7ff765a70128 data_7ff765a70128;
 #define off_7ff765a70128 data_7ff765a70128.off_7ff765a70128
@@ -733,7 +480,6 @@ extern struct data_7ff765a70128 data_7ff765a70128;
 #define dword_7ff765a70240 data_7ff765a70128.dword_7ff765a70240
 #define byte_7ff765a70248 data_7ff765a70128.byte_7ff765a70248
 #define byte_7ff765a70268 data_7ff765a70128.byte_7ff765a70268
-#define byte_7ff765a70290 data_7ff765a70128.byte_7ff765a70290
 #define off_7ff765a70370 data_7ff765a70128.off_7ff765a70370
 #define byte_7ff765a70470 data_7ff765a70128.byte_7ff765a70470
 #define byte_7ff765a705d0 data_7ff765a70128.byte_7ff765a705d0
@@ -748,12 +494,8 @@ extern struct data_7ff765a70128 data_7ff765a70128;
 #define byte_7ff765a718b0 data_7ff765a70128.byte_7ff765a718b0
 #define byte_7ff765a718c0 data_7ff765a70128.byte_7ff765a718c0
 #define byte_7ff765a718c8 data_7ff765a70128.byte_7ff765a718c8
-#define byte_7ff765a718d8 data_7ff765a70128.byte_7ff765a718d8
-#define byte_7ff765a718e0 data_7ff765a70128.byte_7ff765a718e0
 #define byte_7ff765a71900 data_7ff765a70128.byte_7ff765a71900
 #define byte_7ff765a71908 data_7ff765a70128.byte_7ff765a71908
-#define byte_7ff765a71934 data_7ff765a70128.byte_7ff765a71934
-#define byte_7ff765a71938 data_7ff765a70128.byte_7ff765a71938
 #define dword_7ff765a76720 data_7ff765a70128.dword_7ff765a76720
 #define byte_7ff765a76820 data_7ff765a70128.byte_7ff765a76820
 #define dword_7ff765a79004 data_7ff765a70128.dword_7ff765a79004
@@ -766,15 +508,22 @@ extern struct data_7ff765a70128 data_7ff765a70128;
 #define byte_7ff765a79060 data_7ff765a70128.byte_7ff765a79060
 #define qword_7ff765a791b8 data_7ff765a70128.qword_7ff765a791b8
 #define qword_7ff765a791c0 data_7ff765a70128.qword_7ff765a791c0
-#define byte_7ff765a791d0 data_7ff765a70128.byte_7ff765a791d0
-#define byte_7ff765a79400 data_7ff765a70128.byte_7ff765a79400
-#define byte_7ff765a79510 data_7ff765a70128.byte_7ff765a79510
-#define dword_7ff765a79620 data_7ff765a70128.dword_7ff765a79620
-#define dword_7ff765a797b0 data_7ff765a70128.dword_7ff765a797b0
-#define byte_7ff765a797c0 data_7ff765a70128.byte_7ff765a797c0
-#define byte_7ff765a797f0 data_7ff765a70128.byte_7ff765a797f0
-#define qword_7ff765a798d0 data_7ff765a70128.qword_7ff765a798d0
 #define unk_7ff765a791c8 (*(_BYTE *)((char *)&data_7ff765a70128 + 37024))
+struct data_7ff765a79400 { // next to each other, as in the program
+  unsigned __int8 byte_7ff765a79400[272]; // its end is not proven
+  unsigned __int8 byte_7ff765a79510[272]; // its end is not proven
+  int dword_7ff765a79620[104]; // its end is not proven
+  unsigned __int8 byte_7ff765a797c0[48]; // its end is not proven
+  unsigned __int8 byte_7ff765a797f0[224]; // its end is not proven
+  unsigned __int64 qword_7ff765a798d0;
+};
+extern struct data_7ff765a79400 data_7ff765a79400;
+#define byte_7ff765a79400 data_7ff765a79400.byte_7ff765a79400
+#define byte_7ff765a79510 data_7ff765a79400.byte_7ff765a79510
+#define dword_7ff765a79620 data_7ff765a79400.dword_7ff765a79620
+#define byte_7ff765a797c0 data_7ff765a79400.byte_7ff765a797c0
+#define byte_7ff765a797f0 data_7ff765a79400.byte_7ff765a797f0
+#define qword_7ff765a798d0 data_7ff765a79400.qword_7ff765a798d0
 struct data_7ff765a79900 { // next to each other, as in the program
   unsigned __int8 byte_7ff765a79900[8];
   unsigned __int8 byte_7ff765a79908[16];
@@ -827,7 +576,7 @@ struct data_7ff765a79900 { // next to each other, as in the program
   unsigned __int8 byte_7ff765a98530;
   unsigned __int8 unnamed_7ff765a98531[3];
   int dword_7ff765a98534;
-  unsigned __int64 qword_7ff765a98538;
+  unsigned __int8 unnamed_7ff765a98538[8];
   unsigned __int8 byte_7ff765a98540[264];
   void *off_7ff765a98648;
   unsigned __int8 unnamed_7ff765a98650[16];
@@ -843,38 +592,25 @@ struct data_7ff765a79900 { // next to each other, as in the program
   unsigned __int8 unnamed_7ff765a9869c[4];
   unsigned __int8 byte_7ff765a986a0[8];
   unsigned __int8 byte_7ff765a986a8[24]; // its end is not proven
-  unsigned __int8 byte_7ff765a986c0[24];
-  __int64 qword_7ff765a986d8;
+  unsigned __int8 byte_7ff765a986c0[32]; // its end is not proven
   __int64 qword_7ff765a986e0[2]; // its end is not proven
   unsigned __int8 byte_7ff765a986f0[560]; // its end is not proven
   int dword_7ff765a98920;
-  unsigned __int8 unnamed_7ff765a98924[4];
-  __int64 qword_7ff765a98928[1]; // its end is not proven
-  struct_43 *off_7ff765a98930;
-  void *off_7ff765a98938;
+  unsigned __int8 unnamed_7ff765a98924[12];
+  void *more_7ff765a98930[2];
   int dword_7ff765a98940;
-  unsigned __int8 byte_7ff765a98944;
-  unsigned __int8 unnamed_7ff765a98945[3];
+  unsigned __int8 unnamed_7ff765a98944[4];
   volatile int unk_7ff765a98948;
   unsigned __int8 unnamed_7ff765a9894c[4];
-  __int64 qword_7ff765a98950[128]; // its end is not proven
-  int dword_7ff765a98d50;
-  unsigned __int8 unnamed_7ff765a98d54[12];
+  __int64 qword_7ff765a98950[130]; // its end is not proven
   __int64 qword_7ff765a98d60[20]; // its end is not proven
   __int64 qword_7ff765a98e00[35];
   __int64 qword_7ff765a98f18;
-  unsigned __int64 qword_7ff765a98f20;
-  unsigned __int64 qword_7ff765a98f28;
-  unsigned __int64 qword_7ff765a98f30;
-  unsigned __int64 qword_7ff765a98f38;
-  unsigned __int64 qword_7ff765a98f40;
+  unsigned __int8 unnamed_7ff765a98f20[40];
   int dword_7ff765a98f48;
   unsigned __int8 unnamed_7ff765a98f4c[4];
   void *off_7ff765a98f50;
-  unsigned __int8 unnamed_7ff765a98f58[16];
-  int dword_7ff765a98f68;
-  int dword_7ff765a98f6c;
-  unsigned __int8 unnamed_7ff765a98f70[1392];
+  unsigned __int8 unnamed_7ff765a98f58[1416];
   char byte_7ff765a994e0[64]; // its end is not proven
   unsigned __int8 byte_7ff765a99520[2];
   unsigned __int8 byte_7ff765a99522;
@@ -947,7 +683,6 @@ extern struct data_7ff765a79900 data_7ff765a79900;
 #define qword_7ff765a98528 data_7ff765a79900.qword_7ff765a98528
 #define byte_7ff765a98530 data_7ff765a79900.byte_7ff765a98530
 #define dword_7ff765a98534 data_7ff765a79900.dword_7ff765a98534
-#define qword_7ff765a98538 data_7ff765a79900.qword_7ff765a98538
 #define byte_7ff765a98540 data_7ff765a79900.byte_7ff765a98540
 #define off_7ff765a98648 data_7ff765a79900.off_7ff765a98648
 #define off_7ff765a98660 data_7ff765a79900.off_7ff765a98660
@@ -960,30 +695,17 @@ extern struct data_7ff765a79900 data_7ff765a79900;
 #define byte_7ff765a986a0 data_7ff765a79900.byte_7ff765a986a0
 #define byte_7ff765a986a8 data_7ff765a79900.byte_7ff765a986a8
 #define byte_7ff765a986c0 data_7ff765a79900.byte_7ff765a986c0
-#define qword_7ff765a986d8 data_7ff765a79900.qword_7ff765a986d8
 #define qword_7ff765a986e0 data_7ff765a79900.qword_7ff765a986e0
 #define byte_7ff765a986f0 data_7ff765a79900.byte_7ff765a986f0
 #define dword_7ff765a98920 data_7ff765a79900.dword_7ff765a98920
-#define qword_7ff765a98928 data_7ff765a79900.qword_7ff765a98928
-#define off_7ff765a98930 data_7ff765a79900.off_7ff765a98930
-#define off_7ff765a98938 data_7ff765a79900.off_7ff765a98938
 #define dword_7ff765a98940 data_7ff765a79900.dword_7ff765a98940
-#define byte_7ff765a98944 data_7ff765a79900.byte_7ff765a98944
 #define unk_7ff765a98948 data_7ff765a79900.unk_7ff765a98948
 #define qword_7ff765a98950 data_7ff765a79900.qword_7ff765a98950
-#define dword_7ff765a98d50 data_7ff765a79900.dword_7ff765a98d50
 #define qword_7ff765a98d60 data_7ff765a79900.qword_7ff765a98d60
 #define qword_7ff765a98e00 data_7ff765a79900.qword_7ff765a98e00
 #define qword_7ff765a98f18 data_7ff765a79900.qword_7ff765a98f18
-#define qword_7ff765a98f20 data_7ff765a79900.qword_7ff765a98f20
-#define qword_7ff765a98f28 data_7ff765a79900.qword_7ff765a98f28
-#define qword_7ff765a98f30 data_7ff765a79900.qword_7ff765a98f30
-#define qword_7ff765a98f38 data_7ff765a79900.qword_7ff765a98f38
-#define qword_7ff765a98f40 data_7ff765a79900.qword_7ff765a98f40
 #define dword_7ff765a98f48 data_7ff765a79900.dword_7ff765a98f48
 #define off_7ff765a98f50 data_7ff765a79900.off_7ff765a98f50
-#define dword_7ff765a98f68 data_7ff765a79900.dword_7ff765a98f68
-#define dword_7ff765a98f6c data_7ff765a79900.dword_7ff765a98f6c
 #define byte_7ff765a994e0 data_7ff765a79900.byte_7ff765a994e0
 #define byte_7ff765a99520 data_7ff765a79900.byte_7ff765a99520
 #define byte_7ff765a99522 data_7ff765a79900.byte_7ff765a99522
@@ -1690,23 +1412,13 @@ __int64 qword_7ff765a6f0c0;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __int64 qword_7ff765a6f0f0;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
-__int64 qword_7ff765a6f0f8;
-// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __int64 qword_7ff765a6f108;
-// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
-__int64 qword_7ff765a6f118;
-// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
-__int64 qword_7ff765a6f120;
-// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
-__int64 qword_7ff765a6f128;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __int64 qword_7ff765a6f160;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __int64 qword_7ff765a6f178;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __int64 qword_7ff765a6f188;
-// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
-__int64 qword_7ff765a6f190;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __int64 qword_7ff765a6f198;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
@@ -1730,8 +1442,6 @@ __int64 qword_7ff765a6f208;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __int64 qword_7ff765a6f210;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
-__int64 qword_7ff765a6f228;
-// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __int64 qword_7ff765a6f248;
 // UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
 __int64 qword_7ff765a6f298;
@@ -1739,9 +1449,9 @@ __int64 qword_7ff765a6f298;
 __declspec(align(16)) struct data_7ff765a6f2b0 data_7ff765a6f2b0 = {
   {0LL, (__int64)(void *)sub_7ff765a63080, (__int64)(void *)sub_7ff765a61000},
   {0},
-  {(void *)sub_7ff765a62fb8, (void *)sub_7ff765a63070, (void *)sub_7ff765a6b468, (void *)sub_7ff765a6a790, (void *)sub_7ff765a6d480},
+  {(void *)sub_7ff765a62fb8, (void *)sub_7ff765a63070, (void *)sub_7ff765a6b468, (void *)sub_7ff765a6a790, (void *)__acrt_initialize_fma3},
   {0},
-  {0LL, (__int64)(void *)sub_7ff765a65cac, (__int64)(void *)sub_7ff765a6cf60, (__int64)(void *)sub_7ff765a6a8b0},
+  {0LL, (__int64)(void *)__acrt_uninitialize_locale, (__int64)(void *)sub_7ff765a6cf60, (__int64)(void *)__acrt_uninitialize_stdio},
   {0},
   {0},
   -1LL,
@@ -1763,11 +1473,10 @@ struct data_7ff765a70128 data_7ff765a70128 = {
   {1},
   "InitializeCriticalSectionEx",
   {109, 0, 115, 0, 99, 0, 111, 0, 114, 0, 101, 0, 101, 0, 46, 0, 100, 0, 108, 0, 108},
-  {0},
-  {(void *)sub_7ff765a661e0},
-  {0, (void *)sub_7ff765a66228, 0, (void *)sub_7ff765a69f54, 0, (void *)sub_7ff765a6354c, 0, (void *)sub_7ff765a66fcc, 0, 
-  (void *)sub_7ff765a6a080, 0, 0, 0, (void *)sub_7ff765a66f04, 0, (void *)sub_7ff765a690a8, 0, (void *)sub_7ff765a65bf8, 0, 
-  (void *)sub_7ff765a682d4, 0, 0, 0, 0, 0, 0, 0, (void *)sub_7ff765a6354c, 0, (void *)sub_7ff765a661f4},
+  {(void *)class_1__method_28},
+  {0, (void *)initialize_pointers, 0, (void *)__acrt_initialize_winapi_thunks, 0, (void *)sub_7ff765a6354c, 0, (void *)sub_7ff765a66fcc, 0, 
+  (void *)sub_7ff765a6a080, 0, 0, 0, (void *)sub_7ff765a66f04, 0, (void *)__acrt_initialize_lowio, 0, (void *)sub_7ff765a65bf8, 0, 
+  (void *)__acrt_initialize_multibyte, 0, 0, 0, 0, 0, 0, 0, (void *)sub_7ff765a6354c, 0, (void *)sub_7ff765a661f4},
   {0},
   {0},
   {0LL, (__int64)(void *)&byte_7ff765a713a0, 0LL, (__int64)(void *)&byte_7ff765a71420, 0LL, 0LL, 0LL, (__int64)(void *)&byte_7ff765a71560, 0LL, 
@@ -1785,13 +1494,12 @@ struct data_7ff765a70128 data_7ff765a70128 = {
   {1},
   "FlsGetValue",
   {1},
-  "FlsSetValue",
-  {7},
-  "InitializeCriticalSectionEx",
+  {70, 108, 115, 83, 101, 116, 86, 97, 108, 117, 101, 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 0, 0, 73, 110, 105, 116, 105, 97, 108, 105, 122, 101, 67, 
+  114, 105, 116, 105, 99, 97, 108, 83, 101, 99, 116, 105, 111, 110, 69, 120},
   {3},
-  "LCMapStringEx",
-  {18},
-  "AppPolicyGetProcessTerminationMethod",
+  {76, 67, 77, 97, 112, 83, 116, 114, 105, 110, 103, 69, 120, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 18, 0, 0, 0, 65, 112, 112, 80, 111, 108, 105, 99, 121, 71, 101, 116, 80, 114, 111, 99, 101, 115, 115, 84, 101, 114, 109, 105, 
+  110, 97, 116, 105, 111, 110, 77, 101, 116, 104, 111, 100},
   {0x428a2f98, 0x71374491, -1245643825, -373957723, 0x3956c25b, 0x59f111f1, -1841331548, -1424204075, -670586216, 0x12835b01, 0x243185be, 
   0x550c7dc3, 0x72be5d74, -2132889090, -1680079193, -1046744716, -459576895, -272742522, 0xfc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 
   0x5cb0a9dc, 0x76f988da, -1740746414, -1473132947, -1341970488, -1084653625, -958395405, -710438585, 0x6ca6351, 0x14292967, 0x27b70a85, 
@@ -1814,17 +1522,9 @@ struct data_7ff765a70128 data_7ff765a70128 = {
   {0},
   {(__int64)(void *)&byte_7ff765a79060},
   0x16415f510e0LL,
-  {0},
-  {255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 16, 
-  16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 0, 0, 0, 0, 0, 0, 32, 32, 32, 32, 32, 32, 
-  32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
-  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 97, 98, 99, 100, 101, 102, 
-  103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 0, 0, 0, 0, 0, 0, 65, 66, 67, 68, 69, 70, 
-  71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90},
+};
+// UNRECOVERED: some of the bytes it holds at the start are not known, they are zeros here
+__declspec(align(16)) struct data_7ff765a79400 data_7ff765a79400 = {
   {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 
   16, 16, 16, 16, 16, 0, 0, 0, 0, 0, 0, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 
@@ -1840,9 +1540,9 @@ struct data_7ff765a70128 data_7ff765a70128 = {
   231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 0, 248, 249, 250, 251, 252, 253, 254, 223, 192, 193, 194, 
   195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 0, 216, 217, 218, 219, 220, 221, 222, 
   159},
-  {0},
-  -2,
-  {0},
+  {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
+  0, 0, 0, 0, 0, 0, -2},
   {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 32},
   {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 
@@ -2454,7 +2154,7 @@ __declspec(align(16)) struct data_7ff765a79900 data_7ff765a79900 = {
   1,
   {0},
   1,
-  0x29ae7626f61ULL,
+  {97, 111, 98, 231, 154, 2},
   "C:\\challenge\\crackstaller.exe",
   (void *)0x16416019ac0ULL,
   {0},
@@ -2470,8 +2170,7 @@ __declspec(align(16)) struct data_7ff765a79900 data_7ff765a79900 = {
   {0},
   {0},
   {97, 111, 98, 231, 154, 2, 0, 0, 97, 111, 98, 231, 154, 2, 0, 0, 97, 111, 98, 231, 154, 2},
-  {97, 111, 98, 231, 154, 2, 0, 0, 97, 111, 98, 231, 154, 2, 0, 0, 97, 111, 98, 231, 154, 2},
-  0x29ae7626f61LL,
+  {97, 111, 98, 231, 154, 2, 0, 0, 97, 111, 98, 231, 154, 2, 0, 0, 97, 111, 98, 231, 154, 2, 0, 0, 97, 111, 98, 231, 154, 2},
   {(__int64)(void *)&byte_7ff765a79060},
   {255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 160, 15, 0, 0, 0, 0, 
   0, 0, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 160, 15, 0, 0, 
@@ -2489,18 +2188,13 @@ __declspec(align(16)) struct data_7ff765a79900 data_7ff765a79900 = {
   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 160, 15, 0, 0, 0, 0, 0, 0, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 
   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 160, 15},
   0,
-  {0},
-  {0x16415f510e0LL},
-  (void *)&byte_7ff765a79400,
-  (void *)&byte_7ff765a79510,
+  {0, 0, 0, 0, 224, 16, 245, 21, 100, 1},
+  {(void *)&byte_7ff765a79400, (void *)&byte_7ff765a79510},
   0,
-  1,
-  {0},
+  {1},
   16384,
   {0},
   {0x1641601afe0LL},
-  64,
-  {0},
   {0LL, 0x7ffc0f910000LL, 0LL, 0x7ffc0f910000LL, 0LL, 0LL, 0LL, 0x7ffc0f910000LL, 0LL, 0LL, 0LL, 0LL, 0LL, 0LL, 0LL, 0LL, 0LL, 0LL, 
   0x7ffc0df90000LL},
   {0x29ae7626f61LL, 0x29ae7626f61LL, 0x29ae7626f61LL, 0x1f40c91ae7629099LL, 0x29ae7626f61LL, 0x1f38467ae7629099LL, 0x1f38663ae7629099LL, 
@@ -2509,18 +2203,12 @@ __declspec(align(16)) struct data_7ff765a79900 data_7ff765a79900 = {
   0x29ae7626f61LL, 0x29ae7626f61LL, 0x29ae7626f61LL, 0x29ae7626f61LL, 0x29ae7626f61LL, 0x29ae7626f61LL, 0x1bf2c8bae7629099LL, 0x29ae7626f61LL, 
   0x29ae7626f61LL, 0x29ae7626f61LL, 0x29ae7626f61LL, 0x29ae7626f61LL},
   0x16415f40000LL,
-  0x29ae7626f61ULL,
-  0x29ae7626f61ULL,
-  0x29ae7626f61ULL,
-  0x29ae7626f61ULL,
-  0x29ae7626f61ULL,
+  {97, 111, 98, 231, 154, 2, 0, 0, 97, 111, 98, 231, 154, 2, 0, 0, 97, 111, 98, 231, 154, 2, 0, 0, 97, 111, 98, 231, 154, 2, 0, 0, 97, 111, 98, 
+  231, 154, 2},
   512,
   {0},
   0,
-  {0},
-  1,
-  1,
-  {0},
+  {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1},
   "C:\\Windows\\System32\\cfs.dll",
   {67},
   58,
@@ -2762,9 +2450,9 @@ void sub_7ff765a61000(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   __int64 v130;
   __int64 v131;
   __int64 v132;
-  struct_3 *v133;
+  struct_12 *v133;
   int v134;
-  __int64 v135;
+  int v135;
   LocalFrame frame;
   __int64 auStack_res8 [4];
 
@@ -3213,7 +2901,7 @@ void sub_7ff765a61000(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   }
   if (v91 != 0) {
     sub_7ff765a63d00(v91, 0, 0x5800, 0);
-    sub_7ff765a648d8(v91, 0, 0);
+    sub_7ff765a648d8(v91);
   }
   v132 = frame.f_8;
   if ((int)v130 != 0) {
@@ -3223,8 +2911,8 @@ void sub_7ff765a61000(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   frame.f_50 = 0;
   *(int *)((__int64)&frame + 0x48) = 0;
   frame.f_30 = (__int64)v1;
-  v133 = (struct_3 *)(*(code *)qword_7ff765a6f108)(0, 0, 0, 0, frame.f_0, v132, frame.f_10, frame.f_18, frame.f_20, frame.f_28, v1,&byte_7ff765a62764);
-  if (v133 != (struct_3 *)0x0 && v133->f_0 == 23117) {
+  v133 = (struct_12 *)(*(code *)qword_7ff765a6f108)(0, 0, 0, 0, frame.f_0, v132, frame.f_10, frame.f_18, frame.f_20, frame.f_28, v1,&byte_7ff765a62764);
+  if (v133 != (struct_12 *)0x0 && v133->f_0 == 23117) {
     v134 = v133->f_3c;
     if (*(int *)(v134 + (__int64)v133) == 17744 && (*(_WORD *)(v134 + (__int64)v133 + 24) == 523 && (*(_DWORD *)(v134 + (__int64)v133 + 132) >= 15 && *(int *)(v134 + (__int64)v133 + 248) != 0))) {
       UNRECOVERED();
@@ -3236,12 +2924,12 @@ void sub_7ff765a61000(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
   frame.f_20 = (__int64)&frame + 0x58;
   *(int *)((__int64)&frame + 4) = 2;
   *(int *)((__int64)&frame + 8) = 2;
-  sub_7ff765a64b7c(&frame,(__int64 *)&frame.f_8,(__int64 *)&frame.f_10,(__int64)&frame + 4);
+  crt_seh_guarded_call_operator_call_4b7c(&frame,(void *)&frame.f_8,(__int64 *)&frame.f_10,(int *)((__int64)&frame + 4));
   if (frame.f_50 != 0) {
     UNRECOVERED();
   }
-  v135 = sub_7ff765a67084(0, 0, 0, 0);
-  if ((int)v135 == 1) {
+  v135 = __acrt_get_process_end_policy();
+  if (v135 == 1) {
     sub_7ff765a64da0(0, 0, 0);
     UNRECOVERED();
   }
@@ -3250,7 +2938,7 @@ void sub_7ff765a61000(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
 
 // function at 0x1010, read from the machine it runs on
 
-void sub_7ff765a61010(struct_4 *a1, struct_5 *a2, _QWORD a3, struct_6 *a4)
+void sub_7ff765a61010(struct_13 *a1, struct_14 *a2, _QWORD a3, struct_15 *a4)
 {
   unsigned __int8 v1;
   int v2;
@@ -3313,7 +3001,7 @@ void sub_7ff765a61010(struct_4 *a1, struct_5 *a2, _QWORD a3, struct_6 *a4)
 // function at 0x11a8, read from the machine it runs on
 // a way not written: code nobody can read, at 0x14ca
 
-__int64 sub_7ff765a611a8(struct_7 *a1, unsigned __int8 *a2, unsigned __int64 a3, unsigned __int64 a4)
+__int64 sub_7ff765a611a8(struct_16 *a1, unsigned __int8 *a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   __int64 v1;
   __int64 v2;
@@ -3638,7 +3326,7 @@ __int64 sub_7ff765a611a8(struct_7 *a1, unsigned __int8 *a2, unsigned __int64 a3,
 // function at 0x14ec, read from the machine it runs on
 // a way not written: code nobody can read, at 0x154a
 
-void sub_7ff765a614ec(struct_7 *a1, unsigned __int8 *a2, unsigned __int8 *a3, _QWORD a4)
+void sub_7ff765a614ec(struct_16 *a1, unsigned __int8 *a2, unsigned __int8 *a3, _QWORD a4)
 {
   unsigned __int8 *v1;
   unsigned __int8 *v2;
@@ -3654,11 +3342,11 @@ void sub_7ff765a614ec(struct_7 *a1, unsigned __int8 *a2, unsigned __int8 *a3, _Q
   if (a4 == 0) {
     return;
   }
-  v1 = sub_7ff765a648ec(a4, a2, a3);
+  v1 = sub_7ff765a648ec(a4, a2, a3, a4);
+  v2 = (_BYTE *)(v1 == (_BYTE *)0x0 ? (__int64)a3 : (__int64)v1);
   if (a1->f_80 != 0) {
     UNRECOVERED();
   }
-  v2 = (_BYTE *)(v1 == (_BYTE *)0x0 ? (__int64)a3 : (__int64)v1);
   v3 = a4;
   while (true) {
     v4 = (_BYTE *)&a1->f_40;
@@ -3681,7 +3369,7 @@ void sub_7ff765a614ec(struct_7 *a1, unsigned __int8 *a2, unsigned __int8 *a3, _Q
   }
   if (v1 != a3) {
     sub_7ff765a643f0(a3, v1, a4, 0);
-    sub_7ff765a648d8(v1, 0, a4);
+    sub_7ff765a648d8(v1);
   }
   return;
 }
@@ -3806,7 +3494,7 @@ LABEL_7ff765a6176f:
 
 // function at 0x17c4, read from the machine it runs on
 
-void sub_7ff765a617c4(struct_8 *a1, struct_8 *a2)
+void sub_7ff765a617c4(struct_17 *a1, struct_17 *a2)
 {
   int *v1;
   __int64 v2;
@@ -3904,7 +3592,7 @@ void sub_7ff765a617c4(struct_8 *a1, struct_8 *a2)
 // function at 0x1984, read from the machine it runs on
 // a way not written: code nobody can read, at 0x19d2
 
-void sub_7ff765a61984(struct_8 *a1, unsigned __int8 *a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff765a61984(struct_17 *a1, unsigned __int8 *a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   unsigned int v1;
   unsigned int v2;
@@ -4189,11 +3877,11 @@ __int64 sub_7ff765a62370(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
   *(__int64 *)((__int64)var_148 + 0x78) = 0;
   *(__int64 *)((__int64)var_148 + 0x80) = 0;
   *(__int64 *)((__int64)var_148 + 0x88) = 0;
-  v2 = sub_7ff765a64e80(a2, 1, 0);
+  v2 = _calloc_base_4e80(a2, 1, 0, 0);
   if (v2 == 0) {
     UNRECOVERED();
   }
-  v3 = sub_7ff765a64e80(a3, 1, 0);
+  v3 = _calloc_base_4e80(a3, 1, 0, 0);
   if (v3 == 0) {
     v4 = 0;
   }
@@ -4233,7 +3921,7 @@ __int64 sub_7ff765a62370(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
     }
   }
   sub_7ff765a63d00(v2, 0, a2, 0);
-  sub_7ff765a648d8(v2, 0, 0);
+  sub_7ff765a648d8(v2);
   if (v4 == 0) {
     UNRECOVERED();
   }
@@ -4395,7 +4083,7 @@ void sub_7ff765a63218(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
     UNRECOVERED();
   }
   dword_7ff765a98340 = 1;
-  v6 = sub_7ff765a65b78(&byte_7ff765a6f2d0,&byte_7ff765a6f300);
+  v6 = _initterm_e(&byte_7ff765a6f2d0,&byte_7ff765a6f300);
   if ((int)v6 != 0) {
     UNRECOVERED();
   }
@@ -4947,6 +4635,7 @@ void sub_7ff765a63d00(_BYTE *a1, unsigned __int8 a2, unsigned __int64 a3, unsign
     UNRECOVERED();
   }
   memset(a1,(unsigned int)a2, a3);
+  GIVE_SECOND((unsigned __int64)a2);
   return;
 }
 
@@ -5266,25 +4955,26 @@ void sub_7ff765a643f0(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
 
 // function at 0x48d8, read from the machine it runs on
 
-void sub_7ff765a648d8(_QWORD a1, _QWORD a2, _QWORD a3)
+void sub_7ff765a648d8(_QWORD a1)
 {
 
-  sub_7ff765a6650c(a1, a2, a3);
+  _free_base(a1);
   return;
 }
 
 // function at 0x48ec, read from the machine it runs on
 
-__int64 sub_7ff765a648ec(_QWORD a1, _QWORD a2, _QWORD a3)
+__int64 sub_7ff765a648ec(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
 
-  return sub_7ff765a6654c(a1, a2, a3);
+  // how many arguments the function at 0x7ff765a6654c takes could not be read: it is given what the registers hold
+  return sub_7ff765a6654c(a1, a2, a3, a4);
 }
 
 // function at 0x48f4, read from the machine it runs on
 // a way not written: code nobody can read, at 0x4926
 
-void sub_7ff765a648f4(struct_44 *a1, struct_9 *a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff765a648f4(struct_37 *a1, struct_18 *a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   __int64 v1;
   __int64 v2;
@@ -5292,7 +4982,7 @@ void sub_7ff765a648f4(struct_44 *a1, struct_9 *a2, unsigned __int64 a3, unsigned
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   // the parameters after the first 2 are for the way not written: what it reads there could not be told apart
   a1->f_18 = 0;
-  if (a2 == (struct_9 *)0x0) {
+  if (a2 == (struct_18 *)0x0) {
     if (dword_7ff765a98698 != 0) {
       UNRECOVERED();
     }
@@ -5303,8 +4993,8 @@ void sub_7ff765a648f4(struct_44 *a1, struct_9 *a2, unsigned __int64 a3, unsigned
     v1 = (__int64)a2->f_0;
     v2 = (__int64)a2->f_8;
   }
-  a1->f_8 = (struct_10 *)v1;
-  a1->f_10 = (struct_10 *)v2;
+  a1->f_8 = (struct_19 *)v1;
+  a1->f_10 = (struct_19 *)v2;
   return;
 }
 
@@ -5323,59 +5013,11 @@ void sub_7ff765a64b60(_QWORD a1, _QWORD a2, _QWORD a3, unsigned __int64 a4)
   return;
 }
 
-// function at 0x4b7c, read from the machine it runs on
-// a way not written: code nobody can read, at 0x4c27
-// a way not written: code nobody can read, at 0x4c08
-
-void sub_7ff765a64b7c(_QWORD a1, int *a2, struct_11 *a3, int *a4)
-{
-  unsigned __int64 v1;
-  __int64 v2;
-  __int64 v3;
-  __int64 v4;
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  sub_7ff765a67014(*a2);
-  if (byte_7ff765a98530 == 0) {
-    _InterlockedExchange((int *)&unk_7ff765a98520, 1);
-    if (*(int *)a3->f_0 != 0) {
-      UNRECOVERED();
-    }
-    v1 = qword_7ff765a79028;
-    if (qword_7ff765a98528 != ((0 << 64 - (unsigned __int8)(64 - ((int)v1 & 0x3f) & 0x3f) | 0 >> (unsigned __int8)(64 - ((int)v1 & 0x3f) & 0x3f)) ^ v1)) {
-      UNRECOVERED();
-    }
-    sub_7ff765a6611c(&byte_7ff765a986a8);
-    if (*(int *)a3->f_0 == 0) {
-      v2 = (__int64)&qword_7ff765a6f308;
-      v3 = (__int64)&unk_7ff765a6f328;
-      for (v4 = 0; v4 != 4; v4++) {
-        if (qword_7ff765a6f308[v4] != 0) {
-          (*(code *)qword_7ff765a6f298)(v2, v3, 0, 0, a3, sub_7ff765a64c54);
-          v2 = 0;
-          v3 = 0;
-        }
-      }
-    }
-    if (qword_7ff765a6f330[0] != 0) {
-      (*(code *)qword_7ff765a6f298)(&qword_7ff765a6f330,&byte_7ff765a6f338, 0, 0, a3, sub_7ff765a64c67);
-    }
-    if (*(int *)a3->f_8 == 0) {
-      byte_7ff765a98530 = 1;
-      *(_BYTE *)a3->f_10 = 1;
-    }
-    sub_7ff765a67068(*a4);
-    return;
-  }
-  sub_7ff765a67068(*a4);
-  return;
-}
-
 // function at 0x4bb4, read from the machine it runs on
 // a way not written: code nobody can read, at 0x4c27
 // a way not written: code nobody can read, at 0x4c08
 
-void sub_7ff765a64bb4(struct_12 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+void sub_7ff765a64bb4(struct_20 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   unsigned __int64 v1;
   __int64 v2;
@@ -5395,7 +5037,7 @@ void sub_7ff765a64bb4(struct_12 *a1, unsigned __int64 a2, unsigned __int64 a3, u
   if (qword_7ff765a98528 != ((0 << 64 - (unsigned __int8)(64 - ((int)v1 & 0x3f) & 0x3f) | 0 >> (unsigned __int8)(64 - ((int)v1 & 0x3f) & 0x3f)) ^ v1)) {
     UNRECOVERED();
   }
-  sub_7ff765a6611c(&byte_7ff765a986a8);
+  _execute_onexit_table(&byte_7ff765a986a8,(0 << 64 - (unsigned __int8)(-(int)v1 & 0x3f) | 0 >> (unsigned __int8)(-(int)v1 & 0x3f)) ^ v1, v1 & 0x3f);
   if (*(int *)a1->f_0 == 0) {
     v2 = (__int64)&qword_7ff765a6f308;
     v3 = (__int64)&unk_7ff765a6f328;
@@ -5424,23 +5066,24 @@ void sub_7ff765a64bb4(struct_12 *a1, unsigned __int64 a2, unsigned __int64 a3, u
 // a way not written: code nobody can read, at 0x4def
 // a way not written: code nobody can read, at 0x4d9d
 
-void sub_7ff765a64d54(__int64 a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_7ff765a64d54(unsigned int a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  __int64 v1;
+  int v1;
   __int64 v2;
-  struct_13 var_20;
+  struct_21 var_20;
 
-  v1 = sub_7ff765a67084(a1, a2, a3, a4);
-  if ((int)v1 != 1) {
+  // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
+  v1 = __acrt_get_process_end_policy();
+  if (v1 != 1) {
     UNRECOVERED();
   }
   var_20.f_0 = 0;
-  v2 = (*(code *)qword_7ff765a6f188)(0,&byte_7ff765a70268,&var_20, 0,(unsigned __int64)(unsigned int)a1, sub_7ff765a64d95);
+  v2 = (*(code *)qword_7ff765a6f188)(0,&byte_7ff765a70268,&var_20, 0,(unsigned __int64)a1, sub_7ff765a64d95);
   if ((int)v2 != 0) {
     UNRECOVERED();
   }
   if (var_20.f_0 == 0) {
-    (*(code *)qword_7ff765a6f178)((unsigned __int64)(unsigned int)a1, 0, 0, 0, var_20.f_18);
+    (*(code *)qword_7ff765a6f178)((unsigned __int64)a1, 0, 0, 0, var_20.f_18);
     UNRECOVERED();
   }
   UNRECOVERED();
@@ -5472,15 +5115,6 @@ _QWORD a4;
   UNRECOVERED();
 }
 
-// function at 0x4dfc, read from the machine it runs on
-
-void sub_7ff765a64dfc(_QWORD a1)
-{
-
-  (*(_QWORD *)&qword_7ff765a98528) = a1;
-  return;
-}
-
 // function at 0x4e74, read from the machine it runs on
 // a way not written: code nobody can read, at 0x4cf8
 // a way not written: code nobody can read, at 0x4d41
@@ -5498,17 +5132,17 @@ void sub_7ff765a64e74(unsigned int a1, _QWORD a2, _QWORD a3, _QWORD a4)
     __int64 f_28;
     unsigned __int8 unknown_30[8];
   } LocalFrame;
-  struct_16 *v1;
+  struct_24 *v1;
   int v2;
-  __int64 v3;
+  int v3;
   LocalFrame frame;
   _BYTE auStack_res10 [24];
 
   // the run never went where it says UNRECOVERED, and the recording does not have what is there
   *(int *)((__int64)auStack_res10 + 8) = 0;
   *(int *)auStack_res10 = 0;
-  v1 = (struct_16 *)(*(code *)qword_7ff765a6f108)(0, 0, 0, a4, frame.f_0,*(__int64 *)((__int64)&frame + 8), frame.f_10, frame.f_18, frame.f_20, frame.f_28);
-  if (v1 != (struct_16 *)0x0 && v1->f_0 == 23117) {
+  v1 = (struct_24 *)(*(code *)qword_7ff765a6f108)(0, 0, 0, a4, frame.f_0,*(__int64 *)((__int64)&frame + 8), frame.f_10, frame.f_18, frame.f_20, frame.f_28);
+  if (v1 != (struct_24 *)0x0 && v1->f_0 == 23117) {
     v2 = v1->f_3c;
     if (*(int *)(v2 + (__int64)v1) == 17744 && (*(_WORD *)(v2 + (__int64)v1 + 24) == 523 && (*(_DWORD *)(v2 + (__int64)v1 + 132) >= 15 && *(int *)(v2 + (__int64)v1 + 248) != 0))) {
       UNRECOVERED();
@@ -5520,24 +5154,16 @@ void sub_7ff765a64e74(unsigned int a1, _QWORD a2, _QWORD a3, _QWORD a4)
   frame.f_20 = (__int64)auStack_res10 + 0x10;
   *(int *)((__int64)&frame + 4) = 2;
   frame.f_8 = 2;
-  sub_7ff765a64b7c(&frame,(void *)&frame.f_8,(__int64 *)&frame.f_10,(int *)((__int64)&frame + 4));
+  crt_seh_guarded_call_operator_call_4b7c(&frame,(void *)&frame.f_8,(__int64 *)&frame.f_10,(int *)((__int64)&frame + 4));
   if (*(int *)((__int64)auStack_res10 + 8) != 0) {
     UNRECOVERED();
   }
-  v3 = sub_7ff765a67084((unsigned __int64)a1, 0, 0, 0);
-  if ((int)v3 == 1) {
+  v3 = __acrt_get_process_end_policy();
+  if (v3 == 1) {
     sub_7ff765a64da0((unsigned __int64)a1, 0, 0);
     UNRECOVERED();
   }
   UNRECOVERED();
-}
-
-// function at 0x4e80, read from the machine it runs on
-
-__int64 sub_7ff765a64e80(_QWORD a1, _QWORD a2, _QWORD a3)
-{
-
-  return sub_7ff765a670c0(a1, a2, a3);
 }
 
 // function at 0x5354, read from the machine it runs on
@@ -5549,21 +5175,12 @@ void sub_7ff765a65354(int a1)
   return;
 }
 
-// function at 0x537c, read from the machine it runs on
-
-void sub_7ff765a6537c(_QWORD a1)
-{
-
-  qword_7ff765a98538 = a1;
-  return;
-}
-
 // function at 0x53dc, read from the machine it runs on
 // a way not written: code nobody can read, at 0x5480
 // a way not written: code nobody can read, at 0x5458
 // a way not written: code nobody can read, at 0x549a
 
-void sub_7ff765a653dc(_BYTE *a1, void **a2, unsigned __int8 *a3, struct_18 *a4, __int64 *a5)
+void sub_7ff765a653dc(_BYTE *a1, void **a2, unsigned __int8 *a3, struct_26 *a4, __int64 *a5)
 {
   unsigned __int8 v1;
   unsigned __int8 v2;
@@ -5623,6 +5240,7 @@ void sub_7ff765a653dc(_BYTE *a1, void **a2, unsigned __int8 *a3, struct_18 *a4, 
 
 __int64 sub_7ff765a65598(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
+  __int64 v1;
 
   // the parameters after the first 3 are for the way not written: what it reads there could not be told apart
   if (a1 >= 0x1fffffffffffffffULL) {
@@ -5631,10 +5249,11 @@ __int64 sub_7ff765a65598(unsigned __int64 a1, unsigned __int64 a2, unsigned __in
   if (a2 >= 0xffffffffffffffffULL / a3) {
     UNRECOVERED();
   }
-  if (a2 * a3 < ~(a1 << 3)) {
-    return sub_7ff765a670c0((a1 << 3) + a2 * a3, 1, a3);
+  if (a2 * a3 >= ~(a1 << 3)) {
+    UNRECOVERED();
   }
-  UNRECOVERED();
+  v1 = (__int64)a2 * (__int64)a3;
+  return _calloc_base((a1 << 3) + v1, 1, a3, v1);
 }
 
 // function at 0x55f8, read from the machine it runs on
@@ -5657,7 +5276,7 @@ __int64 sub_7ff765a655f8(__int64 a1, _QWORD a2, _QWORD a3, _QWORD a4)
   if ((int)a1 != 1 && (int)a1 != 2) {
     UNRECOVERED();
   }
-  sub_7ff765a682d4(a1, a2, a3, a4);
+  __acrt_initialize_multibyte(a1, a2, a3, a4);
   (*(code *)qword_7ff765a6f198)(0,&byte_7ff765a98540, 260);
   v1 = (_BYTE *)off_7ff765a98680;
   qword_7ff765a98690 = (__int64)&byte_7ff765a98540;
@@ -5685,12 +5304,12 @@ __int64 sub_7ff765a655f8(__int64 a1, _QWORD a2, _QWORD a3, _QWORD a4)
 }
 
 // function at 0x57ec, read from the machine it runs on
-// a way not written: code nobody can read, at 0x63dd
 // a way not written: code nobody can read, at 0x63a3
 // a way not written: code nobody can read, at 0x63a5
 // a way not written: code nobody can read, at 0x58ac
+// a way not written: code nobody can read, at 0x63dd
 
-__int64 sub_7ff765a657ec(_BYTE *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+__int64 sub_7ff765a657ec(_BYTE *a1, _QWORD a2, _QWORD a3, __int64 a4)
 {
   unsigned __int8 *v1;
   __int64 v2;
@@ -5710,7 +5329,6 @@ __int64 sub_7ff765a657ec(_BYTE *a1, unsigned __int64 a2, unsigned __int64 a3, un
   unsigned __int8 *v16;
   __int64 v17;
 
-  // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   v1 = a1;
   v2 = 0;
   while (*v1 != 0) {
@@ -5720,12 +5338,13 @@ __int64 sub_7ff765a657ec(_BYTE *a1, unsigned __int64 a2, unsigned __int64 a3, un
       if (v1[v4 + 1] == 0) {
         v1 = v1 + v4 + 2;
         v2 = v3 == '=' ? v2 : v2 + 1;
+        a4 = (unsigned __int64)a4 & 0xffffffffffffff00ULL | (unsigned __int64)v3;
         break;
       }
       v4++;
     }
   }
-  v5 = sub_7ff765a670c0(v2 + 1, 8, v2);
+  v5 = _calloc_base(v2 + 1, 8, v2, a4);
   if (v5 == (void **)0x0) {
     v5 = (void **)0x0;
   }
@@ -5734,7 +5353,7 @@ __int64 sub_7ff765a657ec(_BYTE *a1, unsigned __int64 a2, unsigned __int64 a3, un
       for (v6 = -1; a1[v6 + 1] != 0; v6++) {
       }
       if (*a1 != '=') {
-        v7 = sub_7ff765a670c0(v6 + 2, 1, 0);
+        v7 = _calloc_base(v6 + 2, 1, 0, 0);
         v8 = v6 + 2;
         v9 = v5;
         while (true) {
@@ -5779,7 +5398,7 @@ LABEL_7ff765a663d8:
             }
             v8 = v17 + 2;
             if (v15[v14] != '=') {
-              v7 = sub_7ff765a670c0(v17 + 2, 1,(__int64)a1 - (__int64)v7);
+              v7 = _calloc_base(v17 + 2, 1,(__int64)a1 - (__int64)v7, v11 + 1);
               a1 = v16;
               v9++;
               break;
@@ -5804,60 +5423,6 @@ void sub_7ff765a65b0c(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
   sub_7ff765a65780(a1, a2, a3, a4);
   return;
-}
-
-// function at 0x5b14, read from the machine it runs on
-
-void sub_7ff765a65b14(__int64 *a1, unsigned __int8 *a2, __int64 a3, __int64 a4)
-{
-  __int64 *v1;
-  void *v2;
-  __int64 v3;
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  v1 = a1;
-  v2 = (void *)a2;
-  for (v3 = 0; v3 != (a2 < (_BYTE *)a1 ? 0 : (__int64)((unsigned __int64)a2 - (unsigned __int64)a1 + 7 >> 3)); v3++) {
-    if (a1[v3] != 0) {
-      (*(code *)qword_7ff765a6f298)(v1, v2, a3, a4);
-      v1 = (__int64 *)0x0;
-      v2 = (void *)0x0;
-      a3 = 0;
-      a4 = 0;
-    }
-  }
-  return;
-}
-
-// function at 0x5b78, read from the machine it runs on
-
-__int64 sub_7ff765a65b78(a1, a2, a3, a4)
-__int64 *a1;
-void *a2;
-__int64 a3;
-__int64 a4;
-
-{
-  __int64 *v1;
-  void *v2;
-  __int64 v3;
-
-  v1 = a1;
-  v2 = a2;
-  while (a1 != a2) {
-    if (*a1 != 0) {
-      v3 = (*(code *)qword_7ff765a6f298)(v1, v2, a3, a4);
-      if ((int)v3 != 0) {
-        return v3;
-      }
-      v1 = (__int64 *)0x0;
-      v2 = (void *)0x0;
-      a3 = 0;
-      a4 = 0;
-    }
-    a1++;
-  }
-  return 0;
 }
 
 // function at 0x5bb8, read from the machine it runs on
@@ -5899,25 +5464,13 @@ void sub_7ff765a65c30(_QWORD a1, int *a2, _QWORD a3, int *a4)
   __int64 *v1;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  sub_7ff765a67014(*a2);
+  __acrt_lock(*a2, a2, a3, a4, 0LL);
   for (v1 = (__int64 *)&qword_7ff765a986e0; (__int64)v1 != (__int64)&unk_7ff765a986e8; v1++) {
     if (*v1 != (__int64)&byte_7ff765a79060) {
       UNRECOVERED();
     }
   }
-  sub_7ff765a67068(*a4);
-  return;
-}
-
-// function at 0x5cac, read from the machine it runs on
-
-void sub_7ff765a65cac(void)
-{
-  int auStack_res8 [8];
-
-  auStack_res8[2] = 4;
-  auStack_res8[4] = 4;
-  sub_7ff765a65c30(auStack_res8, auStack_res8 + 4, auStack_res8, auStack_res8 + 2);
+  __acrt_unlock(*a4, 0);
   return;
 }
 
@@ -5971,187 +5524,13 @@ __int64 sub_7ff765a65d7c(void)
   return (__int64)&byte_7ff765a986a0;
 }
 
-// function at 0x5d84, read from the machine it runs on
-// a way not written: code nobody can read, at 0x5fec
-// a way not written: code nobody can read, at 0x6098
-// a way not written: code nobody can read, at 0x652c
-
-__int64 sub_7ff765a65d84(_QWORD a1, int *a2, void **a3, int *a4)
-{
-  struct_20 *v1;
-  unsigned __int64 v2;
-  unsigned __int64 v3;
-  unsigned __int64 v4;
-  unsigned __int8 v5;
-  __int64 *v6;
-  unsigned __int64 v7;
-  struct_20 *v8;
-  unsigned int v9;
-  __int64 *v10;
-  unsigned __int64 v11;
-  __int64 v12;
-  __int64 v13;
-
-  sub_7ff765a67014(*a2);
-  v1 = *(void **)*a3;
-  if (v1 == (struct_20 *)0x0) {
-    UNRECOVERED();
-  }
-  v2 = (unsigned __int64)v1->f_0;
-  v3 = qword_7ff765a79028;
-  v4 = (unsigned __int64)v1->f_8;
-  v5 = (unsigned __int8)((unsigned __int8)v3 & 0x3f);
-  if (((v2 ^ v3) << 64 - v5 | (v2 ^ v3) >> v5) - 1 < 0xfffffffffffffffeULL) {
-    v6 = (__int64 *)((v4 ^ v3) << 64 - v5 | (v4 ^ v3) >> v5);
-    v7 = v3;
-    v8 = (struct_20 *)0x0;
-    v9 = (int)v3 & 0x3f;
-    while (true) {
-      v10 = v6 - 1;
-      if ((unsigned __int64)v10 < ((v2 ^ v3) << 64 - (unsigned __int8)((unsigned __int8)v3 & 0x3f) | (v2 ^ v3) >> (unsigned __int8)((unsigned __int8)v3 & 0x3f))) {
-        break;
-      }
-      if (v6[-1] == ((0 << 64 - (unsigned __int8)(64 - ((int)v3 & 0x3f) & 0x3f) | 0 >> (unsigned __int8)(64 - ((int)v3 & 0x3f) & 0x3f)) ^ v3)) {
-        v6 = v10;
-      }
-      else {
-        v6[-1] = (0 << 64 - (unsigned __int8)(-(int)v3 & 0x3f) | 0 >> (unsigned __int8)(-(int)v3 & 0x3f)) ^ v3;
-        (*(code *)qword_7ff765a6f298)((unsigned __int64)v9, v8, v7,(unsigned __int64)v9);
-        v7 = qword_7ff765a79028;
-        v8 = *(void **)*a3;
-        v11 = (unsigned __int64)v8->f_8;
-        if ((((unsigned __int64)v8->f_0 ^ v7) << 64 - (unsigned __int8)((unsigned __int8)v7 & 0x3f) | ((unsigned __int64)v8->f_0 ^ v7) >> (unsigned __int8)((unsigned __int8)v7 & 0x3f)) != ((v2 ^ v3) << 64 - (unsigned __int8)((unsigned __int8)v3 & 0x3f) | (v2 ^ v3) >> (unsigned __int8)((unsigned __int8)v3 & 0x3f))) {
-          UNRECOVERED();
-        }
-        v6 = v10;
-        v9 = (int)v7 & 0x3f;
-        if (((v11 ^ v7) << 64 - (unsigned __int8)((unsigned __int8)v7 & 0x3f) | (v11 ^ v7) >> (unsigned __int8)((unsigned __int8)v7 & 0x3f)) != ((v4 ^ v3) << 64 - (unsigned __int8)((unsigned __int8)v3 & 0x3f) | (v4 ^ v3) >> (unsigned __int8)((unsigned __int8)v3 & 0x3f))) {
-          UNRECOVERED();
-        }
-      }
-    }
-    if (((v2 ^ v3) << 64 - (unsigned __int8)((unsigned __int8)v3 & 0x3f) | (v2 ^ v3) >> (unsigned __int8)((unsigned __int8)v3 & 0x3f)) != -1) {
-      if (((v2 ^ v3) << 64 - (unsigned __int8)((unsigned __int8)v3 & 0x3f) | (v2 ^ v3) >> (unsigned __int8)((unsigned __int8)v3 & 0x3f)) != 0) {
-        v12 = (*(code *)qword_7ff765a6f1c8)(qword_7ff765a98f18, 0,(v2 ^ v3) << 64 - (unsigned __int8)((unsigned __int8)v3 & 0x3f) | (v2 ^ v3) >> (unsigned __int8)((unsigned __int8)v3 & 0x3f),(unsigned __int64)v9, v6 - 1, sub_7ff765a660b4);
-        if ((int)v12 == 0) {
-          UNRECOVERED();
-        }
-      }
-      v7 = qword_7ff765a79028;
-    }
-    v13 = (__int64)(0 << 64 - (unsigned __int8)(64 - ((int)v7 & 0x3f) & 0x3f) | 0 >> (unsigned __int8)(64 - ((int)v7 & 0x3f) & 0x3f)) ^ (__int64)v7;
-    *(__int64 *)*(void **)*a3 = v13;
-    *(__int64 *)((__int64)*(void **)*a3 + 8) = v13;
-    *(__int64 *)((__int64)*(void **)*a3 + 0x10) = v13;
-  }
-  sub_7ff765a67068(*a4);
-  return 0;
-}
-
-// function at 0x5dc0, read from the machine it runs on
-// a way not written: code nobody can read, at 0x5eac
-// a way not written: code nobody can read, at 0x5e2a
-
-__int64 sub_7ff765a65dc0(_QWORD a1, struct_26 *a2, struct_21 *a3, int *a4)
-{
-  struct_22 *v1;
-  unsigned __int64 v2;
-  unsigned __int64 v3;
-  unsigned __int8 v4;
-  unsigned __int64 v5;
-  __int64 *v6;
-  __int64 *v7;
-  unsigned __int8 *v8;
-  unsigned __int8 v9;
-  __int64 v10;
-  unsigned __int64 v11;
-  __int64 v12;
-  __int64 v13;
-  unsigned __int64 v14;
-  __int64 v15;
-  unsigned __int8 v16;
-  __int64 v17;
-  __int64 v18;
-  unsigned __int64 v19;
-  __int64 v20;
-  unsigned __int8 v21;
-  __int64 v22;
-  unsigned __int64 v23;
-  __int64 v24;
-  __int64 v25;
-  __int64 v26;
-  unsigned __int8 *v27;
-  void *v28;
-  unsigned __int64 v29;
-  unsigned __int64 v30;
-  unsigned __int64 v31;
-
-  sub_7ff765a67014(a2->f_0);
-  v1 = *(void **)a3->f_0;
-  if (v1 == (struct_22 *)0x0) {
-    UNRECOVERED();
-  }
-  v2 = qword_7ff765a79028;
-  v3 = (unsigned __int64)v1->f_0;
-  v4 = (unsigned __int8)((unsigned __int8)v2 & 0x3f);
-  v5 = (unsigned __int64)v1->f_10;
-  v6 = (__int64 *)((v3 ^ v2) << 64 - v4 | (v3 ^ v2) >> v4);
-  v7 = (__int64 *)(((unsigned __int64)v1->f_8 ^ v2) << 64 - v4 | ((unsigned __int64)v1->f_8 ^ v2) >> v4);
-  v8 = (_BYTE *)((v5 ^ v2) << 64 - v4 | (v5 ^ v2) >> v4);
-  if (v7 == (__int64 *)v8) {
-    v9 = (unsigned __int8)((unsigned __int8)v2 & 0x3f);
-    v10 = (__int64)v8 - (__int64)v6;
-    v11 = (unsigned __int64)(v10 >> 3);
-    v12 = (__int64)min(v11, 512) + (__int64)v11;
-    v13 = (__int64)((v5 ^ v2) << 64 - v9 | (v5 ^ v2) >> v9) - (__int64)((v3 ^ v2) << 64 - v9 | (v3 ^ v2) >> v9);
-    v14 = (unsigned __int64)(v13 >> 3);
-    v15 = (__int64)min(v14, 512) + (__int64)v14;
-    if ((v15 == 0 ? 32 : (unsigned __int64)v15) < v14) {
-      UNRECOVERED();
-    }
-    v16 = (unsigned __int8)((unsigned __int8)v2 & 0x3f);
-    v17 = (__int64)((v3 ^ v2) << 64 - v16 | (v3 ^ v2) >> v16);
-    v18 = (__int64)((v5 ^ v2) << 64 - v16 | (v5 ^ v2) >> v16) - v17;
-    v19 = (unsigned __int64)(v18 >> 3);
-    v20 = (__int64)min(v19, 512) + (__int64)v19;
-    v6 = sub_7ff765a69fe0(v17, v20 == 0 ? 32 : v20, 8, 0);
-    if (v6 == (__int64 *)0x0) {
-      UNRECOVERED();
-    }
-    v21 = (unsigned __int8)((unsigned __int8)v2 & 0x3f);
-    v22 = (__int64)((v5 ^ v2) << 64 - v21 | (v5 ^ v2) >> v21) - (__int64)((v3 ^ v2) << 64 - v21 | (v3 ^ v2) >> v21);
-    v23 = (unsigned __int64)(v22 >> 3);
-    v24 = (__int64)min(v23, 512) + (__int64)v23;
-    v7 = v6 + v11;
-    v25 = (v12 == 0 ? 32 : v12) * 8;
-    v8 = (_BYTE *)((__int64)v6 + v25);
-    v2 = qword_7ff765a79028;
-    v26 = (v24 == 0 ? 32 : v24) * 8;
-    v27 = (_BYTE *)((__int64)v6 + v26);
-    v28 = (void *)((__int64)v6 + v23 * 8);
-    if ((v27 < v28 ? 0 : (__int64)((unsigned __int64)v27 - (unsigned __int64)v28 + 7 >> 3)) != 0) {
-      __stosq(v7,(0 << 64 - (unsigned __int8)(64 - ((int)v2 & 0x3f) & 0x3f) | 0 >> (unsigned __int8)(64 - ((int)v2 & 0x3f) & 0x3f)) ^ v2, v8 < (_BYTE *)v7 ? 0 : (__int64)((unsigned __int64)v8 - (unsigned __int64)v7 + 7 >> 3));
-      v2 = qword_7ff765a79028;
-    }
-  }
-  *v7 = (*(_QWORD *)a3->f_8 << 64 - (unsigned __int8)(64 - ((int)v2 & 0x3f) & 0x3f) | *(_QWORD *)a3->f_8 >> (unsigned __int8)(64 - ((int)v2 & 0x3f) & 0x3f)) ^ v2;
-  v29 = qword_7ff765a79028;
-  *(__int64 *)*(void **)a3->f_0 = ((unsigned __int64)v6 << 64 - (unsigned __int8)(64 - ((int)v29 & 0x3f) & 0x3f) | (unsigned __int64)v6 >> (unsigned __int8)(64 - ((int)v29 & 0x3f) & 0x3f)) ^ v29;
-  v30 = qword_7ff765a79028;
-  *(__int64 *)((__int64)*(void **)a3->f_0 + 8) = ((unsigned __int64)v7 + 8 << 64 - (unsigned __int8)(64 - ((int)v30 & 0x3f) & 0x3f) | (unsigned __int64)v7 + 8 >> (unsigned __int8)(64 - ((int)v30 & 0x3f) & 0x3f)) ^ v30;
-  v31 = qword_7ff765a79028;
-  *(__int64 *)((__int64)*(void **)a3->f_0 + 0x10) = ((unsigned __int64)v8 << 64 - (unsigned __int8)(64 - ((int)v31 & 0x3f) & 0x3f) | (unsigned __int64)v8 >> (unsigned __int8)(64 - ((int)v31 & 0x3f) & 0x3f)) ^ v31;
-  sub_7ff765a67068(*a4);
-  return 0;
-}
-
 // function at 0x5dfc, read from the machine it runs on
 // a way not written: code nobody can read, at 0x5eac
 // a way not written: code nobody can read, at 0x5e2a
 
-__int64 sub_7ff765a65dfc(struct_23 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
+__int64 sub_7ff765a65dfc(struct_27 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
-  struct_24 *v1;
+  struct_28 *v1;
   unsigned __int64 v2;
   unsigned __int64 v3;
   unsigned __int8 v4;
@@ -6161,30 +5540,30 @@ __int64 sub_7ff765a65dfc(struct_23 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
   unsigned __int8 *v8;
   unsigned __int8 v9;
   __int64 v10;
-  unsigned __int64 v11;
-  __int64 v12;
+  __int64 v11;
+  unsigned __int64 v12;
   __int64 v13;
   unsigned __int64 v14;
-  __int64 v15;
-  unsigned __int8 v16;
+  unsigned __int8 v15;
+  __int64 v16;
   __int64 v17;
-  __int64 v18;
-  unsigned __int64 v19;
-  __int64 v20;
-  unsigned __int8 v21;
-  __int64 v22;
-  unsigned __int64 v23;
+  unsigned __int64 v18;
+  __int64 v19;
+  unsigned __int8 v20;
+  __int64 v21;
+  unsigned __int64 v22;
+  __int64 v23;
   __int64 v24;
   __int64 v25;
-  __int64 v26;
-  unsigned __int8 *v27;
-  void *v28;
+  unsigned __int8 *v26;
+  void *v27;
+  __int64 v28;
   unsigned __int64 v29;
   unsigned __int64 v30;
   unsigned __int64 v31;
 
   v1 = *(void **)a1->f_0;
-  if (v1 == (struct_24 *)0x0) {
+  if (v1 == (struct_28 *)0x0) {
     UNRECOVERED();
   }
   v2 = qword_7ff765a79028;
@@ -6197,36 +5576,36 @@ __int64 sub_7ff765a65dfc(struct_23 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
   if (v7 == (__int64 *)v8) {
     v9 = (unsigned __int8)((unsigned __int8)v2 & 0x3f);
     v10 = (__int64)v8 - (__int64)v6;
-    v11 = (unsigned __int64)(v10 >> 3);
-    v12 = (__int64)min(v11, 512) + (__int64)v11;
-    v13 = (__int64)((v5 ^ v2) << 64 - v9 | (v5 ^ v2) >> v9) - (__int64)((v3 ^ v2) << 64 - v9 | (v3 ^ v2) >> v9);
-    v14 = (unsigned __int64)(v13 >> 3);
-    v15 = (__int64)min(v14, 512) + (__int64)v14;
-    if ((v15 == 0 ? 32 : (unsigned __int64)v15) < v14) {
+    v11 = (__int64)((v5 ^ v2) << 64 - v9 | (v5 ^ v2) >> v9) - (__int64)((v3 ^ v2) << 64 - v9 | (v3 ^ v2) >> v9);
+    v12 = (unsigned __int64)(v11 >> 3);
+    v13 = (__int64)min(v12, 512) + (__int64)v12;
+    v14 = v13 == 0 ? 32 : (unsigned __int64)v13;
+    if (v14 < v12) {
       UNRECOVERED();
     }
-    v16 = (unsigned __int8)((unsigned __int8)v2 & 0x3f);
-    v17 = (__int64)((v3 ^ v2) << 64 - v16 | (v3 ^ v2) >> v16);
-    v18 = (__int64)((v5 ^ v2) << 64 - v16 | (v5 ^ v2) >> v16) - v17;
-    v19 = (unsigned __int64)(v18 >> 3);
-    v20 = (__int64)min(v19, 512) + (__int64)v19;
-    v6 = sub_7ff765a69fe0(v17, v20 == 0 ? 32 : v20, 8, a4);
+    v15 = (unsigned __int8)((unsigned __int8)v2 & 0x3f);
+    v16 = (__int64)((v3 ^ v2) << 64 - v15 | (v3 ^ v2) >> v15);
+    v17 = (__int64)((v5 ^ v2) << 64 - v15 | (v5 ^ v2) >> v15) - v16;
+    v18 = (unsigned __int64)(v17 >> 3);
+    v19 = (__int64)min(v18, 512) + (__int64)v18;
+    v6 = sub_7ff765a69fe0(v16, v19 == 0 ? 32 : v19, 8, a4);
     if (v6 == (__int64 *)0x0) {
       UNRECOVERED();
     }
-    v21 = (unsigned __int8)((unsigned __int8)v2 & 0x3f);
-    v22 = (__int64)((v5 ^ v2) << 64 - v21 | (v5 ^ v2) >> v21) - (__int64)((v3 ^ v2) << 64 - v21 | (v3 ^ v2) >> v21);
-    v23 = (unsigned __int64)(v22 >> 3);
-    v24 = (__int64)min(v23, 512) + (__int64)v23;
-    v7 = v6 + v11;
-    v25 = (v12 == 0 ? 32 : v12) * 8;
-    v8 = (_BYTE *)((__int64)v6 + v25);
+    v20 = (unsigned __int8)((unsigned __int8)v2 & 0x3f);
+    v21 = (__int64)((v5 ^ v2) << 64 - v20 | (v5 ^ v2) >> v20) - (__int64)((v3 ^ v2) << 64 - v20 | (v3 ^ v2) >> v20);
+    v22 = (unsigned __int64)(v21 >> 3);
+    v23 = (__int64)min(v22, 512) + (__int64)v22;
+    v7 = v6 + (v10 >> 3);
+    v24 = (__int64)v14 * 8;
+    v8 = (_BYTE *)((__int64)v6 + v24);
     v2 = qword_7ff765a79028;
-    v26 = (v24 == 0 ? 32 : v24) * 8;
-    v27 = (_BYTE *)((__int64)v6 + v26);
-    v28 = (void *)((__int64)v6 + v23 * 8);
-    if ((v27 < v28 ? 0 : (__int64)((unsigned __int64)v27 - (unsigned __int64)v28 + 7 >> 3)) != 0) {
-      __stosq(v7,(0 << 64 - (unsigned __int8)(64 - ((int)v2 & 0x3f) & 0x3f) | 0 >> (unsigned __int8)(64 - ((int)v2 & 0x3f) & 0x3f)) ^ v2, v8 < (_BYTE *)v7 ? 0 : (__int64)((unsigned __int64)v8 - (unsigned __int64)v7 + 7 >> 3));
+    v25 = (v23 == 0 ? 32 : v23) * 8;
+    v26 = (_BYTE *)((__int64)v6 + v25);
+    v27 = (void *)((__int64)v6 + v22 * 8);
+    v28 = v26 < v27 ? 0 : (__int64)((unsigned __int64)v26 - (unsigned __int64)v27 + 7 >> 3);
+    if (v28 != 0) {
+      __stosq(v7,(0 << 64 - (unsigned __int8)(64 - ((int)v2 & 0x3f) & 0x3f) | 0 >> (unsigned __int8)(64 - ((int)v2 & 0x3f) & 0x3f)) ^ v2, v28);
       v2 = qword_7ff765a79028;
     }
   }
@@ -6245,9 +5624,9 @@ __int64 sub_7ff765a65dfc(struct_23 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // a way not written: code nobody can read, at 0x6098
 // a way not written: code nobody can read, at 0x652c
 
-__int64 sub_7ff765a65fc0(void **a1, struct_25 *a2, unsigned __int64 a3, unsigned __int64 a4)
+__int64 sub_7ff765a65fc0(void **a1, struct_29 *a2, unsigned __int64 a3, unsigned __int64 a4)
 {
-  struct_25 *v1;
+  struct_29 *v1;
   unsigned __int64 v2;
   unsigned __int64 v3;
   unsigned __int64 v4;
@@ -6262,7 +5641,7 @@ __int64 sub_7ff765a65fc0(void **a1, struct_25 *a2, unsigned __int64 a3, unsigned
 
   // the parameters after the first 2 are for the way not written: what it reads there could not be told apart
   v1 = *(void **)*a1;
-  if (v1 == (struct_25 *)0x0) {
+  if (v1 == (struct_29 *)0x0) {
     UNRECOVERED();
   }
   v2 = (unsigned __int64)v1->f_0;
@@ -6335,35 +5714,19 @@ __int64 sub_7ff765a6610c(_QWORD a1)
   frame.f_10 = (__int64 *)((__int64)auStack_res8 + 8);
   *(int *)((__int64)auStack_res8 + 0x18) = 2;
   frame.f_0 = 2;
-  return sub_7ff765a65dc0((__int64)auStack_res8 + 0x10,&frame,(__int64 *)&frame.f_8,(int *)((__int64)auStack_res8 + 0x18));
-}
-
-// function at 0x611c, read from the machine it runs on
-
-void sub_7ff765a6611c(_QWORD a1)
-{
-  __int64 var_18 [3];
-  _BYTE auStack_res8 [32];
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  *(_QWORD *)auStack_res8 = a1;
-  var_18[0] = (__int64)auStack_res8;
-  *(int *)((__int64)auStack_res8 + 0x10) = 2;
-  *(int *)((__int64)auStack_res8 + 0x18) = 2;
-  sub_7ff765a65d84((__int64)auStack_res8 + 8,(int *)((__int64)auStack_res8 + 0x18), var_18,(int *)((__int64)auStack_res8 + 0x10));
-  return;
+  return crt_seh_guarded_call_operator_call_5dc0((__int64)auStack_res8 + 0x10,&frame,(__int64 *)&frame.f_8,(int *)((__int64)auStack_res8 + 0x18));
 }
 
 // function at 0x6158, read from the machine it runs on
 // a way not written: code nobody can read, at 0x6163
 
-__int64 sub_7ff765a66158(struct_29 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+__int64 sub_7ff765a66158(struct_32 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   unsigned __int64 v1;
   __int64 v2;
 
   // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
-  if (a1 == (struct_29 *)0x0) {
+  if (a1 == (struct_32 *)0x0) {
     UNRECOVERED();
   }
   if (a1->f_0 != a1->f_10) {
@@ -6385,23 +5748,6 @@ __int64 sub_7ff765a661f4(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
   // how many arguments the function at 0x7ff765a66158 takes could not be read: it is given what the registers hold
   sub_7ff765a66158(&byte_7ff765a986a8, a2, a3, a4);
   return (unsigned __int64)sub_7ff765a66158(&byte_7ff765a986c0, 0, 0, 0) & 0xffffffffffffff00ULL | (unsigned __int64)1;
-}
-
-// function at 0x6228, read from the machine it runs on
-
-__int64 sub_7ff765a66228(void)
-{
-  unsigned __int64 v1;
-  __int64 v2;
-
-  v1 = qword_7ff765a79028;
-  v2 = (__int64)(0 << 64 - (unsigned __int8)(64 - ((int)v1 & 0x3f) & 0x3f) | 0 >> (unsigned __int8)(64 - ((int)v1 & 0x3f) & 0x3f)) ^ (__int64)v1;
-  qword_7ff765a986d8 = v2;
-  sub_7ff765a6a164(v2);
-  sub_7ff765a6a248(v2);
-  sub_7ff765a6537c(v2);
-  sub_7ff765a64dfc(v2);
-  return 1;
 }
 
 // function at 0x6320, read from the machine it runs on
@@ -6455,155 +5801,23 @@ LABEL_7ff765a663d8:
   return 0;
 }
 
-// function at 0x650c, read from the machine it runs on
-// a way not written: code nobody can read, at 0x652c
-
-void sub_7ff765a6650c(a1, a2, a3, a4)
-_QWORD a1;
-_QWORD a2;
-_QWORD a3;
-_QWORD a4;
-
-{
-  __int64 v1;
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  if (a1 == 0) {
-    return;
-  }
-  v1 = (*(code *)qword_7ff765a6f1c8)(qword_7ff765a98f18, 0, a1, a4);
-  if ((int)v1 == 0) {
-    UNRECOVERED();
-  }
-  return;
-}
-
 // function at 0x654c, read from the machine it runs on
 // a way not written: code nobody can read, at 0x6597
 // a way not written: code nobody can read, at 0x6569
 
-__int64 sub_7ff765a6654c(a1, a2, a3, a4)
-unsigned __int64 a1;
-_QWORD a2;
-_QWORD a3;
-_QWORD a4;
-
+__int64 sub_7ff765a6654c(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   __int64 v1;
 
+  // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
   if (a1 >= 0xffffffffffffffe1ULL) {
     UNRECOVERED();
   }
-  v1 = (*(code *)qword_7ff765a6f1d0)(qword_7ff765a98f18, 0, a1 == 0 ? 1 : (__int64)a1, a4);
+  v1 = (*(code *)qword_7ff765a6f1d0)(qword_7ff765a98f18, 0, a1 == 0 ? 1 : (__int64)a1);
   if (v1 == 0) {
     UNRECOVERED();
   }
   return v1;
-}
-
-// function at 0x6708, read from the machine it runs on
-
-void sub_7ff765a66708(_QWORD a1)
-{
-
-  (*(_QWORD *)&qword_7ff765a986d8) = a1;
-  return;
-}
-
-// function at 0x6948, read from the machine it runs on
-
-void sub_7ff765a66948(_QWORD a1, int *a2, void **a3, int *a4)
-{
-  int *v1;
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  (*(code *)qword_7ff765a6f118)((__int64)*a2 * 40 + (__int64)&byte_7ff765a986f0, a2, a3, a4);
-  v1 = (int *)*(void **)((__int64)*(void **)*a3 + 0x88);
-  _InterlockedExchangeAdd((int *)v1, 1);
-  (*(code *)qword_7ff765a6f120)((__int64)*a4 * 40 + (__int64)&byte_7ff765a986f0);
-  return;
-}
-
-// function at 0x69c8, read from the machine it runs on
-// a way not written: code nobody can read, at 0x6c74
-
-void sub_7ff765a669c8(_QWORD a1, int *a2, struct_31 *a3, struct_33 *a4)
-{
-  __int64 v1;
-  struct_32 *v2;
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // how many arguments the function at 0x7ff765a69588 takes could not be read: it is given what the registers hold
-  (*(code *)qword_7ff765a6f118)((__int64)*a2 * 40 + (__int64)&byte_7ff765a986f0, a2, a3, a4);
-  v1 = *(__int64 *)*(void **)a3->f_8;
-  v2 = *(void **)a3->f_0;
-  if (v2->f_90 != (struct_61 *)0x0) {
-    UNRECOVERED();
-  }
-  v2->f_90 = (struct_61 *)v1;
-  if (v1 != 0) {
-    sub_7ff765a69588(v1, v1, 0, 0);
-    v1 = 0;
-  }
-  (*(code *)qword_7ff765a6f120)((__int64)a4->f_0 * 40 + (__int64)&byte_7ff765a986f0, v1);
-  return;
-}
-
-// function at 0x6a70, read from the machine it runs on
-
-void sub_7ff765a66a70(struct_35 *a1)
-{
-  typedef struct {
-    int f_0;
-    int f_4;
-    struct_35 *f_8;
-    __int64 f_10;
-    void **f_18;
-    void **f_20;
-    __int64 *f_28;
-    unsigned __int8 unknown_30[8];
-  } LocalFrame;
-  LocalFrame frame;
-  int auStack_res10 [6];
-
-  frame.f_8 = a1;
-  frame.f_18 = (void **)&frame.f_8;
-  auStack_res10[2] = 5;
-  auStack_res10[4] = 5;
-  frame.f_20 = (void **)&frame.f_8;
-  frame.f_28 = (__int64 *)&frame.f_10;
-  frame.f_0 = 4;
-  frame.f_4 = 4;
-  frame.f_10 = (__int64)&qword_7ff765a986e0;
-  a1->f_28 = 1;
-  frame.f_8->f_0 = &byte_7ff765a70290;
-  frame.f_8->f_3a8 = 1;
-  frame.f_8->f_88 = &byte_7ff765a791d0;
-  frame.f_8->f_bc = 67;
-  frame.f_8->f_1c2 = 67;
-  frame.f_8->f_3a0 = 0;
-  sub_7ff765a66948(auStack_res10, auStack_res10 + 4,(void **)&frame.f_18, auStack_res10 + 2);
-  sub_7ff765a669c8(auStack_res10,(int *)&frame.f_4,(void **)&frame.f_20,&frame);
-  return;
-}
-
-// function at 0x6c58, read from the machine it runs on
-// a way not written: code nobody can read, at 0x6c74
-
-void sub_7ff765a66c58(struct_36 *a1, _QWORD a2, _QWORD a3, _QWORD a4)
-{
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // how many arguments the function at 0x7ff765a69588 takes could not be read: it is given what the registers hold
-  if (a1->f_90 != (struct_61 *)0x0) {
-    UNRECOVERED();
-  }
-  a1->f_90 = (struct_61 *)a2;
-  if (a2 == 0) {
-    return;
-  }
-  sub_7ff765a69588(a2, a2, a3, a4);
-  return;
 }
 
 // function at 0x6cc0, read from the machine it runs on
@@ -6634,31 +5848,6 @@ __int64 sub_7ff765a66cc0(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
   return v3;
 }
 
-// function at 0x6d8c, read from the machine it runs on
-// a way not written: code nobody can read, at 0x6db0
-// a way not written: code nobody can read, at 0x6db2
-// a way not written: code nobody can read, at 0x6db8
-
-__int64 sub_7ff765a66d8c(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
-{
-  int v1;
-  __int64 v2;
-
-  // how many arguments the function at 0x7ff765a69d28 takes could not be read: it is given what the registers hold
-  v1 = dword_7ff765a79058;
-  if (v1 == -1) {
-    UNRECOVERED();
-  }
-  v2 = sub_7ff765a69d28(v1, a2, a3, a4);
-  if (v2 == 0) {
-    UNRECOVERED();
-  }
-  if (v2 == -1) {
-    UNRECOVERED();
-  }
-  return v2;
-}
-
 // function at 0x6e34, read from the machine it runs on
 // a way not written: code nobody can read, at 0x6e5e
 // a way not written: code nobody can read, at 0x6ecc
@@ -6676,7 +5865,7 @@ _QWORD a4;
   int v2;
   __int64 v3;
   __int64 v4;
-  __int64 v5;
+  int *v5;
   __int64 v6;
 
   // how many arguments the function at 0x7ff765a69d28 takes could not be read: it is given what the registers hold
@@ -6694,18 +5883,18 @@ _QWORD a4;
   if ((int)v4 == 0) {
     UNRECOVERED();
   }
-  v5 = (*(code *)qword_7ff765a6f1d0)(qword_7ff765a98f18, 8, 968, 0,(unsigned __int64)(unsigned int)v1, sub_7ff765a66ea2);
-  if (v5 == 0) {
+  v5 = (int *)(*(code *)qword_7ff765a6f1d0)(qword_7ff765a98f18, 8, 968, 0,(unsigned __int64)(unsigned int)v1, sub_7ff765a66ea2);
+  if (v5 == (int *)0x0) {
     UNRECOVERED();
   }
   v6 = sub_7ff765a69d70(dword_7ff765a79058, v5, 0, 0);
   if ((int)v6 == 0) {
     UNRECOVERED();
   }
-  sub_7ff765a66a70(v5);
-  sub_7ff765a6650c(0, 0, 0);
+  construct_ptd_array(v5);
+  _free_base(0);
   (*(code *)qword_7ff765a6f000)((unsigned __int64)(unsigned int)v1);
-  return v5;
+  return (__int64)v5;
 }
 
 // function at 0x6f04, read from the machine it runs on
@@ -6733,96 +5922,25 @@ __int64 sub_7ff765a66f04(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // function at 0x6fcc, read from the machine it runs on
 // a way not written: code nobody can read, at 0x7005
 
-__int64 sub_7ff765a66fcc(_QWORD a1, _QWORD a2, _QWORD a3, __int64 a4)
+__int64 sub_7ff765a66fcc(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   unsigned int v1;
   __int64 v2;
 
-  // how many arguments the function at 0x7ff765a69dc4 takes could not be read: it is given what the registers hold
+  // the parameters after the first 0 are for the way not written: what it reads there could not be told apart
   v1 = 0;
   while (true) {
-    v2 = sub_7ff765a69dc4((unsigned __int64)v1 * 40 + (__int64)&byte_7ff765a986f0, 4000, 0, a4);
+    v2 = __acrt_InitializeCriticalSectionEx((unsigned __int64)v1 * 40 + (__int64)&byte_7ff765a986f0, 4000, 0);
     if ((int)v2 == 0) {
       break;
     }
     dword_7ff765a98920++;
     v1++;
-    a4 = 0;
     if (v1 >= 14) {
       return (unsigned __int64)v2 & 0xffffffffffffff00ULL | (unsigned __int64)1;
     }
   }
   UNRECOVERED();
-}
-
-// function at 0x7014, read from the machine it runs on
-
-void sub_7ff765a67014(a1, a2, a3, a4)
-int a1;
-_QWORD a2;
-_QWORD a3;
-_QWORD a4;
-
-{
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  (*(code *)qword_7ff765a6f118)((__int64)a1 * 40 + (__int64)&byte_7ff765a986f0, a2, a3, a4);
-  return;
-}
-
-// function at 0x7068, read from the machine it runs on
-
-__int64 sub_7ff765a67068(a1, a2, a3, a4)
-int a1;
-_QWORD a2;
-_QWORD a3;
-_QWORD a4;
-
-{
-
-  return (*(code *)qword_7ff765a6f120)((__int64)a1 * 40 + (__int64)&byte_7ff765a986f0, a2, a3, a4);
-}
-
-// function at 0x7084, read from the machine it runs on
-
-__int64 sub_7ff765a67084(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
-{
-  int auStack_res8 [8];
-
-  // how many arguments the function at 0x7ff765a69b6c takes could not be read: it is given what the registers hold
-  auStack_res8[0] = 0;
-  if (*(int *)((__int64)*(void **)(__readgsqword(96) + 32) + 8) >= 0) {
-    sub_7ff765a69b6c(auStack_res8, a2, a3, a4);
-    if (auStack_res8[0] == 1) {
-      return 0;
-    }
-  }
-  return 1;
-}
-
-// function at 0x70c0, read from the machine it runs on
-// a way not written: code nobody can read, at 0x7122
-// a way not written: code nobody can read, at 0x70f1
-
-__int64 sub_7ff765a670c0(a1, a2, a3, a4)
-unsigned __int64 a1;
-unsigned __int64 a2;
-_QWORD a3;
-_QWORD a4;
-
-{
-  __int64 v1;
-  __int64 v2;
-
-  if (a1 != 0 && 0xffffffffffffffe0ULL / a1 < a2) {
-    UNRECOVERED();
-  }
-  v1 = (__int64)a1 * (__int64)a2;
-  v2 = (*(code *)qword_7ff765a6f1d0)(qword_7ff765a98f18, 8, v1 == 0 ? 1 : v1, a4);
-  if (v2 == 0) {
-    UNRECOVERED();
-  }
-  return v2;
 }
 
 // function at 0x7278, read from the machine it runs on
@@ -6852,126 +5970,8 @@ _QWORD a4;
 // a way not written: code nobody can read, at 0x7cd7
 // a way not written: code nobody can read, at 0x7ce9
 // a way not written: code nobody can read, at 0x7d0f
-
-void sub_7ff765a67b94(_QWORD a1, int *a2, struct_40 *a3, int *a4)
-{
-  struct_42 *v1;
-  struct_43 *v2;
-  unsigned __int8 *v3;
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-  __int64 v7;
-  __int64 v8;
-  __int64 v9;
-  __int64 v10;
-  __int64 v11;
-  __int64 v12;
-  struct_42 *v13;
-  __int64 *v14;
-  __int64 *v15;
-  __int64 v16;
-  __int64 v17;
-  __int64 v18;
-  __int64 v19;
-  __int64 v20;
-  __int64 v21;
-  __int64 v22;
-  __int64 v23;
-  __int64 v24;
-  struct_42 *v25;
-  int v26;
-  struct_42 *v27;
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  sub_7ff765a67014(*a2);
-  v1 = *(void **)((__int64)*(void **)a3->f_0 + 0x88);
-  v2 = off_7ff765a98930;
-  if (v2 == (struct_43 *)0x0) {
-    UNRECOVERED();
-  }
-  if ((__int64)v1 == -24) {
-    UNRECOVERED();
-  }
-  v3 = (_BYTE *)&v1->f_18;
-  for (v4 = 2; v4 != 0; v4--) {
-    v5 = *(__int64 *)(v3 + 8);
-    v2->f_0 = *(__int64 *)v3;
-    v2->f_8 = v5;
-    v6 = *(__int64 *)(v3 + 24);
-    v2->f_10 = *(__int64 *)(v3 + 16);
-    v2->f_18 = v6;
-    v7 = *(__int64 *)(v3 + 40);
-    v2->f_20 = *(__int64 *)(v3 + 32);
-    v2->f_28 = v7;
-    v8 = *(__int64 *)(v3 + 56);
-    v2->f_30 = *(__int64 *)(v3 + 48);
-    v2->f_38 = v8;
-    v9 = *(__int64 *)(v3 + 72);
-    v2->f_40 = *(__int64 *)(v3 + 64);
-    v2->f_48 = v9;
-    v10 = *(__int64 *)(v3 + 88);
-    v2->f_50 = *(__int64 *)(v3 + 80);
-    v2->f_58 = v10;
-    v11 = *(__int64 *)(v3 + 104);
-    v2->f_60 = *(__int64 *)(v3 + 96);
-    v2->f_68 = v11;
-    v12 = *(__int64 *)(v3 + 120);
-    v2->f_70 = *(__int64 *)(v3 + 112);
-    v2->f_78 = v12;
-    v2 = (struct_43 *)&v2->f_80;
-    v3 += 128;
-  }
-  *(_BYTE *)v2 = *v3;
-  v13 = *(void **)((__int64)*(void **)a3->f_0 + 0x88);
-  v14 = (__int64 *)off_7ff765a98938;
-  if (v14 == (__int64 *)0x0) {
-    UNRECOVERED();
-  }
-  if ((__int64)v13 == -281) {
-    UNRECOVERED();
-  }
-  v15 = (__int64 *)&v13->f_119;
-  for (v16 = 2; v16 != 0; v16--) {
-    v17 = v15[1];
-    *v14 = *v15;
-    v14[1] = v17;
-    v18 = v15[3];
-    v14[2] = v15[2];
-    v14[3] = v18;
-    v19 = v15[5];
-    v14[4] = v15[4];
-    v14[5] = v19;
-    v20 = v15[7];
-    v14[6] = v15[6];
-    v14[7] = v20;
-    v21 = v15[9];
-    v14[8] = v15[8];
-    v14[9] = v21;
-    v22 = v15[11];
-    v14[10] = v15[10];
-    v14[11] = v22;
-    v23 = v15[13];
-    v14[12] = v15[12];
-    v14[13] = v23;
-    v24 = v15[15];
-    v14[14] = v15[14];
-    v14[15] = v24;
-    v14 += 16;
-    v15 += 16;
-  }
-  v25 = *(void **)*(void **)a3->f_8;
-  v26 = _InterlockedExchangeAdd((int *)&v25->f_0,-1);
-  if (v26 == 1) {
-    UNRECOVERED();
-  }
-  *(__int64 *)*(void **)a3->f_8 = *(__int64 *)((__int64)*(void **)a3->f_0 + 0x88);
-  v27 = *(void **)((__int64)*(void **)a3->f_0 + 0x88);
-  _InterlockedExchangeAdd((int *)&v27->f_0, 1);
-  sub_7ff765a67068(*a4);
-  return;
-}
-
+// a way not written: it does not give back a register of its caller
+// UNRECOVERED
 // function at 0x7d68, read from the machine it runs on
 // a way not written: code nobody can read, at 0x7db8
 // a way not written: code nobody can read, at 0x7d88
@@ -6980,7 +5980,7 @@ void sub_7ff765a67b94(_QWORD a1, int *a2, struct_40 *a3, int *a4)
 __int64 sub_7ff765a67d68(unsigned int a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
-  struct_44 var_28;
+  struct_37 var_28;
 
   // how many arguments the function at 0x7ff765a648f4 takes could not be read: it is given what the registers hold
   sub_7ff765a648f4(&var_28, 0, a3, a4);
@@ -6990,8 +5990,8 @@ __int64 sub_7ff765a67d68(unsigned int a1, _QWORD a2, _QWORD a3, _QWORD a4)
   }
   if (a1 == -3) {
     dword_7ff765a98940 = 1;
-    v1 = (*(code *)qword_7ff765a6f1c0)(&var_28, 0, a3, a4, var_28.f_0, var_28.f_8, var_28.f_10);
-    a1 = (unsigned int)v1;
+    v1 = (*(code *)qword_7ff765a6f1c0)(&var_28, 0, 0, 0, var_28.f_0, var_28.f_8, var_28.f_10);
+    a1 = (int)v1;
   }
   else if (a1 == -4) {
     UNRECOVERED();
@@ -7015,69 +6015,12 @@ __int64 sub_7ff765a67d68(unsigned int a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // a way not written: code nobody can read, at 0x9444
 // a way not written: it came back in the run, and never does here
 // UNRECOVERED
-// function at 0x8058, read from the machine it runs on
-// a way not written: code nobody can read, at 0x823f
-// a way not written: code nobody can read, at 0x826e
-// a way not written: code nobody can read, at 0x814d
-// a way not written: code nobody can read, at 0x809b
-// a way not written: code nobody can read, at 0x82bb
-// a way not written: code nobody can read, at 0x819f
-// a way not written: code nobody can read, at 0x816c
-// a way not written: code nobody can read, at 0x8142
-// a way not written: code nobody can read, at 0x8420
-// a way not written: code nobody can read, at 0x84d5
-// a way not written: code nobody can read, at 0x84e1
-// a way not written: code nobody can read, at 0x83c6
-// a way not written: code nobody can read, at 0x84e9
-// a way not written: code nobody can read, at 0x8385
-// a way not written: it depends on what nobody knows
-// UNRECOVERED
 // function at 0x821c, read from the machine it runs on
 // a way not written: code nobody can read, at 0x823f
 // a way not written: code nobody can read, at 0x826e
 // a way not written: code nobody can read, at 0x82bb
-
-void sub_7ff765a6821c(struct_55 *a1, __int64 *a2, unsigned __int64 a3, unsigned __int64 a4)
-{
-  __int64 v1;
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // the parameters after the first 2 are for the way not written: what it reads there could not be told apart
-  if ((a1->f_3a8 & dword_7ff765a797b0) != 0) {
-    UNRECOVERED();
-  }
-  sub_7ff765a67014(5);
-  v1 = a1->f_88;
-  if (v1 != *a2) {
-    UNRECOVERED();
-  }
-  sub_7ff765a67068(5);
-  if (v1 == 0) {
-    UNRECOVERED();
-  }
-  return;
-}
-
-// function at 0x82d4, read from the machine it runs on
-
-__int64 sub_7ff765a682d4(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
-{
-  __int64 v1;
-  __int64 v2;
-
-  // how many arguments the function at 0x7ff765a68058 takes could not be read: it is given what the registers hold
-  if (byte_7ff765a98944 != 0) {
-    return 1;
-  }
-  (*(__int64 *)&off_7ff765a98938) = (__int64)&byte_7ff765a79510;
-  qword_7ff765a98928[0] = (__int64)&byte_7ff765a791d0;
-  (*(__int64 *)&off_7ff765a98930) = (__int64)&byte_7ff765a79400;
-  v1 = sub_7ff765a66d8c(&byte_7ff765a79400, a2, a3, a4);
-  v2 = sub_7ff765a68058(0xfffffffdLL, 1, v1,&qword_7ff765a98928);
-  byte_7ff765a98944 = 1;
-  return (unsigned __int64)v2 & 0xffffffffffffff00ULL | (unsigned __int64)1;
-}
-
+// a way not written: it does not give back a register of its caller
+// UNRECOVERED
 // function at 0x8350, read from the machine it runs on
 // a way not written: code nobody can read, at 0x8385
 // a way not written: code nobody can read, at 0x8420
@@ -7086,7 +6029,7 @@ __int64 sub_7ff765a682d4(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 // a way not written: code nobody can read, at 0x83c6
 // a way not written: code nobody can read, at 0x84e9
 
-void sub_7ff765a68350(int a1, struct_57 *a2, _QWORD a3, _QWORD a4)
+void sub_7ff765a68350(int a1, struct_39 *a2, _QWORD a3, _QWORD a4)
 {
   typedef struct {
     unsigned __int8 unknown_0[32];
@@ -7101,6 +6044,7 @@ void sub_7ff765a68350(int a1, struct_57 *a2, _QWORD a3, _QWORD a4)
   __int64 v4;
   __int64 v5;
   int v6;
+  __int64 v7;
   LocalFrame frame;
 
   // how many arguments the function at 0x7ff765a63d00 takes could not be read: it is given what the registers hold
@@ -7145,7 +6089,8 @@ void sub_7ff765a68350(int a1, struct_57 *a2, _QWORD a3, _QWORD a4)
   }
   a2->f_8 = 0;
   memset((__int64)a2 + 0xc, 0, 12);
-  sub_7ff765a67e78(a2, 0, 0, 0);
+  v7 = (__int64)SECOND_GIVEN();
+  sub_7ff765a67e78(a2, v7, 0, 0);
   sub_7ff765a6dbb0(frame.f_38 ^ (__int64)&frame, 0, 0, 0);
   return;
 }
@@ -7176,6 +6121,7 @@ _QWORD a4;
   __int64 v5;
   __int64 v6;
 
+  // how many arguments the function at 0x7ff765a6654c takes could not be read: it is given what the registers hold
   v1 = (_WORD *)(*(code *)qword_7ff765a6f208)(a1, a2, a3, a4);
   if (v1 == (_WORD *)0x0) {
     UNRECOVERED();
@@ -7195,7 +6141,7 @@ _QWORD a4;
   if ((int)v4 == 0) {
     UNRECOVERED();
   }
-  v5 = sub_7ff765a6654c((__int64)(int)v4, 0, 0);
+  v5 = sub_7ff765a6654c((__int64)(int)v4, 0, 0, 0);
   if (v5 == 0) {
     UNRECOVERED();
   }
@@ -7203,178 +6149,9 @@ _QWORD a4;
   if ((int)v6 == 0) {
     UNRECOVERED();
   }
-  sub_7ff765a6650c(0, 0, 0);
+  _free_base(0);
   (*(code *)qword_7ff765a6f210)(v1, 0, 0, 0, v5,(unsigned __int64)(unsigned int)v4, 0LL, 0LL);
   return v5;
-}
-
-// function at 0x8bb4, read from the machine it runs on
-
-struct_58 * sub_7ff765a68bb4(_QWORD a1, _QWORD a2, _QWORD a3)
-{
-  struct_58 *v1;
-  unsigned __int8 *v2;
-
-  // how many arguments the function at 0x7ff765a69dc4 takes could not be read: it is given what the registers hold
-  v1 = sub_7ff765a670c0(64, 64, a3);
-  if (v1 == (struct_58 *)0x0) {
-    v1 = (struct_58 *)0x0;
-  }
-  else {
-    for (v2 = (_BYTE *)&v1->f_30; (__int64)(v2 - 48) != (__int64)v1 + 0x1000; v2 += 64) {
-      sub_7ff765a69dc4((struct_58 *)(v2 - 48), 4000, 0, 0);
-      *(__int64 *)(v2 - 8) = -1;
-      *(__int64 *)v2 = 0;
-      *(int *)(v2 + 8) = 0xa0a0000;
-      v2[12] = 10;
-      *(_WORD *)(v2 + 13) = (unsigned __int8)(v2[13] & 0xf8);
-    }
-  }
-  sub_7ff765a6650c(0, 0, 0);
-  return v1;
-}
-
-// function at 0x8c9c, read from the machine it runs on
-// a way not written: code nobody can read, at 0x8cbb
-// a way not written: code nobody can read, at 0x8cf9
-// a way not written: code nobody can read, at 0x8d09
-
-__int64 sub_7ff765a68c9c(int a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
-{
-  __int64 v1;
-  int v2;
-  __int64 v3;
-
-  // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
-  if ((unsigned int)a1 >= 8192) {
-    UNRECOVERED();
-  }
-  sub_7ff765a67014(7);
-  v1 = 0;
-  v2 = dword_7ff765a98d50;
-  while (a1 >= v2) {
-    if (qword_7ff765a98950[v1] != 0) {
-      UNRECOVERED();
-    }
-    v3 = sub_7ff765a68bb4(0, 0, 0);
-    qword_7ff765a98950[v1] = v3;
-    if (v3 == 0) {
-      UNRECOVERED();
-    }
-    v2 = dword_7ff765a98d50 + 64;
-    dword_7ff765a98d50 = v2;
-    v1++;
-  }
-  sub_7ff765a67068(7);
-  return 0;
-}
-
-// function at 0x8ec0, read from the machine it runs on
-// a way not written: code nobody can read, at 0x8ef5
-
-void sub_7ff765a68ec0(a1, a2, a3, a4)
-unsigned __int64 a1;
-unsigned __int64 a2;
-unsigned __int64 a3;
-unsigned __int64 a4;
-
-{
-  struct_59 var_78;
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // the parameters after the first 0 are for the way not written: what it reads there could not be told apart
-  (*(code *)qword_7ff765a6f0f8)(&var_78, 0, 0, 0, var_78.f_0, var_78.f_8, var_78.f_10, var_78.f_18, var_78.f_20, var_78.f_28, var_78.f_30, var_78.f_38);
-  if (var_78.f_42 == 0) {
-    return;
-  }
-  UNRECOVERED();
-}
-
-// function at 0x8fac, read from the machine it runs on
-// a way not written: code nobody can read, at 0x8ff0
-// a way not written: code nobody can read, at 0x9059
-// a way not written: code nobody can read, at 0x905f
-// a way not written: code nobody can read, at 0x903c
-
-void sub_7ff765a68fac(a1, a2, a3, a4)
-_QWORD a1;
-__int64 a2;
-__int64 a3;
-__int64 a4;
-
-{
-  int v1;
-  __int64 v2;
-  unsigned __int8 *v3;
-  __int64 v4;
-  __int64 v5;
-  __int64 v6;
-  unsigned __int8 *v7;
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  v1 = 0;
-  while (true) {
-    v2 = *(__int64 *)(((unsigned __int64)(unsigned int)v1 << 6 & 0xfc0) + qword_7ff765a98950[v1 >> 6] + 40);
-    if (v2 != -2 && v2 != -1) {
-      break;
-    }
-    v3 = (_BYTE *)qword_7ff765a98950[v1 >> 6];
-    v3[((unsigned __int64)(unsigned int)v1 << 6 & 0xfc0) + 56] = 129;
-    if (v1 == 0) {
-      v4 = 0xfffffff6LL;
-    }
-    else if (v1 == 1) {
-      v4 = 0xfffffff5LL;
-    }
-    else {
-      v4 = 0xfffffff4LL;
-    }
-    v5 = (*(code *)qword_7ff765a6f190)(v4, a2, a3, a4);
-    if (v5 == -1 || v5 == 0) {
-      UNRECOVERED();
-    }
-    v6 = (*(code *)qword_7ff765a6f228)(v5);
-    if ((int)v6 == 0) {
-      UNRECOVERED();
-    }
-    *(__int64 *)(v3 + ((unsigned __int64)(unsigned int)v1 << 6 & 0xfc0) + 40) = v5;
-    if ((unsigned __int8)v6 == 2) {
-      v7 = v3 + ((unsigned __int64)(unsigned int)v1 << 6 & 0xfc0) + 56;
-      *v7 |= 64;
-    }
-    else if ((unsigned __int8)v6 == 3) {
-      UNRECOVERED();
-    }
-    if (v1 == 2) {
-      return;
-    }
-    a2 = 0;
-    a3 = 0;
-    a4 = 0;
-    v1++;
-  }
-  UNRECOVERED();
-}
-
-// function at 0x90a8, read from the machine it runs on
-
-__int64 sub_7ff765a690a8(void)
-{
-  __int64 v1;
-  unsigned __int8 v2;
-
-  // how many arguments the function at 0x7ff765a68c9c takes could not be read: it is given what the registers hold
-  sub_7ff765a67014(7);
-  v1 = sub_7ff765a68c9c(0, 0, 0, 0);
-  if ((int)v1 == 0) {
-    sub_7ff765a68ec0(0);
-    sub_7ff765a68fac(0);
-    v2 = 1;
-  }
-  else {
-    v2 = 0;
-  }
-  return (unsigned __int64)sub_7ff765a67068(7) & 0xffffffffffffff00ULL | (unsigned __int64)v2;
 }
 
 // function at 0x93f8, read from the machine it runs on
@@ -7397,7 +6174,7 @@ __int64 sub_7ff765a690a8(void)
 // a way not written: code nobody can read, at 0x95f1
 // a way not written: code nobody can read, at 0x979d
 
-__int64 sub_7ff765a69588(struct_61 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
+__int64 sub_7ff765a69588(struct_44 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
 {
   __int64 *v1;
   __int64 v2;
@@ -7494,23 +6271,6 @@ __int64 sub_7ff765a69994(unsigned int a1, _QWORD a2, int *a3, void *a4)
   return v7;
 }
 
-// function at 0x9b6c, read from the machine it runs on
-// a way not written: code nobody can read, at 0x9baf
-
-void sub_7ff765a69b6c(_QWORD a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
-{
-  __int64 v1;
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
-  v1 = sub_7ff765a69994(28,&byte_7ff765a71938,&byte_7ff765a71934,&byte_7ff765a71938);
-  if (v1 == 0) {
-    UNRECOVERED();
-  }
-  (*(code *)qword_7ff765a6f298)(-6LL, a1);
-  return;
-}
-
 // function at 0x9c98, read from the machine it runs on
 // a way not written: code nobody can read, at 0x9cd4
 
@@ -7556,21 +6316,6 @@ __int64 sub_7ff765a69d70(unsigned int a1, _QWORD a2, unsigned __int64 a3, unsign
   return (*(code *)qword_7ff765a6f298)((unsigned __int64)a1, a2);
 }
 
-// function at 0x9dc4, read from the machine it runs on
-// a way not written: code nobody can read, at 0x9e0f
-
-__int64 sub_7ff765a69dc4(_QWORD a1, unsigned int a2, unsigned int a3, unsigned __int64 a4)
-{
-  __int64 v1;
-
-  // the parameters after the first 3 are for the way not written: what it reads there could not be told apart
-  v1 = sub_7ff765a69994(18,&byte_7ff765a718e0,&byte_7ff765a718d8,&byte_7ff765a718e0);
-  if (v1 == 0) {
-    UNRECOVERED();
-  }
-  return (*(code *)qword_7ff765a6f298)(a1,(unsigned __int64)a2,(unsigned __int64)a3);
-}
-
 // function at 0x9e28, read from the machine it runs on
 // a way not written: code nobody can read, at 0x9ebd
 
@@ -7587,19 +6332,6 @@ __int64 sub_7ff765a69e28(_QWORD a1, unsigned int a2, _QWORD a3, unsigned int a4,
   return v2;
 }
 
-// function at 0x9f54, read from the machine it runs on
-
-__int64 sub_7ff765a69f54(void)
-{
-  unsigned __int64 v1;
-  __int64 v2;
-
-  v1 = qword_7ff765a79028;
-  v2 = (__int64)(0 << 64 - (unsigned __int8)(64 - ((int)v1 & 0x3f) & 0x3f) | 0 >> (unsigned __int8)(64 - ((int)v1 & 0x3f) & 0x3f)) ^ (__int64)v1;
-  __stosq((__int64)&qword_7ff765a98e00, v2, 34);
-  return (unsigned __int64)v2 & 0xffffffffffffff00ULL | (unsigned __int64)1;
-}
-
 // function at 0x9fe0, read from the machine it runs on
 // a way not written: code nobody can read, at 0xa018
 // a way not written: code nobody can read, at 0xa02c
@@ -7609,7 +6341,6 @@ __int64 sub_7ff765a69fe0(_QWORD a1, unsigned __int64 a2, unsigned __int64 a3, _Q
   __int64 v1;
 
   // how many arguments the function at 0x7ff765a63d00 takes could not be read: it is given what the registers hold
-  // how many arguments the function at 0x7ff765a6b6dc takes could not be read: it is given what the registers hold
   if (a2 != 0 && 0xffffffffffffffe0ULL / a2 < a3) {
     UNRECOVERED();
   }
@@ -7640,48 +6371,28 @@ __int64 sub_7ff765a6a080(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
   return v2;
 }
 
-// function at 0xa164, read from the machine it runs on
-
-void sub_7ff765a6a164(_QWORD a1)
-{
-
-  qword_7ff765a98f20 = a1;
-  return;
-}
-
-// function at 0xa248, read from the machine it runs on
-
-void sub_7ff765a6a248(_QWORD a1)
-{
-
-  qword_7ff765a98f28 = a1;
-  qword_7ff765a98f30 = a1;
-  qword_7ff765a98f38 = a1;
-  qword_7ff765a98f40 = a1;
-  return;
-}
-
 // function at 0xa578, read from the machine it runs on
 // a way not written: code nobody can read, at 0xa5eb
 
-void sub_7ff765a6a578(_QWORD a1, int *a2, void **a3, struct_63 *a4)
+void sub_7ff765a6a578(_QWORD a1, int *a2, void **a3, int *a4)
 {
   void **v1;
   int v2;
-  void **v3;
-  struct_62 *v4;
-  int *v5;
+  int *v3;
+  void **v4;
+  struct_45 *v5;
   unsigned int v6;
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  sub_7ff765a67014(*a2);
+  __acrt_lock(*a2, a2, a3, a4, 0LL);
   v1 = (void **)off_7ff765a98f50;
   v2 = dword_7ff765a98f48;
-  for (v3 = v1; (__int64)v3 != (__int64)v1 + (__int64)v2 * 8; v3++) {
-    v4 = *v3;
-    v5 = (int *)*a3;
-    if (v4 != (struct_62 *)0x0) {
-      v6 = (unsigned int)v4->f_14;
+  v3 = (int *)0x0;
+  for (v4 = v1; (__int64)v4 != (__int64)v1 + (__int64)v2 * 8; v4++) {
+    v5 = *v4;
+    v3 = (int *)*a3;
+    if (v5 != (struct_45 *)0x0) {
+      v6 = (unsigned int)v5->f_14;
       if ((v6 & 0x2000) != 0) {
         if ((v6 & 1) == 0 && (v6 & 2) != 0 && ((v6 & 0x40) != 0 || (v6 & 0x80) != 0)) {
           UNRECOVERED();
@@ -7689,21 +6400,11 @@ void sub_7ff765a6a578(_QWORD a1, int *a2, void **a3, struct_63 *a4)
         if ((v6 & 0x800) != 0) {
           UNRECOVERED();
         }
-        (*v5)++;
+        (*v3)++;
       }
     }
   }
-  sub_7ff765a67068(a4->f_0);
-  return;
-}
-
-// function at 0xa788, read from the machine it runs on
-
-void sub_7ff765a6a788(void)
-{
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  sub_7ff765a6a660(1);
+  __acrt_unlock(*a4, v3);
   return;
 }
 
@@ -7712,50 +6413,29 @@ void sub_7ff765a6a788(void)
 // a way not written: code nobody can read, at 0xa7f0
 // a way not written: code nobody can read, at 0xa877
 
-__int64 sub_7ff765a6a790(_QWORD a1, _QWORD a2, _QWORD a3, unsigned __int64 a4)
+__int64 sub_7ff765a6a790(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
   __int64 v1;
   __int64 v2;
 
-  // how many arguments the function at 0x7ff765a69dc4 takes could not be read: it is given what the registers hold
-  // the parameters after the first 3 are for the way not written: what it reads there could not be told apart
   if (dword_7ff765a98f48 != 0) {
     UNRECOVERED();
   }
   dword_7ff765a98f48 = 512;
-  v1 = sub_7ff765a670c0(512, 8, a3);
+  v1 = _calloc_base(512, 8, a3, a4);
   (*(__int64 *)&off_7ff765a98f50) = v1;
-  sub_7ff765a6650c(0, 0, 0);
+  _free_base(0);
   if ((*(__int64 *)&off_7ff765a98f50) == 0) {
     UNRECOVERED();
   }
   for (v2 = 0; -v2 != -3; v2++) {
-    sub_7ff765a69dc4(v2 * 88 + (__int64)&byte_7ff765a797f0, 4000, 0, 0);
+    __acrt_InitializeCriticalSectionEx(v2 * 88 + (__int64)&byte_7ff765a797f0, 4000, 0);
     *(__int64 *)(v2 * 8 + (*(__int64 *)&off_7ff765a98f50)) = v2 * 88 + (__int64)&byte_7ff765a797c0;
     if (*(_QWORD *)(qword_7ff765a98950[v2 >> 6] + (v2 << 6 & 0xfc0) + 40) + 2 < 3) {
       UNRECOVERED();
     }
   }
   return 0;
-}
-
-// function at 0xa8b0, read from the machine it runs on
-
-void sub_7ff765a6a8b0(void)
-{
-  __int64 v1;
-
-  // how many arguments the function at 0x7ff765a6c260 takes could not be read: it is given what the registers hold
-  // how many arguments the function at 0x7ff765a6c314 takes could not be read: it is given what the registers hold
-  sub_7ff765a6a788();
-  sub_7ff765a6c260(0, 0, 0, 0);
-  for (v1 = 0; v1 * 8 != 24; v1++) {
-    sub_7ff765a6c314(*(__int64 *)(v1 * 8 + (*(__int64 *)&off_7ff765a98f50)), 0, 0, 0);
-    (*(code *)qword_7ff765a6f128)(*(__int64 *)(v1 * 8 + (*(__int64 *)&off_7ff765a98f50)) + 48);
-  }
-  sub_7ff765a6650c((*(__int64 *)&off_7ff765a98f50), 0, 0);
-  (*(__int64 *)&off_7ff765a98f50) = 0;
-  return;
 }
 
 // function at 0xaa9c, read from the machine it runs on
@@ -7777,53 +6457,18 @@ __int64 sub_7ff765a6aa9c(__int64 a1, __int64 a2)
 __int64 sub_7ff765a6b468(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
 
-  return (unsigned __int8)sub_7ff765a682d4(a1, a2, a3, a4) == 0;
+  return __acrt_initialize_multibyte(a1, a2, a3, a4) == 0;
 }
 
 // function at 0xb6dc, read from the machine it runs on
 // a way not written: code nobody can read, at 0xb6fb
 
-__int64 sub_7ff765a6b6dc(_QWORD a1, _QWORD a2, _QWORD a3, unsigned __int64 a4)
+__int64 sub_7ff765a6b6dc(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
 {
 
-  // the parameters after the first 3 are for the way not written: what it reads there could not be told apart
+  // how many arguments the function at 0x7ff765a6654c takes could not be read: it is given what the registers hold
   if (a1 == 0) {
-    return sub_7ff765a6654c(a2, a2, a3);
-  }
-  UNRECOVERED();
-}
-
-// function at 0xc260, read from the machine it runs on
-// a way not written: code nobody can read, at 0xc2a0
-
-__int64 sub_7ff765a6c260(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
-{
-  int v1;
-
-  // the parameters after the first 0 are for the way not written: what it reads there could not be told apart
-  sub_7ff765a67014(8);
-  for (v1 = 3; v1 != dword_7ff765a98f48; v1++) {
-    if (*(__int64 *)((__int64)off_7ff765a98f50 + (__int64)v1 * 8) != 0) {
-      UNRECOVERED();
-    }
-  }
-  sub_7ff765a67068(8);
-  return 0;
-}
-
-// function at 0xc314, read from the machine it runs on
-// a way not written: code nobody can read, at 0xc331
-
-void sub_7ff765a6c314(struct_65 *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
-{
-
-  // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
-  if ((a1->f_14 & 0x2000) == 0) {
-    return;
-  }
-  if ((a1->f_14 & 0x40) == 0) {
-    return;
+    return sub_7ff765a6654c(a2, a2, a3, a4);
   }
   UNRECOVERED();
 }
@@ -7839,28 +6484,6 @@ void sub_7ff765a6cf60(unsigned __int64 a1, unsigned __int64 a2, unsigned __int64
     UNRECOVERED();
   }
   return;
-}
-
-// function at 0xd480, read from the machine it runs on
-
-__int64 sub_7ff765a6d480(void)
-{
-  unsigned int v1;
-  int v2;
-  unsigned __int64 v3;
-
-  dword_7ff765a98f68 = 0;
-  v1 = cpuid_ecx(1, 0);
-  if ((v1 & 0x1000) == 0 || (v1 & 0x8000000) == 0 || (v1 & 0x10000000) == 0) {
-    v2 = 0;
-  }
-  else {
-    v3 = _xgetbv(0);
-    v2 = (v3 & 2) != 0 && (v3 & 4) != 0 ? 1 : dword_7ff765a98f68;
-    dword_7ff765a98f68 = v2;
-  }
-  dword_7ff765a98f6c = v2;
-  return 0;
 }
 
 // function at 0xdbb0, read from the machine it runs on
@@ -7899,12 +6522,12 @@ __int64 sub_7ff765a64984(_WORD *a1, __int64 a2, unsigned __int64 a3, _QWORD a4)
 {
   typedef struct {
     unsigned __int8 unknown_0[8];
-    struct_10 *f_8;
+    struct_19 *f_8;
     unsigned __int8 unknown_10[8];
     unsigned __int8 f_18;
     unsigned __int8 unknown_19[31];
   } LocalFrame;
-  struct_10 *v1;
+  struct_19 *v1;
   unsigned __int64 v2;
   LocalFrame frame;
 
@@ -7960,125 +6583,128 @@ __int64 sub_7ff765a65780(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
   unsigned __int8 *v1;
   unsigned __int8 *v2;
   __int64 v3;
-  unsigned __int8 v4;
-  __int64 v5;
-  void **v6;
-  unsigned __int8 *v7;
-  __int64 v8;
-  unsigned __int8 *v9;
-  __int64 v10;
-  void **v11;
-  __int64 v12;
-  unsigned __int8 *v13;
-  unsigned __int8 v14;
-  __int64 v15;
+  __int64 v4;
+  unsigned __int8 v5;
+  __int64 v6;
+  void **v7;
+  unsigned __int8 *v8;
+  __int64 v9;
+  unsigned __int8 *v10;
+  __int64 v11;
+  void **v12;
+  __int64 v13;
+  unsigned __int8 *v14;
+  unsigned __int8 v15;
   __int64 v16;
-  unsigned __int8 *v17;
+  __int64 v17;
   unsigned __int8 *v18;
-  __int64 v19;
-  unsigned __int8 *v20;
-  __int64 v21;
+  unsigned __int8 *v19;
+  __int64 v20;
+  unsigned __int8 *v21;
+  __int64 v22;
 
   if (off_7ff765a98648 != (void *)0x0) {
     UNRECOVERED();
   }
-  sub_7ff765a682d4(a1, a2, a3, a4);
+  __acrt_initialize_multibyte(a1, a2, a3, a4);
   v1 = sub_7ff765a6869c();
   if (v1 == (_BYTE *)0x0) {
     UNRECOVERED();
   }
   v2 = v1;
   v3 = 0;
+  v4 = 0;
   while (*v2 != 0) {
-    v4 = *v2;
-    v5 = -1;
+    v5 = *v2;
+    v6 = -1;
     while (true) {
-      if (v2[v5 + 1] == 0) {
-        v2 = v2 + v5 + 2;
-        v3 = v4 == '=' ? v3 : v3 + 1;
+      if (v2[v6 + 1] == 0) {
+        v2 = v2 + v6 + 2;
+        v3 = v5 == '=' ? v3 : v3 + 1;
+        v4 = (unsigned __int64)v4 & 0xffffffffffffff00ULL | (unsigned __int64)v5;
         break;
       }
-      v5++;
+      v6++;
     }
   }
-  v6 = sub_7ff765a670c0(v3 + 1, 8, v3);
-  if (v6 == (void **)0x0) {
-    v6 = (void **)0x0;
+  v7 = _calloc_base_70c0(v3 + 1, 8, v3, v4);
+  if (v7 == (void **)0x0) {
+    v7 = (void **)0x0;
   }
   else {
-    for (v7 = v1; *v7 != 0; v7 = v7 + v8 + 2) {
-      for (v8 = -1; v7[v8 + 1] != 0; v8++) {
+    for (v8 = v1; *v8 != 0; v8 = v8 + v9 + 2) {
+      for (v9 = -1; v8[v9 + 1] != 0; v9++) {
       }
-      if (*v7 != '=') {
-        v9 = sub_7ff765a670c0(v8 + 2, 1, 0);
-        v10 = v8 + 2;
-        v11 = v6;
+      if (*v8 != '=') {
+        v10 = _calloc_base_70c0(v9 + 2, 1, 0, 0);
+        v11 = v9 + 2;
+        v12 = v7;
         while (true) {
-          if (v9 == (_BYTE *)0x0) {
+          if (v10 == (_BYTE *)0x0) {
             UNRECOVERED();
           }
-          if (v10 == 0) {
+          if (v11 == 0) {
             UNRECOVERED();
           }
-          if (v7 == (_BYTE *)0x0) {
+          if (v8 == (_BYTE *)0x0) {
             UNRECOVERED();
           }
-          v12 = v10;
-          v13 = v9;
+          v13 = v11;
+          v14 = v10;
           while (true) {
-            v14 = v13[(__int64)v7 - (__int64)v9];
-            *v13 = v14;
-            if (v14 == 0) {
+            v15 = v14[(__int64)v8 - (__int64)v10];
+            *v14 = v15;
+            if (v15 == 0) {
               break;
             }
-            v15 = v12 - 1;
-            if (v12 == 1) {
+            v16 = v13 - 1;
+            if (v13 == 1) {
               goto LABEL_7ff765a663d8;
             }
-            v12 = v15;
-            v13++;
+            v13 = v16;
+            v14++;
           }
-          v15 = v12;
+          v16 = v13;
 LABEL_7ff765a663d8:
-          if (v15 == 0) {
+          if (v16 == 0) {
             UNRECOVERED();
           }
-          *v11 = (void *)v9;
-          v16 = v10;
-          v17 = v7;
+          *v12 = (void *)v10;
+          v17 = v11;
+          v18 = v8;
           while (true) {
-            if (v17[v16] == 0) {
+            if (v18[v17] == 0) {
               goto LABEL_7ff765a6585a;
             }
-            v18 = v17 + v16;
-            for (v19 = -1; *(_BYTE *)((__int64)(v17 + v16) + v19 + 1) != 0; v19++) {
+            v19 = v18 + v17;
+            for (v20 = -1; *(_BYTE *)((__int64)(v18 + v17) + v20 + 1) != 0; v20++) {
             }
-            v10 = v19 + 2;
-            if (v17[v16] != '=') {
-              v9 = sub_7ff765a670c0(v19 + 2, 1,(__int64)v7 - (__int64)v9);
-              v7 = v18;
-              v11++;
+            v11 = v20 + 2;
+            if (v18[v17] != '=') {
+              v10 = _calloc_base_70c0(v20 + 2, 1,(__int64)v8 - (__int64)v10, v14 + 1);
+              v8 = v19;
+              v12++;
               break;
             }
-            v16 = v10;
-            v17 = v18;
+            v17 = v11;
+            v18 = v19;
           }
         }
 LABEL_7ff765a6585a:
-        v20 = v13 + 1;
+        v21 = v14 + 1;
         goto LABEL_7ff765a6650c;
       }
     }
   }
-  v20 = (_BYTE *)0x0;
+  v21 = (_BYTE *)0x0;
 LABEL_7ff765a6650c:
-  if (v6 == (void **)0x0) {
+  if (v7 == (void **)0x0) {
     UNRECOVERED();
   }
-  off_7ff765a98660 = (void *)v6;
-  off_7ff765a98648 = (void *)v6;
-  v21 = (*(code *)qword_7ff765a6f1c8)(qword_7ff765a98f18, 0, v1, v20, v1, sub_7ff765a657df, v1);
-  if ((int)v21 == 0) {
+  off_7ff765a98660 = (void *)v7;
+  off_7ff765a98648 = (void *)v7;
+  v22 = (*(code *)qword_7ff765a6f1c8)(qword_7ff765a98f18, 0, v1, v21, v1, sub_7ff765a657df, v1);
+  if ((int)v22 == 0) {
     UNRECOVERED();
   }
   return 0;
@@ -8091,7 +6717,7 @@ LABEL_7ff765a6650c:
 
 __int64 sub_7ff765a68610(_QWORD a1, unsigned __int8 a2, __int64 a3, __int64 a4)
 {
-  struct_44 var_28;
+  struct_37 var_28;
 
   // how many arguments the function at 0x7ff765a648f4 takes could not be read: it is given what the registers hold
   sub_7ff765a648f4(&var_28, a1, a3, a4);
@@ -8152,38 +6778,12 @@ LABEL_7ff765a6a0e4:
   UNRECOVERED();
 }
 
-// function at 0xa660, read from the machine it runs on
-
-__int64 sub_7ff765a6a660(unsigned __int8 a1)
-{
-  typedef struct {
-    int f_0;
-    int f_4;
-    int *f_8;
-    __int64 f_10;
-    int *f_18;
-    unsigned __int8 unknown_20[8];
-  } LocalFrame;
-  LocalFrame frame;
-  _BYTE auStack_res8 [32];
-
-  *(_BYTE *)auStack_res8 = a1;
-  *(int *)((__int64)auStack_res8 + 0x18) = 0;
-  *(int *)((__int64)auStack_res8 + 0x10) = 0;
-  frame.f_8 = (int *)((__int64)auStack_res8 + 0x18);
-  frame.f_10 = (__int64)auStack_res8;
-  frame.f_18 = (int *)((__int64)auStack_res8 + 0x10);
-  frame.f_0 = 8;
-  frame.f_4 = 8;
-  sub_7ff765a6a578((__int64)auStack_res8 + 8,(int *)&frame.f_4,(void **)&frame.f_8,&frame);
-  return (unsigned __int64)(*(_BYTE *)auStack_res8 != 0 ? *(_DWORD *)((__int64)auStack_res8 + 0x18) : *(_DWORD *)((__int64)auStack_res8 + 0x10));
-}
-
-// machine code of crackstaller.exe: 141 written of 154
+// machine code of crackstaller.exe, besides 39 functions of libraries: 100 written of 114
 //   not written: sub_7278: code nobody can read, at 0x7366; the stack is not known where it calls, at 0x73a5; code nobody can read, at 0x752e; code nobody can read, at 0xdeab; code nobody can read, at 0x7341; code nobody can read, at 0x7382; code nobody can read, at 0x72d7; it keeps an address the computer of the recording gave
 //   not written: sub_7590: code nobody can read, at 0x7366; the stack is not known where it calls, at 0x73a5; code nobody can read, at 0x752e; code nobody can read, at 0xdeab; code nobody can read, at 0x7341; code nobody can read, at 0x7382; code nobody can read, at 0x7608; code nobody can read, at 0x72d7; it keeps an address the computer of the recording gave
+//   not written: sub_7b94: code nobody can read, at 0x7c37; code nobody can read, at 0x7c49; code nobody can read, at 0x7cd7; code nobody can read, at 0x7ce9; code nobody can read, at 0x7d0f; it does not give back a register of its caller
 //   not written: sub_7e78: code nobody can read, at 0x7fee; code nobody can read, at 0x7ee3; code nobody can read, at 0x94ce; the stack is not known where it calls, at 0x94f6; code nobody can read, at 0x9536; code nobody can read, at 0xdeab; code nobody can read, at 0x94a6; code nobody can read, at 0x94e7; code nobody can read, at 0x9478; code nobody can read, at 0x9444; it came back in the run, and never does here
-//   not written: sub_8058: code nobody can read, at 0x823f; code nobody can read, at 0x826e; code nobody can read, at 0x814d; code nobody can read, at 0x809b; code nobody can read, at 0x82bb; code nobody can read, at 0x819f; code nobody can read, at 0x816c; code nobody can read, at 0x8142; code nobody can read, at 0x8420; code nobody can read, at 0x84d5; code nobody can read, at 0x84e1; code nobody can read, at 0x83c6; code nobody can read, at 0x84e9; code nobody can read, at 0x8385; it depends on what nobody knows
+//   not written: sub_821c: code nobody can read, at 0x823f; code nobody can read, at 0x826e; code nobody can read, at 0x82bb; it does not give back a register of its caller
 //   not written: sub_93f8: code nobody can read, at 0x94ce; the stack is not known where it calls, at 0x94f6; code nobody can read, at 0x9536; code nobody can read, at 0xdeab; code nobody can read, at 0x94a6; code nobody can read, at 0x94e7; code nobody can read, at 0x9478; code nobody can read, at 0x9444; it came back in the run, and never does here
 //   not written: sub_de80: code nobody can read, at 0xdeab; it depends on a register nobody gives it
 //   not written: sub_e050: it depends on a register nobody gives it

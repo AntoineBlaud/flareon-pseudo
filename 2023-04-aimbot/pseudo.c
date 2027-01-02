@@ -1,4 +1,5 @@
 #define _onexit _onexit_of_headers
+#define atexit atexit_of_headers
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdlib.h>
 #include <string.h>
@@ -8,21 +9,20 @@
 #include <stdint.h>
 
 #undef _onexit
+#undef atexit
 typedef uint8_t _BYTE;
 typedef uint16_t _WORD;
 typedef uint32_t _DWORD;
 typedef uint64_t _QWORD;
 typedef uint64_t code(); // a function reached through an address: what it takes is not known
 
-typedef struct struct_2 struct_2;
-typedef struct struct_6 struct_6;
-typedef struct struct_7 struct_7;
+typedef struct struct_4 struct_4;
 typedef struct struct_8 struct_8;
-typedef struct struct_13 struct_13;
-typedef struct struct_14 struct_14;
+typedef struct struct_9 struct_9;
+typedef struct struct_10 struct_10;
 
 #pragma pack(push, 1)
-struct struct_2 { // 24 bytes
+struct struct_4 { // 24 bytes
   unsigned __int8 f_0;
   unsigned __int8 f_1;
   unsigned __int8 f_2;
@@ -39,20 +39,20 @@ struct struct_2 { // 24 bytes
   unsigned __int8 unknown_14[4];
 };
 
-struct struct_6 { // 24 bytes
+struct struct_8 { // 24 bytes
   __int64 f_0;
   __int64 f_8;
   __int64 f_10;
 };
 
-struct struct_7 { // 16 bytes
+struct struct_9 { // 16 bytes
   int f_0;
   int f_4;
   int f_8;
   int f_c;
 };
 
-struct struct_8 { // 96 bytes
+struct struct_10 { // 96 bytes
   __int64 f_0;
   int f_8;
   unsigned __int8 unknown_c[12];
@@ -60,18 +60,6 @@ struct struct_8 { // 96 bytes
   unsigned __int8 unknown_1c[60];
   int f_58;
   unsigned __int8 unknown_5c[4];
-};
-
-struct struct_13 { // 24 bytes
-  int f_0;
-  unsigned __int8 unknown_4[4];
-  code *f_8;
-  struct_13 *f_10;
-};
-
-struct struct_14 { // 64 bytes
-  unsigned __int8 unknown_0[60];
-  int f_3c;
 };
 
 #pragma pack(pop)
@@ -91,10 +79,8 @@ uint64_t CreateRemoteThread();
 uint64_t CreateWindowExA();
 uint64_t CreateWindowExW();
 uint64_t DefWindowProcA();
-uint64_t DeleteCriticalSection();
 uint64_t DeleteObject();
 uint64_t DispatchMessageA();
-uint64_t EnterCriticalSection();
 uint64_t ExitProcess();
 uint64_t ExpandEnvironmentStringsA();
 uint64_t FindResourceA();
@@ -102,7 +88,6 @@ uint64_t GetCurrentProcessId();
 uint64_t GetCurrentThreadId();
 uint64_t GetExitCodeProcess();
 uint64_t GetFileSizeEx();
-uint64_t GetLastError();
 uint64_t GetMessageA();
 uint64_t GetModuleHandleA();
 uint64_t GetProcAddress();
@@ -110,12 +95,10 @@ uint64_t GetStartupInfoA();
 uint64_t GetSystemTimeAsFileTime();
 uint64_t GetTickCount();
 uint64_t GetWindowLongPtrA();
-uint64_t InitializeCriticalSection();
 uint64_t InternetCloseHandle();
 uint64_t InternetOpenA();
 uint64_t InternetOpenUrlA();
 uint64_t InternetReadFile();
-uint64_t LeaveCriticalSection();
 uint64_t LoadCursorA();
 uint64_t LoadIconA();
 uint64_t LoadResource();
@@ -130,7 +113,6 @@ uint64_t ShowWindow();
 uint64_t SizeofResource();
 uint64_t Sleep();
 uint64_t TerminateProcess();
-uint64_t TlsGetValue();
 uint64_t TranslateMessage();
 uint64_t VirtualAllocEx();
 uint64_t WriteFile();
@@ -143,38 +125,27 @@ uint64_t _cexit();
 uint64_t _initterm();
 uint64_t _onexit();
 
+// of the libraries linked into the program: known by their code, not written here
+uint64_t __do_global_ctors(), __dyn_tls_init(), __mingw_GetSectionCount(), _fpreset(), atexit();
+
 // called, and not written here: they stop the program
 uint64_t sub_401000() { for (;;) __debugbreak(); }
 uint64_t sub_401540() { for (;;) __debugbreak(); }
-uint64_t sub_4031d0() { for (;;) __debugbreak(); }
-uint64_t sub_4036c0() { for (;;) __debugbreak(); }
 uint64_t sub_403d20() { for (;;) __debugbreak(); }
 uint64_t sub_403e10() { for (;;) __debugbreak(); }
-uint64_t sub_404410() { for (;;) __debugbreak(); }
-uint64_t sub_404928() { for (;;) __debugbreak(); }
-uint64_t sub_404930() { for (;;) __debugbreak(); }
 
 void sub_401010();
 __int64 sub_401130();
 __int64 sub_401180();
 __int64 sub_4014b0();
-void sub_401510();
 void sub_401530();
 __int64 sub_401fd0();
 __int64 sub_402af0();
-void sub_403210();
 void sub_403280();
 __int64 sub_4032a0();
 __int64 sub_4032b0();
 void sub_4032c0();
-__int64 sub_4034a0();
-__int64 sub_4034d0();
 __int64 sub_4038c0();
-__int64 sub_404190();
-__int64 sub_404270();
-__int64 sub_404300();
-__int64 sub_404698();
-__int64 sub_4046a0();
 void sub_4046c0();
 __int64 sub_4046c8();
 __int64 sub_404708();
@@ -198,7 +169,6 @@ __int64 sub_402c60();
 __int64 sub_402c90();
 __int64 sub_402db0();
 __int64 sub_402e90();
-__int64 sub_404000();
 void sub_404450();
 
 // variables of the program, as they are when it starts: their name says where they are
@@ -245,22 +215,6 @@ struct data_409000 { // next to each other, as in the program
 #define qword_409010 data_409000.qword_409010
 #define qword_409018 data_409000.qword_409018
 #define dword_409020 data_409000.dword_409020
-struct data_409900 { // next to each other, as in the program
-  unsigned __int8 byte_409900[80]; // its end is not proven
-  volatile __int64 unk_409950;
-  unsigned __int8 unnamed_409958[8];
-  void *off_409960;
-  __int64 qword_409968;
-  int dword_409970;
-  unsigned __int8 unnamed_409974[4];
-  volatile __int64 unk_409978;
-};
-#define byte_409900 data_409900.byte_409900
-#define unk_409950 data_409900.unk_409950
-#define off_409960 data_409900.off_409960
-#define qword_409968 data_409900.qword_409968
-#define dword_409970 data_409900.dword_409970
-#define unk_409978 data_409900.unk_409978
 struct data_40b000 { // next to each other, as in the program
   unsigned __int8 byte_40b000[8]; // its end is not proven
   void *more_40b008[1];
@@ -281,7 +235,6 @@ __declspec(align(16)) struct data_405010 data_405010 = {
   {128},
 };
 unsigned int dword_405080 = 0xffffffff;
-int dword_4050a0 = 2;
 unsigned __int64 qword_405100 = 0x2b992ddfa232ULL;
 __int64 qword_405110 = -47936899621427LL;
 unsigned __int8 byte_406000[11] = {141, 1, 2, 4, 8, 16, 32, 64, 128, 27, 54};
@@ -342,9 +295,11 @@ int dword_409620;
 int dword_409624;
 __int64 qword_409628;
 __int64 qword_409640;
-struct_13 *off_4098e0;
-int dword_4098e8;
-__declspec(align(16)) struct data_409900 data_409900;
+volatile __int64 unk_409950;
+void *off_409960;
+__int64 qword_409968;
+int dword_409970;
+volatile __int64 unk_409978;
 void *off_40a4f4 = (void *)0xa9dcULL;
 __int64 qword_40a51c = 43564LL;
 __int64 qword_40a534 = 43598LL;
@@ -4691,9 +4646,8 @@ __int64 sub_401180(void)
   __int64 v20;
   __int64 v21;
   void *v22;
-  unsigned int v23;
-  __int64 v24;
-  unsigned int v25;
+  __int64 v23;
+  unsigned int v24;
   LocalFrame frame;
 
   // how many arguments the function at 0x4036c0 takes could not be read: it is given what the registers hold
@@ -4764,13 +4718,13 @@ LABEL_401224:
 LABEL_40145d:
   _InterlockedExchange64((__int64 *)&unk_409978, 0);
 LABEL_40122c:
-  sub_4034d0(0, 2);
+  __dyn_tls_init(0, 2);
   sub_4038c0();
   v6 = SetUnhandledExceptionFilter(sub_403e10);
   qword_409640 = v6;
   sub_403d20();
   sub_404780(sub_401000);
-  sub_4036c0();
+  _fpreset();
   qword_409968 = 4194304;
   v7 = sub_404790();
   v8 = (_BYTE *)*v7;
@@ -4829,7 +4783,7 @@ LABEL_4012f7:
     v18 = 0;
     while (true) {
       v19 = (void **)(v16 + v18);
-      v20 = sub_4046a0((char *)*v19);
+      v20 = strlen((char *)*v19);
       v21 = v20 + 1;
       v22 = sub_4046c8(v21);
       *(void **)(v15 + v18) = (void *)v22;
@@ -4843,20 +4797,19 @@ LABEL_4012f7:
   }
   *(__int64 *)v17 = 0;
   qword_409018[0] = (__int64)v15;
-  sub_403280(0, 0, 0, 0);
-  v23 = (unsigned int)dword_409020[0];
+  sub_403280();
   *(__int64 *)off_40a4f4 = qword_409010[0];
-  v24 = sub_404870((unsigned __int64)v23, qword_409018[0], qword_409010[0], 0);
-  v25 = dword_409008;
-  dword_40900c = (int)v24;
-  if (v25 == 0) {
+  v23 = sub_404870();
+  v24 = dword_409008;
+  dword_40900c = (int)v23;
+  if (v24 == 0) {
     // never ran
-    exit((int)v24);
+    exit((int)v23);
   }
   if (dword_409004 != 0) {
-    return v24;
+    return v23;
   }
-  _cexit((unsigned __int64)v25, 0, 0, 0, frame.f_0, frame.f_8, frame.f_10, frame.f_18, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
+  _cexit((unsigned __int64)v24, 0, 0, 0, frame.f_0, frame.f_8, frame.f_10, frame.f_18, frame.f_20, frame.f_28, frame.f_30, frame.f_38);
   return (unsigned int)dword_40900c;
 }
 
@@ -4873,22 +4826,13 @@ __int64 sub_4014b0(void)
   return sub_401180();
 }
 
-// function at 0x1510, read from the machine it runs on
+// function at 0x1530, read from the machine it runs on
 
-void sub_401510(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_401530(void)
 {
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
-  _onexit(a1, a2, a3, a4);
-  return;
-}
-
-// function at 0x1530, read from the machine it runs on
-
-void sub_401530(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
-{
-
-  sub_401510(sub_401540, a2, a3, a4);
+  atexit(sub_401540);
   return;
 }
 
@@ -4990,44 +4934,9 @@ __int64 sub_402af0(_QWORD a1, __int64 a2, __int64 a3, __int64 a4)
   return 0;
 }
 
-// function at 0x3210, read from the machine it runs on
-
-void sub_403210(_QWORD a1, _QWORD a2, _QWORD a3, __int64 a4)
-{
-  unsigned int v1;
-  unsigned int v2;
-  __int64 *v3;
-  __int64 v4;
-  __int64 v5;
-
-  for (v1 = 0; *(__int64 *)((unsigned __int64)(v1 + 1) * 8 + (__int64)sub_404930) != 0; v1++) {
-  }
-  v2 = v1 + 1;
-  if (v1 != 0) {
-    v3 = (__int64 *)((unsigned __int64)v1 * 8 + (__int64)sub_404930);
-    v4 = (__int64)sub_404930;
-    v5 = v1 - (unsigned __int64)(v1 - 1);
-    while (true) {
-      (*(code *)*v3)(v4, v5,(unsigned __int64)v2, a4);
-      v3--;
-      v4 = 0;
-      v5 = 0;
-      a4 = 0;
-      v2 = 0;
-      if ((__int64)v3 == (v1 - (unsigned __int64)(v1 - 1)) * 8 + (__int64)sub_404928) {
-        a4 = 0;
-        v2 = 0;
-        break;
-      }
-    }
-  }
-  sub_401510(sub_4031d0,(unsigned __int64)v2,(unsigned __int64)v2, a4);
-  return;
-}
-
 // function at 0x3280, read from the machine it runs on
 
-void sub_403280(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_403280(void)
 {
 
   // in the run, nobody used what it leaves in rax or xmm0 when it comes back: it is not said here
@@ -5035,7 +4944,7 @@ void sub_403280(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
     return;
   }
   dword_409040 = 1;
-  sub_403210(a1, a2, a3, a4);
+  __do_global_ctors();
   return;
 }
 
@@ -5096,56 +5005,20 @@ void sub_4032c0(void)
   return;
 }
 
-// function at 0x34a0, read from the machine it runs on
-
-__int64 sub_4034a0(_QWORD a1, int a2)
-{
-
-  if (a2 != 3 && a2 != 0) {
-    return 1;
-  }
-  sub_404190(a1, a2);
-  return 1;
-}
-
-// function at 0x34d0, read from the machine it runs on
-
-__int64 sub_4034d0(_QWORD a1, int a2)
-{
-
-  if (dword_4050a0 != 2) {
-    // never ran
-    dword_4050a0 = 2;
-  }
-  if (a2 == 2) {
-    return 1;
-  }
-  if (a2 != 1) {
-    return 1;
-  }
-  sub_404190(a1, 1);
-  return 1;
-}
-
-// function at 0x36c0, read from the machine it runs on
-// a way not written: an instruction that cannot be said: fninit, at 0x36c0
-// a way not written: it came back in the run, and never does here
-// UNRECOVERED
 // function at 0x38c0, read from the machine it runs on
 
 __int64 sub_4038c0(void)
 {
-  __int64 v1;
+  int v1;
   unsigned __int64 v2;
   __int64 v3;
 
-  // how many arguments the function at 0x404410 takes could not be read: it is given what the registers hold
   if (dword_409620 != 0) {
     return 0;
   }
   dword_409620 = 1;
-  v1 = sub_404410();
-  v2 = (unsigned __int64)(int)v1 * 40 + 30 & 0xfffffffffffffff0ULL;
+  v1 = __mingw_GetSectionCount();
+  v2 = (unsigned __int64)v1 * 40 + 30 & 0xfffffffffffffff0ULL;
   if (v2 >= 4096) {
     // never ran
     do {
@@ -5153,7 +5026,7 @@ __int64 sub_4038c0(void)
     } while (v2 >= 4097);
   }
   dword_409624 = 0;
-  v3 = (__int64)(unsigned __int64)_alloca((unsigned __int64)(int)v1 * 40 + 30 & 0xfffffffffffffff0ULL);
+  v3 = (__int64)(unsigned __int64)_alloca((unsigned __int64)v1 * 40 + 30 & 0xfffffffffffffff0ULL);
   qword_409628 = v3;
   return 0;
 }
@@ -5161,110 +5034,9 @@ __int64 sub_4038c0(void)
 // function at 0x3d20, read from the machine it runs on
 // a way not written: it depends on what nobody knows
 // UNRECOVERED
-// function at 0x4190, read from the machine it runs on
-
-__int64 sub_404190(_QWORD a1, int a2)
-{
-  struct_13 *v1;
-  struct_13 *v2;
-
-  // how many arguments the function at 0x4036c0 takes could not be read: it is given what the registers hold
-  if (a2 == 1) {
-    if (dword_4098e8 == 0) {
-      InitializeCriticalSection(&byte_409900);
-    }
-    dword_4098e8 = 1;
-    return 1;
-  }
-  if (a2 == 0) {
-    // never ran
-    if (dword_4098e8 != 0) {
-      sub_404000();
-    }
-    if (dword_4098e8 != 1) {
-      return 1;
-    }
-    v1 = off_4098e0;
-    while (v1 != (struct_13 *)0x0) {
-      v2 = v1->f_10;
-      free(v1);
-      v1 = v2;
-    }
-    off_4098e0 = (struct_13 *)0x0;
-    dword_4098e8 = 0;
-    DeleteCriticalSection(&byte_409900);
-    return 1;
-  }
-  if (a2 == 2) {
-    // never ran
-    sub_4036c0();
-    return 1;
-  }
-  if (a2 != 3) {
-    return 1;
-  }
-  if (dword_4098e8 == 0) {
-    return 1;
-  }
-  sub_404000();
-  return 1;
-}
-
-// function at 0x4270, read from the machine it runs on
-
-__int64 sub_404270(struct_14 *a1)
-{
-  int v1;
-
-  v1 = a1->f_3c;
-  if (*(int *)((__int64)a1 + v1) == 17744) {
-    return *(_WORD *)((__int64)a1 + v1 + 24) == 523;
-  }
-  return 0;
-}
-
-// function at 0x4300, read from the machine it runs on
-// a way not written: it reads at a place no argument leads to, at 0x431c
-
-__int64 sub_404300(char *a1, unsigned __int64 a2, unsigned __int64 a3, unsigned __int64 a4)
-{
-  unsigned __int64 v1;
-
-  // the parameters after the first 1 are for the way not written: what it reads there could not be told apart
-  v1 = strlen(a1);
-  if (v1 < 9) {
-    UNRECOVERED();
-  }
-  return 0;
-}
-
-// function at 0x4410, read from the machine it runs on
-// a way not written: it reads at a place no argument leads to, at 0x441e
-// a way not written: it came back in the run, and never does here
-// UNRECOVERED
-// function at 0x44c0, read from the machine it runs on
-// a way not written: it reads at a place no argument leads to, at 0x44cb
-// a way not written: it came back in the run, and never does here
-// UNRECOVERED
 // function at 0x4650, read from the machine it runs on
 // a way not written: it depends on a register nobody gives it
 // UNRECOVERED
-// function at 0x4698, read from the machine it runs on
-
-__int64 sub_404698(char *a1, char *a2, _QWORD a3)
-{
-
-  return (unsigned int)strncmp(a1, a2, a3);
-}
-
-// function at 0x46a0, read from the machine it runs on
-
-__int64 sub_4046a0(char *a1)
-{
-
-  return strlen(a1);
-}
-
 // function at 0x46c0, read from the machine it runs on
 
 void sub_4046c0(void *a1, void *a2, _QWORD a3)
@@ -5285,10 +5057,10 @@ __int64 sub_4046c8(_QWORD a1)
 
 // function at 0x4708, read from the machine it runs on
 
-__int64 sub_404708(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
+__int64 sub_404708(_QWORD a1)
 {
 
-  return _onexit(a1, a2, a3, a4);
+  return _onexit(a1);
 }
 
 // function at 0x4710, read from the machine it runs on
@@ -5349,27 +5121,27 @@ __int64 sub_4047a0(void)
 
 // function at 0x4870, read from the machine it runs on
 
-__int64 sub_404870(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
+__int64 sub_404870(void)
 {
 
-  sub_403280(a1, a2, a3, a4);
+  sub_403280();
   return sub_401fd0(qword_409968, 0,(*(__int64 *)&off_409960), dword_405000);
 }
 
 // function at 0x4920, read from the machine it runs on
 
-void sub_404920(_QWORD a1, _QWORD a2, _QWORD a3, _QWORD a4)
+void sub_404920(void)
 {
 
-  sub_401530(a1, a2, a3, a4);
+  sub_401530();
   return;
 }
 
 // function at 0x1550, read from the machine it runs on
 
-__int64 sub_401550(struct_2 *a1, unsigned __int8 *a2)
+__int64 sub_401550(struct_4 *a1, unsigned __int8 *a2)
 {
-  struct_2 *v1;
+  struct_4 *v1;
   unsigned __int8 *v2;
   unsigned __int8 *v3;
   unsigned int v4;
@@ -5388,7 +5160,7 @@ __int64 sub_401550(struct_2 *a1, unsigned __int8 *a2)
     v1->f_1 = v2[1];
     v1->f_2 = v2[2];
     v1->f_3 = v2[3];
-    v1 = (struct_2 *)((__int64)v1 + 4);
+    v1 = (struct_4 *)((__int64)v1 + 4);
     v2 = v3;
   } while (a2 + 16 != v3);
   v4 = 4;
@@ -5414,7 +5186,7 @@ __int64 sub_401550(struct_2 *a1, unsigned __int8 *a2)
     if (v4 == 43) {
       break;
     }
-    a1 = (struct_2 *)((__int64)a1 + 4);
+    a1 = (struct_4 *)((__int64)a1 + 4);
     v4++;
   }
   return (unsigned __int64)v8 ^ (unsigned __int64)v9;
@@ -5663,12 +5435,12 @@ __int64 sub_401e80(_QWORD a1, char *a2)
   __int64 v5;
   __int64 v6;
 
-  v1 = sub_4046a0(a2);
+  v1 = strlen(a2);
   v2 = VirtualAllocEx(a1, 0, v1, 0x3000, 64LL);
   if (v2 == 0) {
     return 0;
   }
-  v3 = sub_4046a0(a2);
+  v3 = strlen(a2);
   v4 = WriteProcessMemory(a1, v2, a2, v3, 0LL);
   if ((int)v4 == 0) {
     return 0;
@@ -5995,7 +5767,7 @@ LABEL_402919:
 
 // function at 0x2c60, read from the machine it runs on
 
-__int64 sub_402c60(struct_6 *a1)
+__int64 sub_402c60(struct_8 *a1)
 {
 
   a1->f_8 = -0x1032547698badcffLL;
@@ -6006,7 +5778,7 @@ __int64 sub_402c60(struct_6 *a1)
 
 // function at 0x2c90, read from the machine it runs on
 
-__int64 sub_402c90(struct_7 *a1, int *a2)
+__int64 sub_402c90(struct_9 *a1, int *a2)
 {
   int v1;
   int v2;
@@ -6083,7 +5855,7 @@ __int64 sub_402c90(struct_7 *a1, int *a2)
 
 // function at 0x2db0, read from the machine it runs on
 
-__int64 sub_402db0(struct_8 *a1, unsigned __int8 *a2, unsigned __int64 a3)
+__int64 sub_402db0(struct_10 *a1, unsigned __int8 *a2, unsigned __int64 a3)
 {
   void *v1;
   __int64 v2;
@@ -6140,7 +5912,7 @@ __int64 sub_402db0(struct_8 *a1, unsigned __int8 *a2, unsigned __int64 a3)
 
 // function at 0x2e90, read from the machine it runs on
 
-__int64 sub_402e90(struct_8 *a1)
+__int64 sub_402e90(struct_10 *a1)
 {
   typedef struct {
     unsigned __int8 unknown_0[56];
@@ -6197,26 +5969,6 @@ __int64 sub_402e90(struct_8 *a1)
   return (unsigned __int64)(v8 >> 24);
 }
 
-// function at 0x4000, read from the machine it runs on
-
-__int64 sub_404000(void)
-{
-  struct_13 *v1;
-  __int64 v2;
-  __int64 v3;
-
-  EnterCriticalSection(&byte_409900);
-  for (v1 = off_4098e0; v1 != (struct_13 *)0x0; v1 = v1->f_10) {
-    // never ran
-    v2 = TlsGetValue((unsigned __int64)(unsigned int)v1->f_0);
-    v3 = GetLastError();
-    if ((int)v3 == 0 && v2 != 0) {
-      v1->f_8(v2);
-    }
-  }
-  return LeaveCriticalSection(&byte_409900);
-}
-
 // function at 0x4450, read from the machine it runs on
 // a way not written: it reads at a place no argument leads to, at 0x445b
 
@@ -6227,11 +5979,8 @@ void sub_404450(unsigned __int64 a1)
   UNRECOVERED();
 }
 
-// machine code of aimbot.exe: 46 written of 51
-//   not written: sub_36c0: an instruction that cannot be said: fninit, at 0x36c0; it came back in the run, and never does here
+// machine code of aimbot.exe, besides 12 functions of libraries: 36 written of 38
 //   not written: sub_3d20: it depends on what nobody knows
-//   not written: sub_4410: it reads at a place no argument leads to, at 0x441e; it came back in the run, and never does here
-//   not written: sub_44c0: it reads at a place no argument leads to, at 0x44cb; it came back in the run, and never does here
 //   not written: sub_4650: it depends on a register nobody gives it
 // code in memory of no module (allocated, unpacked or generated while it ran): 0 written of 1
 //   not written: region 0x7ffd174c0000, 2 blocks ran: not part of this answer (ProtoPseudo <recording> --module memory:0x7ffd174c0000)

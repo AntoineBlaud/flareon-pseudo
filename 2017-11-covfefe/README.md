@@ -1,5 +1,7 @@
 # 2017, challenge 11: covfefe.exe
 
+This text was written again on 2 January 2027; the check below is of the one before it.
+
 **Compared by execution.** `pseudo.c` was compiled for x86, and it and the program's own machine code both ran in the Unicorn CPU emulator, with the same substitutes for the Windows and C calls. The program itself was not launched.
 
 | function | runs | different |
